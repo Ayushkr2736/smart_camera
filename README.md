@@ -109,5 +109,5 @@ docker/, docker-compose.yml, Makefile
 - Architecture diagram: [`docs/architecture.png`](docs/architecture.png), [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 - Evaluation report: [`reports/REPORT.md`](reports/REPORT.md)
 - 3 more months / not shipping yet: [`docs/NEXT_STEPS.md`](docs/NEXT_STEPS.md)
-- Demo video (generated from real outputs, synthetic narration): [`docs/demo_video.mp4`](docs/demo_video.mp4) · script for a live recording: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md)
+- Demo video (generated from real outputs, silent): [`docs/demo_video.mp4`](docs/demo_video.mp4) · script for a live recording: [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md)
 - Use of AI assistants: [`docs/AI_USAGE.md`](docs/AI_USAGE.md)
