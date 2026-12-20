@@ -109,3 +109,26 @@ def test_child_rejects_decompression_bomb(see_app, monkeypatch):
 def test_child_health(see_app):
     client, _ = see_app
     assert client.get("/health").json() == {"child": "see", "ready": True}
+
+
+def test_upload_does_not_block_the_event_loop(orch_app):
+    """Regression: /v1/frame/upload ran process() on the event loop, so Decide's lookup_part
+    callback to the orchestrator could not be served (deadlock until the tool timeout)."""
+    import threading
+    client, app_mod = orch_app
+    seen = {}
+
+    class CallbackChildren(FakeChildren):
+        def decide(self, req):
+            # simulate the Decide container calling back into the orchestrator mid-request
+            t = threading.Thread(target=lambda: seen.update(r=client.get("/health").status_code))
+            t.start()
+            t.join(timeout=5)
+            seen["finished"] = not t.is_alive()
+            return super().decide(req)
+
+    from smartcam.orchestrator import Orchestrator
+    app_mod._orch = Orchestrator(CallbackChildren(), app_mod.db, TH, parent_fallback=False)
+    buf = base64.b64decode(png_b64())
+    r = client.post("/v1/frame/upload", files={"file": ("x.png", buf, "image/png")})
+    assert r.status_code == 200 and seen.get("finished") and seen.get("r") == 200

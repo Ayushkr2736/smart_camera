@@ -25,6 +25,7 @@ from typing import Optional, TypeVar
 
 import requests
 from fastapi import FastAPI, File, HTTPException, Query, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
@@ -136,7 +137,10 @@ async def frame_upload(file: UploadFile = File(...)) -> FrameResult:
     data = await file.read(MAX_FRAME_BYTES + 1)  # never read more than the limit into memory
     if len(data) > MAX_FRAME_BYTES:
         raise HTTPException(413, f"upload exceeds {MAX_FRAME_BYTES} bytes")
-    return orch().process(base64.b64encode(data).decode())
+    # process() is blocking (it waits on the children). Run it in the thread pool: on the event
+    # loop it would block the server, and Decide's lookup_part callback to this same server would
+    # time out (a deadlock until the 5 s tool timeout).
+    return await run_in_threadpool(orch().process, base64.b64encode(data).decode())
 
 
 @app.post("/v1/tools/lookup_part")
