@@ -1,17 +1,29 @@
-# Use of AI coding assistants
+# Use of AI assistants
 
-The brief allows AI coding assistants if their use is disclosed. This is how one was used.
+The brief allows AI assistants if their use is disclosed. An AI coding agent (Claude Code, running
+locally in my editor) did a large share of the hands-on work on this project, at my direction. This
+page says what it did, so a reviewer can weigh the submission accordingly.
 
-| Where | How the assistant was used | What I did myself |
-|---|---|---|
-| Repository scaffolding, FastAPI services, Dockerfile/Compose, Makefile | Generated first drafts from my architecture description | Chose the architecture, the network isolation and the fail-closed rules. Reviewed and ran everything. |
-| Pipeline scripts (`pipeline/`) | Drafted code for each step I specified | Chose the dataset, splits, distillation method and calibration rules |
-| Decide child decoding (`smartcam/children/decide.py`) | Helped implement constrained tool-name scoring with KV-cache reuse | Designed the confidence-from-logits approach and checked tokenisation boundaries |
-| Evaluation (`eval/`) | Drafted metric code | Chose which ground truth each metric uses (parent vs human vs policy) |
-| Docs and report | Helped with structure and wording | All numbers come from `reports/metrics.json`, produced by the code. The failure analysis and next steps are my own judgement. |
+## What the AI agent did
 
-Things the assistant did **not** do: hand-check the parent's labels (done by me with
-`review/hand_check.html`), or invent any reported number.
+| Area | What the agent did |
+|---|---|
+| Code | Wrote most of the code: the `smartcam/` package, pipeline steps 00–09, `eval/`, tests, FastAPI services, Dockerfile, Compose and Makefile |
+| Running the pipeline | Ran data download, parent labelling, training of all three children, INT8 export, evaluation, robustness tests and the Docker smoke test on this laptop |
+| Debugging | Found and fixed issues during the runs, including the Ollama box-coordinate frame, runaway JSON generation, a FAISS/torch crash on macOS, MPS memory growth, contradictory parent-written notes, and a missing-brace bug in Decide's output |
+| Documents | Drafted the README, the report and appendix, architecture docs, next steps and the demo script |
+| Demo video | **Generated** `docs/demo_video.mp4` automatically, not recorded live. Slides are rendered from real system outputs (`scripts/capture_demo_outputs.py` → `scripts/make_demo_video.py`), and the narration is the macOS text-to-speech voice |
 
-I can explain every file in the interview. The most interesting design decisions are listed at the
-end of the report.
+## What it did not do
+
+- **Invent numbers.** Every number in the report comes from `reports/metrics.json`,
+  `reports/robustness.json` or `reports/parent_audit.json`, produced by the code in this repo.
+- **Use outside APIs at run time.** The system runs fully offline. The AI agent is a development
+  tool and is not part of the product.
+- **The hand check.** `review/hand_check.html` is a page for a human reviewer. Results only count
+  once a person fills in `review/hand_check_results.json`.
+
+## My role
+
+<!-- Fill in honestly before submitting: e.g. choosing the approach and trade-offs, directing the
+agent, reviewing and running the code, checking results, and what you can explain in the interview. -->
