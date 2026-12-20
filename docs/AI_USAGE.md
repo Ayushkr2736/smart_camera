@@ -23,7 +23,10 @@ accordingly.
 - **Use outside APIs at run time.** The system runs fully offline. The AI agent is a development
   tool and is not part of the product.
 - **The hand check.** `review/hand_check.html` is a page for a human reviewer. Results only count
-  once a person fills in `review/hand_check_results.json`.
+  once a person fills in `review/hand_check_results.json`. That file does not exist yet: I have not
+  done the hand check. At my request the AI agent reviewed the same 60 images itself. Its verdicts
+  are in `review/ai_review_results.json` and are reported separately as `ai_review`, never as the
+  hand check.
 
 ## My role
 

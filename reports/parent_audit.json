@@ -81,5 +81,18 @@
       "power drill -> scissors: 1"
     ]
   },
-  "hand_check": "not done yet - open review/hand_check.html"
+  "hand_check": "not done yet - open review/hand_check.html",
+  "ai_review": {
+    "boxes_reviewed": 102,
+    "verdicts": {
+      "correct": 90,
+      "wrong label": 6,
+      "wrong box": 5,
+      "should not exist": 1
+    },
+    "box_precision_by_ai": 0.882,
+    "missed_objects": 24,
+    "box_recall_by_ai": 0.789,
+    "reviewer": "AI agent, not a person - see review/ai_review_results.json"
+  }
 }

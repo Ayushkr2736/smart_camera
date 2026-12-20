@@ -140,8 +140,9 @@ a.download='hand_check_results.json';a.click();}}</script></body></html>"""
     return out
 
 
-def summarise_hand_check() -> dict | None:
-    f = ROOT / "review" / "hand_check_results.json"
+def summarise_review(filename: str, suffix: str) -> dict | None:
+    """Summarise a review file. `suffix` says who judged the boxes ("by_hand" or "by_ai")."""
+    f = ROOT / "review" / filename
     if not f.exists():
         return None
     r = json.loads(f.read_text())
@@ -149,9 +150,22 @@ def summarise_hand_check() -> dict | None:
     n = sum(v.values())
     missed = sum(r["missed"].values())
     return {"boxes_reviewed": n, "verdicts": dict(v),
-            "box_precision_by_hand": round(v.get("correct", 0) / max(n, 1), 3),
+            f"box_precision_{suffix}": round(v.get("correct", 0) / max(n, 1), 3),
             "missed_objects": missed,
-            "box_recall_by_hand": round(v.get("correct", 0) / max(v.get("correct", 0) + missed, 1), 3)}
+            f"box_recall_{suffix}": round(v.get("correct", 0) / max(v.get("correct", 0) + missed, 1), 3)}
+
+
+def summarise_hand_check() -> dict | None:
+    """The human hand check. Only a person fills in hand_check_results.json."""
+    return summarise_review("hand_check_results.json", "by_hand")
+
+
+def summarise_ai_review() -> dict | None:
+    """The same 60 images judged by an AI agent. Reported apart from the human hand check."""
+    s = summarise_review("ai_review_results.json", "by_ai")
+    if s:
+        s["reviewer"] = "AI agent, not a person - see review/ai_review_results.json"
+    return s
 
 
 def main() -> None:
@@ -163,6 +177,9 @@ def main() -> None:
             report[f"ablation_{name.removesuffix('.jsonl')}"] = auto_audit(load_parent(name))
     page = write_review_page(parent)
     report["hand_check"] = summarise_hand_check() or f"not done yet - open {page.relative_to(ROOT)}"
+    ai = summarise_ai_review()
+    if ai:
+        report["ai_review"] = ai
     REPORTS.mkdir(exist_ok=True)
     (REPORTS / "parent_audit.json").write_text(json.dumps(report, indent=2))
     print(json.dumps(report, indent=2))

@@ -1,0 +1,619 @@
+{
+ "reviewer": {
+  "kind": "ai",
+  "name": "Claude Code (AI coding agent)",
+  "date": "2026-12-20",
+  "note": "This is NOT the human hand check. An AI agent looked at each of the 60 images in review/hand_check.html and judged every box. A person has not verified these verdicts.",
+  "criteria": {
+   "correct": "box frames the object reasonably (about IoU 0.5 or better by eye) and the catalogue label, including 'other', is right",
+   "wrong box": "object exists but the box is much too large, too small or cuts it",
+   "wrong label": "box is fine but the catalogue label is wrong",
+   "should not exist": "no distinct object, or a duplicate",
+   "missed": "prominent, distinct foreground objects with no box; counted conservatively"
+  }
+ },
+ "boxes": [
+  {
+   "image_id": "34f7030f1a9eb95f",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "34f7030f1a9eb95f",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "1cbeb03e6efca760",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "0366bc74129b4f8c",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "2177968de26108bb",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "2177968de26108bb",
+   "k": 1,
+   "verdict": "wrong label"
+  },
+  {
+   "image_id": "470dd3301028dcb8",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "7f5b6abb1c8aadb9",
+   "k": 0,
+   "verdict": "wrong label"
+  },
+  {
+   "image_id": "eee8d44bfe78b703",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "520751701a4f5a7c",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "520751701a4f5a7c",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "e651d00d4bac29f4",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "e651d00d4bac29f4",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "e651d00d4bac29f4",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "e651d00d4bac29f4",
+   "k": 3,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "e651d00d4bac29f4",
+   "k": 4,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "e651d00d4bac29f4",
+   "k": 5,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "e4d37e6a824c4d8a",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "dd95ee5a42971197",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "dd95ee5a42971197",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "dd95ee5a42971197",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "02b3edc84a087b53",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "2914a357e04fdc8f",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "001e61db0f5130d9",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "23462e0735050f06",
+   "k": 0,
+   "verdict": "wrong box"
+  },
+  {
+   "image_id": "af403410b6934966",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "9c945f0c8269776c",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "14080a71cbc9b3b9",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "14080a71cbc9b3b9",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "01e9f5cbd60dddfc",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "01e9f5cbd60dddfc",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "1f40f41fc5c3f025",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "0d3a194991fa3390",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "0d3a194991fa3390",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "0d3a194991fa3390",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "2e5f8a9e00e2903e",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "b38cdb7ae9b41000",
+   "k": 0,
+   "verdict": "wrong label"
+  },
+  {
+   "image_id": "737061dd3ad2b080",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "c57f59aef782b167",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "602193923154b687",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "602193923154b687",
+   "k": 1,
+   "verdict": "wrong label"
+  },
+  {
+   "image_id": "602193923154b687",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "329e94a6b04a5a40",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "b65d0ba255e8f66e",
+   "k": 0,
+   "verdict": "wrong box"
+  },
+  {
+   "image_id": "118ca4644ff1d5e6",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "1f0740e109077d22",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "310192cb7c99bd11",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "f6d564bd1a412584",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "f6d564bd1a412584",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "635e157009e69d8b",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "7726701cd15b2be9",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "7726701cd15b2be9",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "7726701cd15b2be9",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "7726701cd15b2be9",
+   "k": 3,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "7726701cd15b2be9",
+   "k": 4,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "6c871ac98cd21d04",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "1b797fa4b35bfa5f",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "1b797fa4b35bfa5f",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "1b797fa4b35bfa5f",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "01e80d7cf80f3921",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "01e80d7cf80f3921",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "01e80d7cf80f3921",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "01e80d7cf80f3921",
+   "k": 3,
+   "verdict": "should not exist"
+  },
+  {
+   "image_id": "f79cb0bfd8807f2a",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "f79cb0bfd8807f2a",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "f79cb0bfd8807f2a",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "f79cb0bfd8807f2a",
+   "k": 3,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "1aa147d84de9890a",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "15250689561e23e3",
+   "k": 0,
+   "verdict": "wrong box"
+  },
+  {
+   "image_id": "15250689561e23e3",
+   "k": 1,
+   "verdict": "wrong box"
+  },
+  {
+   "image_id": "3d030db0f29a8ca7",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "3d030db0f29a8ca7",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "8a4fed9a4139092c",
+   "k": 0,
+   "verdict": "wrong label"
+  },
+  {
+   "image_id": "ed280425a08b288a",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "ed280425a08b288a",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "ed280425a08b288a",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "ee4c1458d836ebf0",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "008230603abe6ff1",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "008230603abe6ff1",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "008230603abe6ff1",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "a7bfe4cdc8ee8068",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "c8d0d82f9b341f8a",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "c8d0d82f9b341f8a",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "c8d0d82f9b341f8a",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "144896df25937d68",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "2b95cdf4f530b160",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "2b95cdf4f530b160",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "2b95cdf4f530b160",
+   "k": 2,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "99e98d02841f8cc2",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "99e98d02841f8cc2",
+   "k": 1,
+   "verdict": "wrong label"
+  },
+  {
+   "image_id": "05c875fdc13a93cb",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "05c875fdc13a93cb",
+   "k": 1,
+   "verdict": "wrong box"
+  },
+  {
+   "image_id": "26c850516ac577f7",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "adb17fbb4752e35f",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "1eba02d7f32ea706",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "41cb220ede313d68",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "41cb220ede313d68",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "f2d53bbf9987ec30",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "f2d53bbf9987ec30",
+   "k": 1,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "93c56b102008673b",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "738c8483835ef3f3",
+   "k": 0,
+   "verdict": "correct"
+  },
+  {
+   "image_id": "3f1f25754abd7e6b",
+   "k": 0,
+   "verdict": "correct"
+  }
+ ],
+ "missed": {
+  "34f7030f1a9eb95f": 2,
+  "1cbeb03e6efca760": 0,
+  "0366bc74129b4f8c": 1,
+  "2177968de26108bb": 0,
+  "470dd3301028dcb8": 0,
+  "7f5b6abb1c8aadb9": 1,
+  "eee8d44bfe78b703": 0,
+  "520751701a4f5a7c": 0,
+  "e651d00d4bac29f4": 1,
+  "e4d37e6a824c4d8a": 0,
+  "dd95ee5a42971197": 0,
+  "02b3edc84a087b53": 0,
+  "2914a357e04fdc8f": 0,
+  "001e61db0f5130d9": 0,
+  "23462e0735050f06": 0,
+  "af403410b6934966": 0,
+  "9c945f0c8269776c": 1,
+  "14080a71cbc9b3b9": 0,
+  "01e9f5cbd60dddfc": 1,
+  "1f40f41fc5c3f025": 1,
+  "0d3a194991fa3390": 0,
+  "2e5f8a9e00e2903e": 1,
+  "b38cdb7ae9b41000": 0,
+  "737061dd3ad2b080": 0,
+  "c57f59aef782b167": 0,
+  "602193923154b687": 0,
+  "329e94a6b04a5a40": 0,
+  "b65d0ba255e8f66e": 0,
+  "118ca4644ff1d5e6": 0,
+  "1f0740e109077d22": 0,
+  "310192cb7c99bd11": 2,
+  "f6d564bd1a412584": 0,
+  "635e157009e69d8b": 0,
+  "7726701cd15b2be9": 1,
+  "6c871ac98cd21d04": 0,
+  "1b797fa4b35bfa5f": 0,
+  "01e80d7cf80f3921": 2,
+  "f79cb0bfd8807f2a": 3,
+  "1aa147d84de9890a": 0,
+  "15250689561e23e3": 0,
+  "3d030db0f29a8ca7": 0,
+  "8a4fed9a4139092c": 0,
+  "ed280425a08b288a": 0,
+  "ee4c1458d836ebf0": 0,
+  "008230603abe6ff1": 2,
+  "a7bfe4cdc8ee8068": 1,
+  "c8d0d82f9b341f8a": 0,
+  "c0388d0395926494": 1,
+  "144896df25937d68": 0,
+  "2b95cdf4f530b160": 1,
+  "99e98d02841f8cc2": 0,
+  "05c875fdc13a93cb": 0,
+  "26c850516ac577f7": 1,
+  "adb17fbb4752e35f": 0,
+  "1eba02d7f32ea706": 0,
+  "41cb220ede313d68": 0,
+  "f2d53bbf9987ec30": 1,
+  "93c56b102008673b": 0,
+  "738c8483835ef3f3": 0,
+  "3f1f25754abd7e6b": 0
+ },
+ "notes": {
+  "34f7030f1a9eb95f": "Boxes are on the toys' capes; the two plush toys themselves are not boxed.",
+  "0366bc74129b4f8c": "Eyeglasses behind the text overlay not boxed.",
+  "2177968de26108bb": "Box 1 is the underside of a computer mouse, labelled 'other'.",
+  "7f5b6abb1c8aadb9": "Object is a stapler, labelled 'other'. Laptop not boxed.",
+  "e651d00d4bac29f4": "Wooden stand not boxed.",
+  "23462e0735050f06": "Box covers the drill plus hands, cable and floor; far larger than the drill.",
+  "9c945f0c8269776c": "Box frames the spoon; the fork is cut off and counted as missed.",
+  "01e9f5cbd60dddfc": "Chisel (a catalogue part) at top right not boxed.",
+  "1f40f41fc5c3f025": "Control unit at top not boxed.",
+  "2e5f8a9e00e2903e": "Ruler (a catalogue part) not boxed.",
+  "b38cdb7ae9b41000": "Object is an HP calculator, labelled 'other'.",
+  "602193923154b687": "Box 1 is a measuring tape, labelled 'adhesive tape'.",
+  "b65d0ba255e8f66e": "Box includes the whole lamp fitting; the bulb is under half of it.",
+  "310192cb7c99bd11": "Scissors (a catalogue part) and a marker pen not boxed.",
+  "7726701cd15b2be9": "Flashlight (a catalogue part) on the bag not boxed.",
+  "01e80d7cf80f3921": "Box 3 is a tiny duplicate inside box 2. Laptop and its cover not boxed.",
+  "f79cb0bfd8807f2a": "Three utensils on the left not boxed.",
+  "15250689561e23e3": "Box 0 cuts the brush in half; box 1 is much wider than the small tool.",
+  "8a4fed9a4139092c": "Object is a measuring tape, labelled 'adhesive tape'.",
+  "008230603abe6ff1": "Netbook and the second phone not boxed.",
+  "a7bfe4cdc8ee8068": "Ruler (a catalogue part) not boxed.",
+  "c8d0d82f9b341f8a": "Box 2 is a sliver at the image edge; marked correct with low confidence.",
+  "c0388d0395926494": "Parent found nothing; the measuring tape filling the frame is missed.",
+  "2b95cdf4f530b160": "Box 2 is a cigarette pack; the cigarette in the hand is not boxed.",
+  "99e98d02841f8cc2": "Box 1 at the left edge is a coiled/threaded object, not clearly a pen; low confidence.",
+  "05c875fdc13a93cb": "Box 1 covers only the handle of the latch.",
+  "26c850516ac577f7": "Ruler (a catalogue part) not boxed.",
+  "f2d53bbf9987ec30": "Second keyboard at the top not boxed."
+ }
+}

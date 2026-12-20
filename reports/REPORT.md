@@ -63,6 +63,24 @@ could never escalate an unknown object, because it would never see one, so v2 is
 Its label errors are mostly known parts called "other", which is the safe direction. A 60-image
 hand-check page (`review/hand_check.html`) complements the automated audit.
 
+**Review of the 60 sampled images.** The human hand check has not been done yet. As a stand-in,
+the AI coding agent looked at each of the 60 images and judged every parent box
+(`review/ai_review_results.json`, summarised under `ai_review` in `reports/parent_audit.json`).
+This is one model checking another, not a person, so treat it as a second opinion:
+
+| Reviewed by the AI agent | Result |
+|---|---|
+| Boxes judged | 102 |
+| Correct (box and label) | 90 (precision 0.882) |
+| Wrong label | 6 |
+| Wrong box | 5 |
+| Should not exist | 1 |
+| Objects the parent missed | 24 (recall 0.789) |
+
+It agrees with the automated audit on the kind of error. Of the six wrong labels, three are known
+parts called "other" and two are measuring tapes called "adhesive tape". Six of the missed objects are
+catalogue parts (three rulers, a chisel, scissors and a flashlight) sitting beside the main object.
+
 **Decision traces (child 3).** The parent wrote the catalogue text, pools of "routine" and
 "attention" handling notes (split 80/20, so test notes are phrasings the student never saw), and,
 for sampled scenarios, the tool call plus a reason. The scenarios cover the 15 real parts plus 40
