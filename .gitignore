@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/images/
+data/crops/
+data/yolo/
+data/yolo_human_test/
+artifacts/
+reports/_val/
+*.onnx
+*.pt
+!data/labels/
+.DS_Store

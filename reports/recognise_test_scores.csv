@@ -1,0 +1,253 @@
+Index,crop,image_id,split,parent_part_id,parent_name,parent_description,human_part_id,primary_class,pred,sim,conf,is_known,accepted
+0,03702f8205edcb39_0.jpg,03702f8205edcb39,test,other,carved stone block,gray stone with intricate carvings,,Chisel,P-CHS-06,0.5238381624221802,0.08998584284568605,False,False
+1,03702f8205edcb39_1.jpg,03702f8205edcb39,test,other,sculpting tool,black-handled sculpting tool,,Chisel,P-CHS-06,0.6142579317092896,0.25965345428940695,True,False
+2,a25c55e9240b6db6_0.jpg,a25c55e9240b6db6,test,P-CHS-06,wood chisel with yellow handle and black,a chisel used for carving or shaping wood,P-CHS-06,Chisel,P-HAM-01,0.6591197848320007,0.3101412981425726,True,False
+3,a25c55e9240b6db6_1.jpg,a25c55e9240b6db6,test,P-HAM-01,hammer with black handle,a tool used for driving nails or hitting objects,P-HAM-01,Chisel,P-HAM-01,0.7614973783493042,0.9637583049516768,True,True
+4,74b9ae9a2fdb54e6_0.jpg,74b9ae9a2fdb54e6,test,P-CHS-06,chisel with metal handle and wooden ferr,metal chisel with wooden ferr on a metal handle,P-CHS-06,Chisel,P-CHS-06,0.6734715700149536,0.37463414062675227,True,False
+5,74b9ae9a2fdb54e6_1.jpg,74b9ae9a2fdb54e6,test,P-CHS-06,chisel with red handle,chisel with red plastic ferr and metal handle,,Chisel,P-DRL-04,0.6307088732719421,0.22991714319090087,True,False
+6,74b9ae9a2fdb54e6_2.jpg,74b9ae9a2fdb54e6,test,P-CHS-06,chisel with metal handle,metal chisel with metal handle,,Chisel,P-CHS-06,0.626218318939209,0.25473689887777795,True,False
+7,74b9ae9a2fdb54e6_3.jpg,74b9ae9a2fdb54e6,test,other,metal file,metal file with metal handle,,Chisel,P-KNF-14,0.5306049585342407,0.07678956837033106,False,False
+8,74b9ae9a2fdb54e6_4.jpg,74b9ae9a2fdb54e6,test,other,metal file,metal file with metal handle,P-CHS-06,Chisel,P-CHS-06,0.619715690612793,0.24866581373558538,True,False
+9,5c54af3b28fc4014_0.jpg,5c54af3b28fc4014,test,other,wooden-handled tool with metal head and ,14mm socket,P-CHS-06,Chisel,P-CHS-06,0.6557416915893555,0.30805002218931005,True,False
+10,5c54af3b28fc4014_1.jpg,5c54af3b28fc4014,test,P-WRN-03,hand wrench,metal wrench with wooden handle,,Chisel,P-WRN-03,0.6609185934066772,0.8808763455951779,True,True
+11,781e5078e4428fac_0.jpg,781e5078e4428fac,test,P-SCR-02,screwdriver with red handle and flat tip,long-handled tool for driving screws,P-SCR-02,Screwdriver,P-SCR-02,0.7817915678024292,0.746241071619849,True,True
+12,e374045a80e99928_0.jpg,e374045a80e99928,test,P-SCR-02,screwdriver with foam handle and metal,metallic screwdriver with foam handle,P-SCR-02,Screwdriver,P-SCR-02,0.7304263114929199,0.9471123492324572,True,True
+13,05c875fdc13a93cb_0.jpg,05c875fdc13a93cb,test,other,square metal plate with screws,a square metal plate with four screws,,Screwdriver,P-HAM-01,0.33889663219451904,0.00805288714832254,False,False
+14,05c875fdc13a93cb_1.jpg,05c875fdc13a93cb,test,other,wooden handle,a wooden handle attached to a door,,Screwdriver,P-SCR-02,0.4733840227127075,0.03774770507693374,False,False
+15,134f5428710fad6b_0.jpg,134f5428710fad6b,test,P-SCR-02,black-handled screwdriver on wooden base,black-handled screwdriver lying on a wooden surface,P-SCR-02,Screwdriver,P-SCR-02,0.6793485879898071,0.3708363198282181,True,False
+16,479949d71534d9ab_0.jpg,479949d71534d9ab,test,P-SCR-02,"red screwdriver with black handle and ""O","red screwdriver with black handle and ""O",P-SCR-02,Screwdriver,P-SCR-02,0.6343786120414734,0.26850332909434377,True,False
+17,479949d71534d9ab_1.jpg,479949d71534d9ab,test,P-SCR-02,black-handled screwdriver,black-handled screwdriver with yellow tip,P-SCR-02,Screwdriver,P-FLS-07,0.5539861917495728,0.10048209090551455,False,False
+18,479949d71534d9ab_2.jpg,479949d71534d9ab,test,P-SCR-02,yellow-handled screwdriver,yellow-handled screwdriver with black body,P-SCR-02,Screwdriver,P-SCR-02,0.4960135221481323,0.05702345387916156,False,False
+19,781d77bcc9e1e8ae_0.jpg,781d77bcc9e1e8ae,test,P-STP-09,"stapler with blue body and black handle,",stapler with blue body and black handle,P-STP-09,Stapler,P-STP-09,0.6717382669448853,0.8945832684096466,True,True
+20,781d77bcc9e1e8ae_1.jpg,781d77bcc9e1e8ae,test,P-STP-09,stapler with grey body and gold handle,stapler with grey body and gold handle,P-STP-09,Stapler,P-STP-09,0.6346396803855896,0.841089028493101,True,True
+21,781d77bcc9e1e8ae_2.jpg,781d77bcc9e1e8ae,test,P-TAP-10,"tape dispenser with grey body and brown,",tape dispenser with grey body and brown,,Stapler,P-TAP-10,0.5146438479423523,0.07146577347553323,False,False
+22,2c599ebb1756c543_0.jpg,2c599ebb1756c543,test,P-STP-09,stapler with black and silver body and a,stapler with black and silver body and a,P-STP-09,Stapler,P-STP-09,0.578858494758606,0.27757303679904033,False,False
+23,14a87022525674ee_0.jpg,14a87022525674ee,test,P-STP-09,"red stapler with metal parts and a red,凸","red stapler with metal parts and a red,凸",P-STP-09,Stapler,P-STP-09,0.6447665095329285,0.8575658657575168,True,True
+24,ee54d31461704eed_0.jpg,ee54d31461704eed,test,P-STP-09,red stapler on workbench,orange stapler on wooden surface,P-STP-09,Stapler,P-STP-09,0.8191105723381042,0.9822552924989926,True,True
+25,ee54d31461704eed_1.jpg,ee54d31461704eed,test,other,clear glass mug,transparent mug with cat illustrations,,Stapler,P-BLB-13,0.3989180028438568,0.01835278461649208,False,False
+26,94c9dc0530533549_0.jpg,94c9dc0530533549,test,P-STP-09,blue stapler on white surface,blue stapler with open mechanism,P-STP-09,Stapler,P-STP-09,0.6067278981208801,0.7877094045192307,True,True
+27,e5055c58a1d61dae_0.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench,P-WRN-03,0.4896480441093445,0.048109517031355985,False,False
+28,e5055c58a1d61dae_1.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench,P-DRL-04,0.49079304933547974,0.061092992278697245,False,False
+29,e5055c58a1d61dae_2.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench,P-PEN-15,0.3840460479259491,0.01253205697044215,False,False
+30,e5055c58a1d61dae_3.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench,P-STP-09,0.3946196436882019,0.015012175428414418,False,False
+31,e5055c58a1d61dae_4.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench,P-PEN-15,0.4842990040779114,0.049969776683756115,False,False
+32,e5055c58a1d61dae_5.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench,P-HAM-01,0.5484079122543335,0.1016837568976938,False,False
+33,5222ec53aa5874d2_0.jpg,5222ec53aa5874d2,test,P-WRN-03,black wrench with curved handle and flat,black wrench with curved handle and flat,P-WRN-03,Wrench,P-WRN-03,0.8473082184791565,0.9875386257560318,True,True
+34,5222ec53aa5874d2_1.jpg,5222ec53aa5874d2,test,other,black hex key,black hex key with long shaft,,Wrench,P-WRN-03,0.6429678797721863,0.281563007600571,True,False
+35,5222ec53aa5874d2_2.jpg,5222ec53aa5874d2,test,other,black socket,black socket with 5.5 mm diameter,,Wrench,P-SCR-02,0.4377427399158478,0.024375355350921817,False,False
+36,5222ec53aa5874d2_3.jpg,5222ec53aa5874d2,test,other,black bolt,black bolt with hex head,,Wrench,P-SCR-02,0.49553531408309937,0.05078290053990196,False,False
+37,a39d5d92c7c824a6_0.jpg,a39d5d92c7c824a6,test,P-WRN-03,hand wrenches,metal tools with curved handles,P-WRN-03,Wrench,P-WRN-03,0.8460519909858704,0.9873403643477787,True,True
+38,a39d5d92c7c824a6_1.jpg,a39d5d92c7c824a6,test,P-WRN-03,hand wrenches,metal tools with curved handles,P-WRN-03,Wrench,P-WRN-03,0.7904013395309448,0.9746286535524585,True,True
+39,a39d5d92c7c824a6_2.jpg,a39d5d92c7c824a6,test,P-WRN-03,hand wrenches,metal tools with curved handles,P-WRN-03,Wrench,P-WRN-03,0.7789043188095093,0.9707484653083042,True,True
+40,f180379b26672e36_0.jpg,f180379b26672e36,test,P-WRN-03,hand wrench,metal tool with adjustable jaws,P-WRN-03,Wrench,P-WRN-03,0.874872088432312,0.9911927591008587,True,True
+41,eee8d44bfe78b703_0.jpg,eee8d44bfe78b703,test,P-WRN-03,Crescent wrench with black handle and 'C,Tool for tightening or loosening nuts and bolts.,P-WRN-03,Wrench,P-WRN-03,0.8202844858169556,0.9825137951798216,True,True
+42,53a7547a04aec587_0.jpg,53a7547a04aec587,test,P-FLS-07,red flashlight with California text on a,red flashlight with California text on a,P-FLS-07,Flashlight,P-FLS-07,0.5628678798675537,0.14161198324242752,False,False
+43,062deedbd6a26c57_0.jpg,062deedbd6a26c57,test,other,electric shaver on table top view,black and blue electric shaver on a wooden surface,P-FLS-07,Flashlight,P-MOU-12,0.5402286052703857,0.10926171344956238,False,False
+44,1f40f41fc5c3f025_0.jpg,1f40f41fc5c3f025,test,other,red light tool with coiled cord and red/,red light tool with coiled cord and red light,P-FLS-07,Flashlight,P-FLS-07,0.5104786157608032,0.06887903136483794,False,False
+45,106edf48e1ec08fd_0.jpg,106edf48e1ec08fd,test,P-FLS-07,black flashlight with white text and a 2,flashlight with a cylindrical body and a textured grip,P-FLS-07,Flashlight,P-FLS-07,0.8244656324386597,0.8783939641961106,True,True
+46,106edf48e1ec08fd_1.jpg,106edf48e1ec08fd,test,P-FLS-07,black flashlight with textured grip,flashlight with a cylindrical body and a textured grip,,Flashlight,P-FLS-07,0.49915921688079834,0.0638290377727342,False,False
+47,90a58bb45bb51742_0.jpg,90a58bb45bb51742,test,P-TAP-10,orange tape roll,orange adhesive tape roll,P-TAP-10,Adhesive tape,P-TAP-10,0.7183005809783936,0.9388282298719051,True,True
+48,90a58bb45bb51742_1.jpg,90a58bb45bb51742,test,P-TAP-10,orange tape roll,orange adhesive tape roll,P-TAP-10,Adhesive tape,P-TAP-10,0.7415223121643066,0.9537546515352274,True,True
+49,6d725aed28dd3468_0.jpg,6d725aed28dd3468,test,other,stacked cards with red cover and white ',stacked cards with red cover and white text,,Adhesive tape,P-PEN-15,0.4074491262435913,0.017175532616823603,False,False
+50,6d725aed28dd3468_1.jpg,6d725aed28dd3468,test,other,cut card,cut card on green cutting mat,,Adhesive tape,P-SCS-05,0.4937642216682434,0.05179260229331611,False,False
+51,6d725aed28dd3468_2.jpg,6d725aed28dd3468,test,other,folded card,folded card on green cutting mat,,Adhesive tape,P-PEN-15,0.3465172350406647,0.008003723858317961,False,False
+52,e9407d870b61ec09_0.jpg,e9407d870b61ec09,test,P-KNF-14,plastic fork and knife set with green t-,set of utensils with green handles,,Adhesive tape,P-KNF-14,0.349099338054657,0.008172350744685754,False,False
+53,e9407d870b61ec09_1.jpg,e9407d870b61ec09,test,other,colorful beads,beads in a cup,,Adhesive tape,P-CAL-08,0.3323426842689514,0.007105331321285547,False,False
+54,e9407d870b61ec09_2.jpg,e9407d870b61ec09,test,P-TAP-10,yellow tape,spool of yellow tape,P-TAP-10,Adhesive tape,P-TAP-10,0.5240620374679565,0.43555009156767044,False,False
+55,5f5adbd574235a4d_0.jpg,5f5adbd574235a4d,test,P-TAP-10,colorful tape rolls,various colors and patterns,,Adhesive tape,P-TAP-10,0.6707029938697815,0.8933344376866167,True,True
+56,5f5adbd574235a4d_1.jpg,5f5adbd574235a4d,test,P-TAP-10,houndstooth tape,black and white patterned tape,P-TAP-10,Adhesive tape,P-TAP-10,0.6905353665351868,0.915105619843946,True,True
+57,adcf3466be21526a_0.jpg,adcf3466be21526a,test,P-KNF-14,metal knife with sharp edge and handle.,"A metal knife with a sharp edge and a handle, likely used for cutting or carving",,Adhesive tape,P-PEN-15,0.5323611497879028,0.08628203236310295,False,False
+58,adcf3466be21526a_1.jpg,adcf3466be21526a,test,other,toy with bright colors and shapes.,A small toy with bright colors and various shapes,,Adhesive tape,P-KNF-14,0.5547378659248352,0.11126021064431828,False,False
+59,adcf3466be21526a_2.jpg,adcf3466be21526a,test,P-TAP-10,duct tape roll with image.,A roll of beige duct tape with a printed image on it,P-TAP-10,Adhesive tape,P-TAP-10,0.469069242477417,0.037478066037587826,False,False
+60,adcf3466be21526a_3.jpg,adcf3466be21526a,test,other,plate with reflective surface.,A round plate with a reflective surface,,Adhesive tape,P-SCR-02,0.5789599418640137,0.1335331316378036,False,False
+61,adcf3466be21526a_4.jpg,adcf3466be21526a,test,other,unknown object.,"A small, dark object that is not clearly identifiable",,Adhesive tape,P-MOU-12,0.4704675078392029,0.04394998376881161,False,False
+62,470dd3301028dcb8_0.jpg,470dd3301028dcb8,test,P-HAM-01,hammer with wooden handle and metal head,hand holding a hammer with a wooden handle and metal head,P-HAM-01,Hammer,P-HAM-01,0.6979609131813049,0.9221642428585817,True,True
+63,ce009759bc891fc1_0.jpg,ce009759bc891fc1,test,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer,P-HAM-01,0.831044614315033,0.984717190086979,True,True
+64,ce009759bc891fc1_1.jpg,ce009759bc891fc1,test,P-WRN-03,wrench with metal handle and black grip,wrench with metal handle and black grip,,Hammer,P-CHS-06,0.680531919002533,0.3730073378391488,True,False
+65,ce009759bc891fc1_2.jpg,ce009759bc891fc1,test,other,candle with black wax,candle with black wax,,Hammer,P-SCR-02,0.8139660358428955,0.8222714701327898,True,True
+66,c56ee63069374df9_0.jpg,c56ee63069374df9,test,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer,P-HAM-01,0.725007176399231,0.9435497205485895,True,True
+67,c56ee63069374df9_1.jpg,c56ee63069374df9,test,other,ax with wooden handle and red head,ax with wooden handle and red head,,Hammer,P-HAM-01,0.6662430763244629,0.8878046090476996,True,True
+68,03c14d93aeeb7691_0.jpg,03c14d93aeeb7691,test,other,metal tool with blue handle,hand holding a metal tool with a blue handle,P-HAM-01,Hammer,P-HAM-01,0.5683672428131104,0.3051208534759834,False,False
+69,73029336967391e0_0.jpg,73029336967391e0,test,P-DRL-04,red cordless drill with battery pack and,powerful tool for drilling and screwing,P-DRL-04,Drill (Tool),P-DRL-04,0.7856943607330322,0.9731046784912432,True,True
+70,73029336967391e0_1.jpg,73029336967391e0,test,other,black battery pack,power source for the cordless drill,,Drill (Tool),P-WRN-03,0.4522392451763153,0.03198487388161722,False,False
+71,73029336967391e0_2.jpg,73029336967391e0,test,other,short metal bit,used for drilling holes,,Drill (Tool),P-DRL-04,0.6521135568618774,0.2785966848133757,True,False
+72,73029336967391e0_3.jpg,73029336967391e0,test,other,short metal bit,used for drilling holes,,Drill (Tool),P-SCR-02,0.6510138511657715,0.28837715888620263,True,False
+73,a056e3cfcd1b04f8_0.jpg,a056e3cfcd1b04f8,test,P-DRL-04,yellow and black power drill with blue d,yellow and black power drill with blue d,P-DRL-04,Drill (Tool),P-DRL-04,0.5708436369895935,0.2984808617443844,False,False
+74,abc9d19bc76cbb75_0.jpg,abc9d19bc76cbb75,test,P-SCR-02,"screwdriver with metal handle and black,","screwdriver with metal handle and black, sharp, pointed tip.",,Drill (Tool),P-CHS-06,0.5165320634841919,0.0658387679078816,False,False
+75,abc9d19bc76cbb75_1.jpg,abc9d19bc76cbb75,test,other,red and black tool,red and black tool with black handle and red body.,,Drill (Tool),P-SCR-02,0.5578923225402832,0.11980388342394752,False,False
+76,abc9d19bc76cbb75_2.jpg,abc9d19bc76cbb75,test,other,red and black tool,red and black tool with black handle and red body.,,Drill (Tool),P-DRL-04,0.4269980490207672,0.022448917888998,False,False
+77,abc9d19bc76cbb75_3.jpg,abc9d19bc76cbb75,test,other,red and black tool,red and black tool with black handle and red body.,,Drill (Tool),P-STP-09,0.4466458559036255,0.02913306714101582,False,False
+78,c57f59aef782b167_0.jpg,c57f59aef782b167,test,P-DRL-04,"Bosch GSB 16RE drill with corded power, ",blue and silver corded drill with red accents,P-DRL-04,Drill (Tool),P-DRL-04,0.6971167922019958,0.4432067637120862,True,False
+79,e82cbf4e4e8a567f_0.jpg,e82cbf4e4e8a567f,test,P-DRL-04,red and black drill with corded power on,red and black corded power drill,P-DRL-04,Drill (Tool),P-DRL-04,0.670619547367096,0.349548939654984,True,False
+80,e82cbf4e4e8a567f_1.jpg,e82cbf4e4e8a567f,test,P-SCR-02,blue screwdriver with black handle,blue screwdriver with black handle,,Drill (Tool),P-SCR-02,0.5719086527824402,0.13695172138287456,False,False
+81,e82cbf4e4e8a567f_2.jpg,e82cbf4e4e8a567f,test,P-HAM-01,black hammer with gold head,black hammer with gold head,,Drill (Tool),P-PEN-15,0.5046209096908569,0.05730633052007436,False,False
+82,e82cbf4e4e8a567f_3.jpg,e82cbf4e4e8a567f,test,P-SCR-02,red screwdriver with black handle,red screwdriver with black handle,,Drill (Tool),P-PEN-15,0.5987294316291809,0.18448528602632608,True,False
+83,e82cbf4e4e8a567f_4.jpg,e82cbf4e4e8a567f,test,P-SCR-02,black screwdriver with black handle,black screwdriver with black handle,,Drill (Tool),P-SCR-02,0.30519726872444153,0.004609126506671621,False,False
+84,0366bc74129b4f8c_0.jpg,0366bc74129b4f8c,test,P-CAL-08,calculator on workbench,calculator with buttons and screen,P-CAL-08,Calculator,P-CAL-08,0.711592972278595,0.9337387688786929,True,True
+85,dc02d3c9646b4378_0.jpg,dc02d3c9646b4378,test,other,cup with toothpicks inside it,cup filled with toothpicks,,Calculator,P-PEN-15,0.30948981642723083,0.006148216694894192,False,False
+86,dc02d3c9646b4378_1.jpg,dc02d3c9646b4378,test,P-CAL-08,calculator,white calculator with black buttons,P-CAL-08,Calculator,P-CAL-08,0.6527950167655945,0.8695949176876938,True,True
+87,dc02d3c9646b4378_2.jpg,dc02d3c9646b4378,test,other,phone,black phone with buttons,,Calculator,P-CAL-08,0.5348989367485046,0.10290864601503011,False,False
+88,dc02d3c9646b4378_3.jpg,dc02d3c9646b4378,test,P-MOU-12,mouse,black computer mouse,P-MOU-12,Calculator,P-MOU-12,0.5468048453330994,0.3661785260583923,False,False
+89,dc02d3c9646b4378_4.jpg,dc02d3c9646b4378,test,other,headset,black headset with microphone,,Calculator,P-STP-09,0.6379491090774536,0.26188330998166465,True,False
+90,287e556a7498dbde_0.jpg,287e556a7498dbde,test,P-CAL-08,black Casio calculator with fraction and,scientific functions,P-CAL-08,Calculator,P-CAL-08,0.741989254951477,0.9540160234826004,True,True
+91,403f5d18b9108bb6_0.jpg,403f5d18b9108bb6,test,P-CAL-08,black scientific calculator with a large,screen and various buttons,P-CAL-08,Calculator,P-CAL-08,0.8527401089668274,0.9883611917962464,True,True
+92,c1eaaad1af69a0ec_0.jpg,c1eaaad1af69a0ec,test,other,red light on traffic light,red light illuminated on traffic light,,Light bulb,P-BLB-13,0.48479440808296204,0.04887932188816568,False,False
+93,c1eaaad1af69a0ec_1.jpg,c1eaaad1af69a0ec,test,other,green light on traffic light,green light illuminated on traffic light,P-BLB-13,Light bulb,P-BLB-13,0.5703773498535156,0.29972477181263746,False,False
+94,df9ea78ce7db5f76_0.jpg,df9ea78ce7db5f76,test,P-BLB-13,compact fluorescent light bulb,energy-saving bulb with spiral design,P-BLB-13,Light bulb,P-FLS-07,0.5705788135528564,0.12970583070976202,False,False
+95,df9ea78ce7db5f76_1.jpg,df9ea78ce7db5f76,test,P-BLB-13,ultraviolet light bulb,blacklight bulb with spiral design,P-BLB-13,Light bulb,P-FLS-07,0.4569973647594452,0.03213753283815563,False,False
+96,3fcf24a06e61d9f3_0.jpg,3fcf24a06e61d9f3,test,P-BLB-13,light bulb,glowing light bulb on a stand,,Light bulb,P-BLB-13,0.4646647572517395,0.0391414063812738,False,False
+97,3fcf24a06e61d9f3_1.jpg,3fcf24a06e61d9f3,test,P-BLB-13,light bulb,glowing light bulb on a stand,P-BLB-13,Light bulb,P-BLB-13,0.6173118352890015,0.8093596692082122,True,True
+98,3fcf24a06e61d9f3_2.jpg,3fcf24a06e61d9f3,test,P-BLB-13,light bulb,glowing light bulb on a stand,P-BLB-13,Light bulb,P-BLB-13,0.6245386600494385,0.8231471430254762,True,True
+99,3fcf24a06e61d9f3_3.jpg,3fcf24a06e61d9f3,test,P-BLB-13,light bulb,glowing light bulb on a stand,P-BLB-13,Light bulb,P-BLB-13,0.6501409411430359,0.8657169927995338,True,True
+100,6bedcc765ac2b7d6_0.jpg,6bedcc765ac2b7d6,test,P-BLB-13,glowing light bulb,illuminated bulb with visible filament,P-BLB-13,Light bulb,P-BLB-13,0.7103712558746338,0.9327703882227575,True,True
+101,1e8dd45113e1c46d_0.jpg,1e8dd45113e1c46d,test,P-BLB-13,glowing light bulb with filament visible,a lit light bulb hanging from a wire,P-BLB-13,Light bulb,P-BLB-13,0.7473384141921997,0.9569115529380056,True,True
+102,8bb1a6a6194b643a_0.jpg,8bb1a6a6194b643a,test,P-SCS-05,pink-handled scissors with white blades,scissors with pink handles and white blades,P-SCS-05,Scissors,P-SCS-05,0.5186229944229126,0.4526350813697845,False,False
+103,8bb1a6a6194b643a_1.jpg,8bb1a6a6194b643a,test,other,brown and black patterned fabric,brown and black patterned fabric with a zigzag pattern,,Scissors,P-SCS-05,0.37882277369499207,0.16953275679318988,False,False
+104,6c2d1c8b7a73e18d_0.jpg,6c2d1c8b7a73e18d,test,P-SCS-05,orange-handled scissors with metal blade,orange-handled scissors with metal blade,P-SCS-05,Scissors,P-SCS-05,0.762903094291687,0.9643779400796751,True,True
+105,6c2d1c8b7a73e18d_1.jpg,6c2d1c8b7a73e18d,test,P-PEN-15,red pen with black cap,red pen with black cap,,Scissors,P-SCR-02,0.5747215151786804,0.12861925412020025,False,False
+106,6c2d1c8b7a73e18d_2.jpg,6c2d1c8b7a73e18d,test,P-PEN-15,black marker with silver cap,black marker with silver cap,,Scissors,P-PEN-15,0.5423693060874939,0.09197882045494611,False,False
+107,5384c83bcc0cd7b7_0.jpg,5384c83bcc0cd7b7,test,P-SCS-05,red-handled scissors with metal blades,a pair of scissors with red handles and metal blades,P-SCS-05,Scissors,P-SCS-05,0.6389864087104797,0.8483432967251082,True,True
+108,310192cb7c99bd11_0.jpg,310192cb7c99bd11,test,other,glue stick on table top surface.,A glue stick is placed on the table top surface.,,Scissors,P-PEN-15,0.5530601143836975,0.13176830307259135,False,False
+109,f9edd33f49866b79_0.jpg,f9edd33f49866b79,test,P-SCS-05,scissors with black handles and orange筋线,a pair of scissors with black handles and orange筋线,P-SCS-05,Scissors,P-SCS-05,0.7874869108200073,0.9736952717822301,True,True
+110,f9edd33f49866b79_1.jpg,f9edd33f49866b79,test,other,black fabric,a piece of black fabric,,Scissors,P-HAM-01,0.500810444355011,0.05263000662273495,False,False
+111,29fa74057214c669_0.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler,P-BLB-13,0.5364576578140259,0.10181434190917514,False,False
+112,29fa74057214c669_1.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler,P-SCR-02,0.4918208122253418,0.05021172671675713,False,False
+113,29fa74057214c669_2.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler,P-SCR-02,0.49976229667663574,0.05374279469113535,False,False
+114,29fa74057214c669_3.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler,P-BLB-13,0.5086252093315125,0.06051055187976537,False,False
+115,29fa74057214c669_4.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler,P-BLB-13,0.49151694774627686,0.05993077592001015,False,False
+116,29fa74057214c669_5.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler,P-BLB-13,0.5032145380973816,0.06157279427976239,False,False
+117,29fa74057214c669_6.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler,P-BLB-13,0.5265783071517944,0.09268504931401755,False,False
+118,29fa74057214c669_7.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler,P-BLB-13,0.48904478549957275,0.05549750169722963,False,False
+119,0034f52bcd0a54be_0.jpg,0034f52bcd0a54be,test,other,black cylindrical object with gold top,"small, cylindrical object with a gold-colored top",,Ruler,P-PEN-15,0.4952566921710968,0.0525681172123292,False,False
+120,0034f52bcd0a54be_1.jpg,0034f52bcd0a54be,test,other,small black and red object,"small, black and red cylindrical object",,Ruler,P-SCR-02,0.5344979763031006,0.10048381628593246,False,False
+121,0034f52bcd0a54be_2.jpg,0034f52bcd0a54be,test,other,small black ring,"small, black ring-like object",,Ruler,P-SCS-05,0.3921082019805908,0.014644667649719945,False,False
+122,0034f52bcd0a54be_3.jpg,0034f52bcd0a54be,test,other,small metallic object,"small, metallic object with a hole in the center",,Ruler,P-PEN-15,0.3762231767177582,0.011334700106734704,False,False
+123,0034f52bcd0a54be_4.jpg,0034f52bcd0a54be,test,other,small red objects,three small red objects,,Ruler,P-HAM-01,0.42209458351135254,0.020710829625683033,False,False
+124,8a4fed9a4139092c_0.jpg,8a4fed9a4139092c,test,P-TAP-10,measuring tape on floorboard,yellow tape measure on wooden floorboard,P-RUL-11,Ruler,P-RUL-11,0.7647552490234375,0.6421196254012407,True,False
+125,23cc9f1315824855_0.jpg,23cc9f1315824855,test,other,"yellow-handled tool with yellow handle, ",likely a screwdriver or similar tool,P-PEN-15,Ruler,P-CHS-06,0.635631263256073,0.25000240305395627,True,False
+126,23cc9f1315824855_1.jpg,23cc9f1315824855,test,other,metal scraper,with two metal buttons,,Ruler,P-RUL-11,0.7429013252258301,0.6051144447772521,True,False
+127,41cb220ede313d68_0.jpg,41cb220ede313d68,test,other,Texas Instruments DLP chip,Golden-colored chip with 'DLP' and 'Texas Instruments' text,,Ruler,P-TAP-10,0.30590513348579407,0.004678968850620712,False,False
+128,41cb220ede313d68_1.jpg,41cb220ede313d68,test,P-RUL-11,ruler,Yellow ruler with measurements in centimeters,P-RUL-11,Ruler,P-RUL-11,0.8391252756118774,0.8225788531948721,True,True
+129,5b909d92a8e958ed_0.jpg,5b909d92a8e958ed,test,P-MOU-12,computer mouse,"white, oval-shaped device with a cord",P-MOU-12,Computer mouse,P-MOU-12,0.6761161684989929,0.8997225736304421,True,True
+130,1d4f1e7dda33a4a9_0.jpg,1d4f1e7dda33a4a9,test,P-MOU-12,Razer Chroma Gaming Mouse with Charging底,black gaming mouse with green accents,P-MOU-12,Computer mouse,P-MOU-12,0.6073924899101257,0.18973839502249287,True,False
+131,058aba79732f5a04_0.jpg,058aba79732f5a04,test,P-MOU-12,black gaming mouse with G logo on mouse垫,black gaming mouse with G logo on mouse pad,P-MOU-12,Computer mouse,P-MOU-12,0.6836122870445251,0.4211977920515092,True,False
+132,01679a88ce1ed69e_0.jpg,01679a88ce1ed69e,test,other,controller buttons,hexagonal buttons with numbers,,Computer mouse,P-MOU-12,0.3906589448451996,0.013832282756163529,False,False
+133,1af719ca7dc88e51_0.jpg,1af719ca7dc88e51,test,P-MOU-12,computer mouse,black and silver gaming mouse with red accents,P-MOU-12,Computer mouse,P-MOU-12,0.5956645011901855,0.17441530293667473,True,False
+134,e1805a3977f44cfb_0.jpg,e1805a3977f44cfb,test,other,"red tomato with stem intact, wet surface","large, round, red tomato with a green stem, showing water droplets on its skin.",,Apple,P-KNF-14,0.3214063048362732,0.0072961643760401556,False,False
+135,e1805a3977f44cfb_1.jpg,e1805a3977f44cfb,test,other,red apple with water droplets,"large, round, red apple with a smooth surface, showing water droplets.",other,Apple,P-KNF-14,0.3124353289604187,0.007146758008748389,False,False
+136,e1805a3977f44cfb_2.jpg,e1805a3977f44cfb,test,other,red pepper,"large, round, red pepper with a smooth surface, showing water droplets.",,Apple,P-KNF-14,0.27842241525650024,0.003402493756226425,False,False
+137,e1805a3977f44cfb_3.jpg,e1805a3977f44cfb,test,other,red pepper,"large, round, red pepper with a smooth surface, showing water droplets.",,Apple,P-KNF-14,0.34614837169647217,0.11870747284904935,False,False
+138,e1805a3977f44cfb_4.jpg,e1805a3977f44cfb,test,other,red pepper,"small, round, red pepper with a smooth surface, showing water droplets.",,Apple,P-SCR-02,0.5062907934188843,0.056461856262187304,False,False
+139,dd95ee5a42971197_0.jpg,dd95ee5a42971197,test,other,apple-like fruit with stem on top left,"small, round, orange fruit with a stem",,Apple,P-KNF-14,0.37228578329086304,0.015416385054519924,False,False
+140,dd95ee5a42971197_1.jpg,dd95ee5a42971197,test,other,apple-like fruit with stem in the middle,"medium-sized, round, orange fruit with a stem",,Apple,P-KNF-14,0.425184041261673,0.03693202184935191,False,False
+141,dd95ee5a42971197_2.jpg,dd95ee5a42971197,test,other,apple-like fruit with stem on the right,"large, round, red fruit with a stem",other,Apple,P-KNF-14,0.42620372772216797,0.041640240381280634,False,False
+142,188579ecec6d3faa_0.jpg,188579ecec6d3faa,test,other,red apple with green leaves,ripe apple hanging from tree,other,Apple,P-KNF-14,0.22407810389995575,0.002198920277615308,False,False
+143,188579ecec6d3faa_1.jpg,188579ecec6d3faa,test,other,red apple with green leaves,ripe apple hanging from tree,other,Apple,P-KNF-14,0.2443976104259491,0.0028615156873713662,False,False
+144,f6d564bd1a412584_0.jpg,f6d564bd1a412584,test,other,green apple with pink blush,unripe apple with a pink blush on the skin,other,Apple,P-KNF-14,0.15776695311069489,0.000760925203437209,False,False
+145,f6d564bd1a412584_1.jpg,f6d564bd1a412584,test,other,green apple with pink blush,unripe apple with a pink blush on the skin,other,Apple,P-KNF-14,0.1628727912902832,0.0007720701785174585,False,False
+146,104dc7cf58ff7298_0.jpg,104dc7cf58ff7298,test,other,apples in wooden crate,fresh apples in a wooden crate,other,Apple,P-TAP-10,0.27616700530052185,0.0031749592229116668,False,False
+147,bb199b34c5805576_0.jpg,bb199b34c5805576,test,other,green apple,fresh green apple,other,Apple,P-KNF-14,0.24689370393753052,0.0023968867837457237,False,False
+148,bb199b34c5805576_1.jpg,bb199b34c5805576,test,other,green apple,fresh green apple,other,Apple,P-KNF-14,0.22312875092029572,0.001722938362407322,False,False
+149,1aec902b1a6e3dc2_0.jpg,1aec902b1a6e3dc2,test,other,pomegranate with stem,large red fruit with a brownish stem,,Apple,P-KNF-14,0.34650158882141113,0.012099353310355153,False,False
+150,1aec902b1a6e3dc2_1.jpg,1aec902b1a6e3dc2,test,other,apple,red apple with a stem,other,Apple,P-KNF-14,0.3268166184425354,0.009355931799239514,False,False
+151,1aec902b1a6e3dc2_2.jpg,1aec902b1a6e3dc2,test,other,small pomegranate,small red fruit with a brownish stem,,Apple,P-KNF-14,0.29436594247817993,0.005135082706136943,False,False
+152,520751701a4f5a7c_0.jpg,520751701a4f5a7c,test,other,golden spoon with honey and gummy bear,golden spoon with honey and gummy bear,,Apple,P-SCS-05,0.3155699074268341,0.005594973574596808,False,False
+153,520751701a4f5a7c_1.jpg,520751701a4f5a7c,test,other,red apple,red apple with honey and gummy bear,other,Apple,P-KNF-14,0.33245259523391724,0.008110417371807805,False,False
+154,a741179a0cf5aab0_0.jpg,a741179a0cf5aab0,test,other,lemon fruit with yellow skin and green r,"a round, yellow fruit with a green rind",,Apple,P-KNF-14,0.2408798187971115,0.034082965930214766,False,False
+155,a741179a0cf5aab0_1.jpg,a741179a0cf5aab0,test,other,apple with green skin and red blush,"a round, green fruit with a red blush on the skin",other,Apple,P-KNF-14,0.32724663615226746,0.009544615936608287,False,False
+156,a741179a0cf5aab0_2.jpg,a741179a0cf5aab0,test,other,peach with orange skin,"a round, orange fruit with a smooth skin",,Apple,P-KNF-14,0.2858160138130188,0.004800376586292351,False,False
+157,a741179a0cf5aab0_3.jpg,a741179a0cf5aab0,test,other,persimmon with orange skin,"a round, orange fruit with a smooth skin",,Apple,P-KNF-14,0.30641472339630127,0.07513633992087407,False,False
+158,a741179a0cf5aab0_4.jpg,a741179a0cf5aab0,test,other,green grapes,"a bunch of small, green grapes",,Apple,P-KNF-14,0.30824142694473267,0.07676769187684143,False,False
+159,a741179a0cf5aab0_5.jpg,a741179a0cf5aab0,test,other,green grapes,"a bunch of small, green grapes",,Apple,P-KNF-14,0.3236156404018402,0.008767568662006375,False,False
+160,02cc329ef3f1f7fb_0.jpg,02cc329ef3f1f7fb,test,other,fruit tart with blackberries and almonds,"a dessert with sliced apples, blackberries, and almonds.",other,Apple,P-KNF-14,0.24513691663742065,0.03591209878367386,False,False
+161,cfe6cb38a72a4397_0.jpg,cfe6cb38a72a4397,test,other,red apple with bite taken out of it,red apple with bite taken out of it,other,Apple,P-KNF-14,0.30474016070365906,0.005372692387730298,False,False
+162,dd701c45824bb172_0.jpg,dd701c45824bb172,test,P-KNF-14,long knife with wooden handle and metal,a large knife with a wooden handle and metal blade,P-KNF-14,Knife,P-KNF-14,0.8474811315536499,0.9875656742602044,True,True
+163,2090ed2cec0836b6_0.jpg,2090ed2cec0836b6,test,P-KNF-14,foldable pocket knife with serrated edge,metallic folding knife with serrated blade,P-KNF-14,Knife,P-KNF-14,0.6528587341308594,0.869686835646983,True,True
+164,89af2ca1aab6be8c_0.jpg,89af2ca1aab6be8c,test,P-KNF-14,foldable knife with black handle and a h,a knife with a black handle and a blue blade,P-KNF-14,Knife,P-KNF-14,0.8346890807151794,0.9853996532675343,True,True
+165,6c871ac98cd21d04_0.jpg,6c871ac98cd21d04,test,P-KNF-14,knife blade with wooden handle,knife blade with wooden handle,P-KNF-14,Knife,P-KNF-14,0.6970330476760864,0.92131251906494,True,True
+166,5371b3e48c6d1f5c_0.jpg,5371b3e48c6d1f5c,test,P-KNF-14,knife with black handle and white blade,knife with black handle and white blade,P-KNF-14,Knife,P-KNF-14,0.8313696384429932,0.9847793086110382,True,True
+167,5371b3e48c6d1f5c_1.jpg,5371b3e48c6d1f5c,test,P-KNF-14,knife with black handle and white blade,knife with black handle and white blade,P-KNF-14,Knife,P-KNF-14,0.7175929546356201,0.9383090486896479,True,True
+168,acccc4e92d1d2847_0.jpg,acccc4e92d1d2847,test,P-PEN-15,"green pen with green cap and green body,",green pen with green cap and green body,P-PEN-15,Pen,P-SCR-02,0.7156957983970642,0.5208677988716316,True,False
+169,09377382ec04a847_0.jpg,09377382ec04a847,test,P-PEN-15,"blue pen with blue ink cap and blue ink,",blue pen with blue ink cap and blue ink,P-PEN-15,Pen,P-PEN-15,0.6379703879356384,0.8466723934255254,True,True
+170,09377382ec04a847_1.jpg,09377382ec04a847,test,other,white cup with black logo,white cup with black logo,,Pen,P-TAP-10,0.40953993797302246,0.01918739707062792,False,False
+171,815dfe3199230517_0.jpg,815dfe3199230517,test,P-PEN-15,black pen with fine tip and button on it,pen with fine tip and button on it,P-PEN-15,Pen,P-PEN-15,0.7360036969184875,0.9505566712926721,True,True
+172,0a2d60b6476dd3b6_0.jpg,0a2d60b6476dd3b6,test,P-PEN-15,open notebook with writing and pen on it,black and white photo of an open notebook with writing and a pen on it.,,Pen,P-PEN-15,0.5527476072311401,0.12253229365108584,False,False
+173,0a2d60b6476dd3b6_1.jpg,0a2d60b6476dd3b6,test,other,cup,blurred image of a cup in the background.,,Pen,P-SCR-02,0.5267369747161865,0.07893405279353564,False,False
+174,41976cd4d62bb04e_0.jpg,41976cd4d62bb04e,test,P-PEN-15,"blue pen with white cap and blue body, 1","blue pen with white cap and blue body, 1",P-PEN-15,Pen,P-PEN-15,0.7072122097015381,0.5308693879506243,True,False
+175,4b8bd0cfaf196a35_0.jpg,4b8bd0cfaf196a35,test,other,bowl of cereal and fruit,"a bowl containing cereal, strawberries, raspberries, and blueberries",,Spoon,P-KNF-14,0.3992445468902588,0.20931270741453673,False,False
+176,4b8bd0cfaf196a35_1.jpg,4b8bd0cfaf196a35,test,other,metal spoon,a silver spoon on a cloth,other,Spoon,P-KNF-14,0.45606330037117004,0.030505362006566082,False,False
+177,ad8f8fc4ba3a04ed_0.jpg,ad8f8fc4ba3a04ed,test,other,bottle of vinegar and beer bottle,bottle of vinegar and beer bottle,,Spoon,P-KNF-14,0.4905378222465515,0.07120026335523096,False,False
+178,ad8f8fc4ba3a04ed_1.jpg,ad8f8fc4ba3a04ed,test,other,salt shaker,white salt shaker,,Spoon,P-TAP-10,0.3890671133995056,0.013688952705539709,False,False
+179,ad8f8fc4ba3a04ed_2.jpg,ad8f8fc4ba3a04ed,test,other,bowl,white bowl with spoon,,Spoon,P-TAP-10,0.35345888137817383,0.009548443838328424,False,False
+180,ad8f8fc4ba3a04ed_3.jpg,ad8f8fc4ba3a04ed,test,other,glass of beer,glass of beer,,Spoon,P-SCR-02,0.36959680914878845,0.011260172218979195,False,False
+181,ad8f8fc4ba3a04ed_4.jpg,ad8f8fc4ba3a04ed,test,other,spoon,white spoon,other,Spoon,P-WRN-03,0.47724077105522156,0.04543730760225177,False,False
+182,ad8f8fc4ba3a04ed_5.jpg,ad8f8fc4ba3a04ed,test,other,food,three small round food items,,Spoon,P-KNF-14,0.2970661520957947,0.0051609261576753,False,False
+183,ad8f8fc4ba3a04ed_6.jpg,ad8f8fc4ba3a04ed,test,other,food,small round food item,,Spoon,P-KNF-14,0.28499549627304077,0.00402190805003385,False,False
+184,b7340f0b2a0af998_0.jpg,b7340f0b2a0af998,test,other,spoon,metallic spoon for eating,other,Spoon,P-SCR-02,0.5752735137939453,0.1400409696077199,False,False
+185,9c945f0c8269776c_0.jpg,9c945f0c8269776c,test,other,spoon and fork on napkin,metallic utensils on a white napkin,other,Spoon,P-CHS-06,0.517728328704834,0.07015939275096376,False,False
+186,3d030db0f29a8ca7_0.jpg,3d030db0f29a8ca7,test,other,orange soup bowl with herbs and lime on巾,orange soup in a bowl with herbs and a lime wedge on a white cloth,,Spoon,P-KNF-14,0.2953246235847473,0.00500865920430259,False,False
+187,3d030db0f29a8ca7_1.jpg,3d030db0f29a8ca7,test,other,metal spoon,metal spoon on a white cloth,other,Spoon,P-KNF-14,0.3142973780632019,0.00622680360502522,False,False
+188,8ddae2ac20c6911f_0.jpg,8ddae2ac20c6911f,test,other,"stainless steel pot with soup and herbs,",containing a mixture of vegetables and spices.,,Spoon,P-KNF-14,0.18699151277542114,0.0010501714401870907,False,False
+189,8ddae2ac20c6911f_1.jpg,8ddae2ac20c6911f,test,other,white plastic spoon,"in the pot, partially submerged in soup.",other,Spoon,P-TAP-10,0.34792742133140564,0.00846851318312423,False,False
+190,510e8f9253c867b4_0.jpg,510e8f9253c867b4,test,other,spoon,metal spoon with a handle,other,Spoon,P-SCR-02,0.4850105941295624,0.04680673758648357,False,False
+191,510e8f9253c867b4_1.jpg,510e8f9253c867b4,test,other,spoon,metal spoon with a handle,,Spoon,P-BLB-13,0.3634827136993408,0.009713731421554808,False,False
+192,0cc230a10644a4c7_0.jpg,0cc230a10644a4c7,test,other,spoon with strawberry on it,a spoon holding a strawberry,other,Spoon,P-SCR-02,0.41318076848983765,0.019555618125625132,False,False
+193,1b797fa4b35bfa5f_0.jpg,1b797fa4b35bfa5f,test,other,spoon with ice cream and mint leaves,a spoon with ice cream and mint leaves,other,Spoon,P-PEN-15,0.4053382873535156,0.017212468045205005,False,False
+194,1b797fa4b35bfa5f_1.jpg,1b797fa4b35bfa5f,test,other,spoon on workbench,a spoon on a workbench,other,Spoon,P-FLS-07,0.4831427335739136,0.05107877509566279,False,False
+195,1b797fa4b35bfa5f_2.jpg,1b797fa4b35bfa5f,test,other,glass with ice cream,a glass with ice cream,,Spoon,P-PEN-15,0.2833842635154724,0.0035099376668632,False,False
+196,7cb39fd3bde72454_0.jpg,7cb39fd3bde72454,test,other,spoon,metallic spoon with a shiny surface,other,Spoon,P-WRN-03,0.4658638536930084,0.03987621260646614,False,False
+197,7cb39fd3bde72454_1.jpg,7cb39fd3bde72454,test,other,spoon,metallic spoon with a shiny surface,,Spoon,P-PEN-15,0.49446380138397217,0.051412196925308414,False,False
+198,3d4244d83e4b2071_0.jpg,3d4244d83e4b2071,test,other,"spoon with ornate handle and bowl, shiny","a silver spoon with an ornate handle and bowl, reflecting light",other,Spoon,P-WRN-03,0.48677706718444824,0.049332725893214316,False,False
+199,3d4244d83e4b2071_1.jpg,3d4244d83e4b2071,test,P-KNF-14,knife with black handle and silver blade,a silver knife with a black handle and a shiny blade,,Spoon,P-KNF-14,0.5884674191474915,0.18667032060502234,True,False
+200,3d4244d83e4b2071_2.jpg,3d4244d83e4b2071,test,other,fork with ornate handle and bowl,"a silver fork with an ornate handle and bowl, reflecting light",,Spoon,P-KNF-14,0.5043838620185852,0.060957889834418355,False,False
+201,3d4244d83e4b2071_3.jpg,3d4244d83e4b2071,test,other,fork with ornate handle and bowl,"a silver fork with an ornate handle and bowl, reflecting light",,Spoon,P-KNF-14,0.47884035110473633,0.045898058902048386,False,False
+202,bdaab37bad53646f_0.jpg,bdaab37bad53646f,test,other,coffee cup with latte art and sugar cube,white cup with latte art and sugar cube,other,Spoon,P-TAP-10,0.3344534635543823,0.008630943395901284,False,False
+203,bdaab37bad53646f_1.jpg,bdaab37bad53646f,test,other,coffee cup,white cup with 'The Coffee Club' logo,other,Spoon,P-KNF-14,0.41175734996795654,0.022257360173891596,False,False
+204,bdaab37bad53646f_2.jpg,bdaab37bad53646f,test,other,coffee container,white container with 'H2O' logo,,Spoon,P-TAP-10,0.37693530321121216,0.015585187989042067,False,False
+205,bdaab37bad53646f_3.jpg,bdaab37bad53646f,test,other,plate with sugar cube,white plate with sugar cube,,Spoon,P-TAP-10,0.40841710567474365,0.019865785623752685,False,False
+206,bdaab37bad53646f_4.jpg,bdaab37bad53646f,test,other,napkin,white napkin with sugar cube,,Spoon,P-KNF-14,0.4245535135269165,0.024442933843626842,False,False
+207,03834fe53189e700_0.jpg,03834fe53189e700,test,other,white ceramic cup with text on it,white ceramic cup with text on it,other,Mug,P-TAP-10,0.41795819997787476,0.2514412909921202,False,False
+208,793bae4807fe01d2_0.jpg,793bae4807fe01d2,test,other,colorful cup with hearts and words in a,language other than English,other,Mug,P-TAP-10,0.4071967601776123,0.2265526018414165,False,False
+209,793bae4807fe01d2_1.jpg,793bae4807fe01d2,test,other,pink cup with hearts and words in a,language other than English,other,Mug,P-TAP-10,0.26763075590133667,0.04725126130260313,False,False
+210,c4e1de1efff83cd4_0.jpg,c4e1de1efff83cd4,test,other,coffee cup with colorful patterned lid,white cup with colorful patterned lid,other,Mug,P-TAP-10,0.2950838804244995,0.004357857288848077,False,False
+211,c4e1de1efff83cd4_1.jpg,c4e1de1efff83cd4,test,other,coffee maker,black coffee maker with control panel,,Mug,P-FLS-07,0.3948976397514343,0.01514289329568602,False,False
+212,21dd3a1c2da2a765_0.jpg,21dd3a1c2da2a765,test,other,green mug with blue sticker and text on它,a green mug with a blue sticker and text on it,other,Mug,P-TAP-10,0.2931242287158966,0.0047243389653133724,False,False
+213,21dd3a1c2da2a765_1.jpg,21dd3a1c2da2a765,test,other,cupcake,a cupcake with pink frosting,,Mug,P-FLS-07,0.34917789697647095,0.008417460451335313,False,False
+214,21dd3a1c2da2a765_2.jpg,21dd3a1c2da2a765,test,other,donuts,a group of donuts in a yellow container,,Mug,P-KNF-14,0.40572357177734375,0.017694833085964767,False,False
+215,a4d2cf44205fe034_0.jpg,a4d2cf44205fe034,test,other,coffee cup with 'HON' logo on it,"white mug with 'HON' logo, filled with coffee",other,Mug,P-TAP-10,0.38273221254348755,0.014972698177188043,False,False
+216,a4d2cf44205fe034_1.jpg,a4d2cf44205fe034,test,other,napkin,white napkin with silverware on it,,Mug,P-KNF-14,0.43249648809432983,0.03043282699976314,False,False
+217,a4d2cf44205fe034_2.jpg,a4d2cf44205fe034,test,other,spoon,metal spoon with a red handle,,Mug,P-PEN-15,0.48233509063720703,0.04295142353225715,False,False
+218,957e46fa0bc32f73_0.jpg,957e46fa0bc32f73,test,other,World's Best Boss mug,Pink mug with black text,other,Mug,P-TAP-10,0.31691795587539673,0.007260887892663554,False,False
+219,957e46fa0bc32f73_1.jpg,957e46fa0bc32f73,test,P-PEN-15,black pen,Metallic pen with black ink,P-PEN-15,Mug,P-PEN-15,0.6057277917861938,0.22549993143181357,True,False
+220,957e46fa0bc32f73_2.jpg,957e46fa0bc32f73,test,other,bunch of bananas,Cluster of bananas,,Mug,P-BLB-13,0.5692886114120483,0.16416817367109626,False,False
+221,dd3ffb8bb2426388_0.jpg,dd3ffb8bb2426388,test,other,spoon with colorful patterned handle and,"metallic, elongated, and shiny",other,Mug,P-CHS-06,0.5099021792411804,0.06220386204459538,False,False
+222,dd3ffb8bb2426388_1.jpg,dd3ffb8bb2426388,test,other,coffee cup with colorful design,orange and green mug with camera and lens illustration,other,Mug,P-TAP-10,0.3435158431529999,0.00903496356103679,False,False
+223,2b95cdf4f530b160_0.jpg,2b95cdf4f530b160,test,other,white cup with red stripe and handle,a white cup with a red stripe and handle,other,Mug,P-BLB-13,0.36391133069992065,0.01031403437638836,False,False
+224,2b95cdf4f530b160_1.jpg,2b95cdf4f530b160,test,other,clear bottle,a clear bottle with a blue label,,Mug,P-PEN-15,0.6619004011154175,0.30951301628193195,True,False
+225,2b95cdf4f530b160_2.jpg,2b95cdf4f530b160,test,other,cigarette,a white cigarette with a lit end,,Mug,P-KNF-14,0.5285390615463257,0.07756374683602175,False,False
+226,8b94367e79f76929_0.jpg,8b94367e79f76929,test,other,white cup with handle,white cup with handle,other,Mug,P-TAP-10,0.250083327293396,0.002286993422693748,False,False
+227,8b94367e79f76929_1.jpg,8b94367e79f76929,test,other,black remote control,black remote control with colorful buttons,,Mug,P-CAL-08,0.6258198022842407,0.29927715538305133,True,False
+228,8b94367e79f76929_2.jpg,8b94367e79f76929,test,P-MOU-12,mouse pad with colorful design,mouse pad with colorful design,,Mug,P-TAP-10,0.5414354801177979,0.08958777680457702,False,False
+229,beaaa9a495f5756f_0.jpg,beaaa9a495f5756f,test,other,colorful ceramic cup with cartoon design,white cup with colorful characters and snowflakes,other,Mug,P-TAP-10,0.2983410060405731,0.004888226988440618,False,False
+230,beaaa9a495f5756f_1.jpg,beaaa9a495f5756f,test,other,book with cartoon characters,small book with black and white illustrations,,Mug,P-MOU-12,0.4178684651851654,0.019158145900206914,False,False
+231,9f09544a192ee02f_0.jpg,9f09544a192ee02f,test,other,skull-shaped mug with black and white sp,white mug with black and white striped handle and black eyes and mouth,other,Mug,P-TAP-10,0.269317626953125,0.0032181878957247435,False,False
+232,608bb719d128fbbe_0.jpg,608bb719d128fbbe,test,other,plate with food and drink on it.,"A white plate with a waffle, tomato, lettuce, and ketchup.",,Mug,P-KNF-14,0.3432357907295227,0.007857774906640724,False,False
+233,608bb719d128fbbe_1.jpg,608bb719d128fbbe,test,other,white mug with orange logo,A white mug with an orange logo on it.,other,Mug,P-KNF-14,0.4667258858680725,0.050496034037065145,False,False
+234,ecf52820d79d06cc_0.jpg,ecf52820d79d06cc,test,other,power adapter with USB cable,white rectangular device with a USB port and a cable connected to it.,,Mobile phone,P-MOU-12,0.501870334148407,0.0637697165324068,False,False
+235,ecf52820d79d06cc_1.jpg,ecf52820d79d06cc,test,other,cupcake,brown cupcake with a white paper liner.,,Mobile phone,P-CHS-06,0.36571794748306274,0.010793537853198958,False,False
+236,ecf52820d79d06cc_2.jpg,ecf52820d79d06cc,test,other,card reader,black device with a USB port and a cable connected to it.,,Mobile phone,P-PEN-15,0.47546061873435974,0.04537970473725375,False,False
+237,126a8964ac4b8812_0.jpg,126a8964ac4b8812,test,other,brown wallet with beige card slot and ID,brown wallet with beige card slot and ID,,Mobile phone,P-PEN-15,0.40293094515800476,0.01669673744600181,False,False
+238,126a8964ac4b8812_1.jpg,126a8964ac4b8812,test,other,smartphone with screen on,smartphone with screen on,other,Mobile phone,P-MOU-12,0.3941112756729126,0.014901642462764686,False,False
+239,e4d37e6a824c4d8a_0.jpg,e4d37e6a824c4d8a,test,other,pink phone with floral design and camera,a pink smartphone with a floral pattern and a camera lens,other,Mobile phone,P-TAP-10,0.31868213415145874,0.005463202906354992,False,False
+240,6ce294bb367476f6_0.jpg,6ce294bb367476f6,test,P-PEN-15,smartphone with camera viewfinder open,black smartphone with camera viewfinder open,other,Mobile phone,P-MOU-12,0.32460808753967285,0.006040922518531695,False,False
+241,d8b6bad3d2c47e15_0.jpg,d8b6bad3d2c47e15,test,other,smartphone with Android logo on screen,black smartphone displaying the Android logo,other,Mobile phone,P-PEN-15,0.44551604986190796,0.030435326156179183,False,False
+242,008230603abe6ff1_0.jpg,008230603abe6ff1,test,other,white cup with handle,small white cup with a handle,,Mobile phone,P-TAP-10,0.4043576717376709,0.018663983409291693,False,False
+243,008230603abe6ff1_1.jpg,008230603abe6ff1,test,other,black smartphone,black smartphone with touchscreen,other,Mobile phone,P-CAL-08,0.401239812374115,0.21354578236576108,False,False
+244,008230603abe6ff1_2.jpg,008230603abe6ff1,test,other,black tablet,black tablet with touchscreen,other,Mobile phone,P-CAL-08,0.4330511689186096,0.02618580661463786,False,False
+245,e0186c1c62818654_0.jpg,e0186c1c62818654,test,other,"black Sony Ericsson phone with keypad, 3",a black Sony Ericsson phone with a keypad and a screen displaying a text message,other,Mobile phone,P-CAL-08,0.7075039148330688,0.9304458352876632,True,True
+246,02b3edc84a087b53_0.jpg,02b3edc84a087b53,test,other,smartphone with charging port and earbud,a smartphone with a charging port and an earbud port,other,Mobile phone,P-PEN-15,0.3637147843837738,0.010422545732190404,False,False
+247,386d033d0aad48d7_0.jpg,386d033d0aad48d7,test,other,smartphone with red screen display,LG Optimus G,other,Mobile phone,P-MOU-12,0.3798346519470215,0.013973400700665072,False,False
+248,386d033d0aad48d7_1.jpg,386d033d0aad48d7,test,other,smartphone with blue screen display,LG Optimus G,other,Mobile phone,P-MOU-12,0.3628830313682556,0.010178778205986278,False,False
+249,380eb342bc0b4d9d_0.jpg,380eb342bc0b4d9d,test,other,blue electronic device with screen and按键,blue electronic device with screen and buttons,other,Mobile phone,P-PEN-15,0.2996929883956909,0.004347457118060124,False,False
+250,01b32704f5a7cc89_0.jpg,01b32704f5a7cc89,test,other,smartphone,modern smartphone with colorful screen,other,Mobile phone,P-CAL-08,0.40769997239112854,0.017365188452909887,False,False
+251,01b32704f5a7cc89_1.jpg,01b32704f5a7cc89,test,other,smartphone,smartphone with green screen,other,Mobile phone,P-SCS-05,0.4652763307094574,0.03686839866545781,False,False

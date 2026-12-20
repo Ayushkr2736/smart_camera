@@ -1,0 +1,45 @@
+{
+  "properties": {
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "frame_id": {
+      "title": "Frame Id",
+      "type": "string"
+    },
+    "box_id": {
+      "title": "Box Id",
+      "type": "integer"
+    },
+    "part_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Part Id"
+    },
+    "match_confidence": {
+      "title": "Match Confidence",
+      "type": "number"
+    },
+    "station": {
+      "default": "bench-1",
+      "title": "Station",
+      "type": "string"
+    }
+  },
+  "required": [
+    "frame_id",
+    "box_id",
+    "part_id",
+    "match_confidence"
+  ],
+  "title": "DecideRequest",
+  "type": "object"
+}

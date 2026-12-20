@@ -1,0 +1,12 @@
+{
+  "train": {
+    "examples": 480
+  },
+  "test": {
+    "examples": 120
+  },
+  "train_round2": {
+    "examples": 360,
+    "teacher_agrees_with_policy": 208
+  }
+}

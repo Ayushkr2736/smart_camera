@@ -1,0 +1,39 @@
+{
+  "_comment": "Catalogue = 15 workbench part types from Open Images V7. Status/restricted/note are a made-up site policy so that the Decide child has real log/flag/escalate choices. Descriptions and handling-note text are written by the parent (step 7).",
+  "parts": [
+    {"part_id": "P-HAM-01", "name": "hammer",         "oi_class": "Hammer",         "category": "hand tool",   "status": "active",     "bin": "A1"},
+    {"part_id": "P-SCR-02", "name": "screwdriver",    "oi_class": "Screwdriver",    "category": "hand tool",   "status": "active",     "bin": "A2"},
+    {"part_id": "P-WRN-03", "name": "wrench",         "oi_class": "Wrench",         "category": "hand tool",   "status": "active",     "bin": "A3"},
+    {"part_id": "P-DRL-04", "name": "power drill",    "oi_class": "Drill (Tool)",   "category": "power tool",  "status": "quarantine", "bin": "B1"},
+    {"part_id": "P-SCS-05", "name": "scissors",       "oi_class": "Scissors",       "category": "cutting",     "status": "active",     "bin": "C1"},
+    {"part_id": "P-CHS-06", "name": "chisel",         "oi_class": "Chisel",         "category": "cutting",     "status": "active",     "restricted": true, "bin": "C2"},
+    {"part_id": "P-FLS-07", "name": "flashlight",     "oi_class": "Flashlight",     "category": "electrical",  "status": "recalled",   "bin": "D1"},
+    {"part_id": "P-CAL-08", "name": "calculator",     "oi_class": "Calculator",     "category": "office",      "status": "active",     "bin": "E1"},
+    {"part_id": "P-STP-09", "name": "stapler",        "oi_class": "Stapler",        "category": "office",      "status": "active",     "bin": "E2"},
+    {"part_id": "P-TAP-10", "name": "adhesive tape",  "oi_class": "Adhesive tape",  "category": "consumable",  "status": "active",     "bin": "E3"},
+    {"part_id": "P-RUL-11", "name": "ruler",          "oi_class": "Ruler",          "category": "measuring",   "status": "active",     "note": "attention", "bin": "F1"},
+    {"part_id": "P-MOU-12", "name": "computer mouse", "oi_class": "Computer mouse", "category": "electronics", "status": "active",     "bin": "G1"},
+    {"part_id": "P-BLB-13", "name": "light bulb",     "oi_class": "Light bulb",     "category": "electrical",  "status": "discontinued", "bin": "D2"},
+    {"part_id": "P-KNF-14", "name": "knife",          "oi_class": "Knife",          "category": "cutting",     "status": "active",     "restricted": true, "bin": "C3"},
+    {"part_id": "P-PEN-15", "name": "pen",            "oi_class": "Pen",            "category": "office",      "status": "active",     "bin": "E4"}
+  ],
+  "unknown_classes": [
+    {"oi_class": "Teddy bear",    "role": "unknown_val"},
+    {"oi_class": "Banana",        "role": "unknown_val"},
+    {"oi_class": "Watch",         "role": "unknown_val"},
+    {"oi_class": "Apple",         "role": "unknown_test"},
+    {"oi_class": "Mug",           "role": "unknown_test"},
+    {"oi_class": "Mobile phone",  "role": "unknown_test"},
+    {"oi_class": "Spoon",         "role": "unknown_test"}
+  ],
+  "per_unknown_class": 12,
+  "extra_part_names": [
+    "torque wrench", "soldering iron", "multimeter", "hex key set", "utility knife", "caliper",
+    "wire stripper", "socket set", "hacksaw", "file", "clamp", "spirit level", "tape measure",
+    "glue gun", "heat gun", "pliers", "crimping tool", "allen key", "rivet gun", "bench vise",
+    "angle grinder", "jigsaw", "sandpaper pack", "safety goggles", "work gloves", "cable ties",
+    "drill bit set", "oscilloscope probe", "label printer", "staple gun", "box cutter", "mallet",
+    "pipe wrench", "nut driver", "punch", "tin snips", "deburring tool", "feeler gauge",
+    "thread gauge", "magnetic pickup tool"
+  ]
+}

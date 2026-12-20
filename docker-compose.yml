@@ -1,0 +1,68 @@
+# Smart camera swarm: orchestrator + 3 children (+ optional parent for escalation).
+#   docker compose up --build          -> dashboard on http://localhost:8000
+#   docker compose --profile parent up  -> also runs the parent (Ollama) for escalation
+#
+# Network design = proof of "offline at run time":
+#   `swarm` is internal: true -> containers on it have NO route to the internet.
+#   Children are ONLY on `swarm`. The orchestrator is also on `edge` so the host
+#   can reach the dashboard; its own outbound calls are blocked by SMARTCAM_OFFLINE=1.
+x-child: &child
+  build: { context: ., dockerfile: docker/Dockerfile }
+  image: smartcam:1.0
+  volumes: ["./artifacts:/app/artifacts:ro"]
+  networks: [swarm]
+  restart: unless-stopped
+  environment: &childenv
+    ORCHESTRATOR_URL: http://orchestrator:8000
+
+services:
+  see:
+    <<: *child
+    environment: { <<: *childenv, CHILD: see, SEE_BACKEND: "${SEE_BACKEND:-pt}" }
+    command: uvicorn smartcam.services.children_app:app --host 0.0.0.0 --port 8001
+    healthcheck: { test: ["CMD", "curl", "-fs", "http://localhost:8001/health"], interval: 10s, retries: 12, start_period: 20s }
+
+  recognise:
+    <<: *child
+    environment: { <<: *childenv, CHILD: recognise }
+    command: uvicorn smartcam.services.children_app:app --host 0.0.0.0 --port 8002
+    healthcheck: { test: ["CMD", "curl", "-fs", "http://localhost:8002/health"], interval: 10s, retries: 12, start_period: 30s }
+
+  decide:
+    <<: *child
+    environment: { <<: *childenv, CHILD: decide }
+    command: uvicorn smartcam.services.children_app:app --host 0.0.0.0 --port 8003
+    healthcheck: { test: ["CMD", "curl", "-fs", "http://localhost:8003/health"], interval: 10s, retries: 18, start_period: 60s }
+
+  orchestrator:
+    image: smartcam:1.0
+    build: { context: ., dockerfile: docker/Dockerfile }
+    command: uvicorn smartcam.services.orchestrator_app:app --host 0.0.0.0 --port 8000
+    environment:
+      CHILDREN_MODE: http
+      SMARTCAM_DB: /app/runtime/catalogue.sqlite
+      PARENT_FALLBACK: "${PARENT_FALLBACK:-0}"
+      OLLAMA_URL: http://parent:11434
+      DEBOUNCE: "${DEBOUNCE:-0}"
+    volumes: ["./artifacts:/app/artifacts:ro", "runtime:/app/runtime"]
+    entrypoint: ["sh", "-c", "[ -f /app/runtime/catalogue.sqlite ] || cp /app/artifacts/catalogue.sqlite /app/runtime/; exec \"$$@\"", "--"]
+    ports: ["8000:8000"]
+    networks: [swarm, edge]
+    depends_on:
+      see: { condition: service_healthy }
+      recognise: { condition: service_healthy }
+      decide: { condition: service_healthy }
+    restart: unless-stopped
+
+  parent:   # optional escalation target, same parent model used for labelling
+    profiles: ["parent"]
+    image: ollama/ollama:latest
+    volumes: ["${OLLAMA_MODELS:-~/.ollama}:/root/.ollama"]
+    networks: [swarm]
+
+networks:
+  swarm: { internal: true }
+  edge: {}
+
+volumes:
+  runtime: {}

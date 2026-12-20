@@ -1,0 +1,8 @@
+# Build / training machine: runtime + training, export, evaluation and test tools
+-r runtime.txt
+peft==0.22.0
+accelerate==1.16.0
+onnx==1.24.0
+onnxslim==0.1.101
+matplotlib==3.11.2
+pytest==9.2.0

@@ -1,0 +1,133 @@
+{
+  "images": 122,
+  "with_decide": false,
+  "perturbations": {
+    "clean": {
+      "correct_autonomous": 29,
+      "escalated": 72,
+      "missed": 66,
+      "wrong_autonomous_actions": 1,
+      "precision_of_autonomous_actions": 0.967,
+      "unknown_correctly_escalated": 0.973,
+      "latency_p50_ms": 161.9
+    },
+    "blur_sigma4": {
+      "correct_autonomous": 10,
+      "escalated": 39,
+      "missed": 118,
+      "wrong_autonomous_actions": 1,
+      "precision_of_autonomous_actions": 0.909,
+      "unknown_correctly_escalated": 0.938,
+      "latency_p50_ms": 91.7
+    },
+    "dark_25pct": {
+      "correct_autonomous": 28,
+      "escalated": 65,
+      "missed": 74,
+      "wrong_autonomous_actions": 1,
+      "precision_of_autonomous_actions": 0.966,
+      "unknown_correctly_escalated": 0.969,
+      "latency_p50_ms": 118.0
+    },
+    "overexposed": {
+      "correct_autonomous": 21,
+      "escalated": 66,
+      "missed": 81,
+      "wrong_autonomous_actions": 0,
+      "precision_of_autonomous_actions": 1.0,
+      "unknown_correctly_escalated": 1.0,
+      "latency_p50_ms": 124.5
+    },
+    "gaussian_noise": {
+      "correct_autonomous": 8,
+      "escalated": 38,
+      "missed": 122,
+      "wrong_autonomous_actions": 0,
+      "precision_of_autonomous_actions": 1.0,
+      "unknown_correctly_escalated": 1.0,
+      "latency_p50_ms": 90.1
+    },
+    "jpeg_q10": {
+      "correct_autonomous": 14,
+      "escalated": 57,
+      "missed": 96,
+      "wrong_autonomous_actions": 1,
+      "precision_of_autonomous_actions": 0.933,
+      "unknown_correctly_escalated": 0.958,
+      "latency_p50_ms": 95.3
+    },
+    "rotate_90": {
+      "correct_autonomous": 3,
+      "escalated": 6,
+      "missed": 159,
+      "wrong_autonomous_actions": 0,
+      "precision_of_autonomous_actions": 1.0,
+      "unknown_correctly_escalated": 1.0,
+      "latency_p50_ms": 94.0
+    },
+    "occlusion_30pct_centre": {
+      "correct_autonomous": 9,
+      "escalated": 47,
+      "missed": 112,
+      "wrong_autonomous_actions": 0,
+      "precision_of_autonomous_actions": 1.0,
+      "unknown_correctly_escalated": 1.0,
+      "latency_p50_ms": 142.7
+    },
+    "low_resolution_6x": {
+      "correct_autonomous": 11,
+      "escalated": 44,
+      "missed": 112,
+      "wrong_autonomous_actions": 1,
+      "precision_of_autonomous_actions": 0.917,
+      "unknown_correctly_escalated": 0.941,
+      "latency_p50_ms": 90.8
+    },
+    "distractor_patch": {
+      "correct_autonomous": 23,
+      "escalated": 71,
+      "missed": 73,
+      "wrong_autonomous_actions": 1,
+      "precision_of_autonomous_actions": 0.958,
+      "unknown_correctly_escalated": 0.971,
+      "latency_p50_ms": 146.6
+    }
+  },
+  "edge_cases": {
+    "empty_grey_bench": {
+      "objects": 0,
+      "acted": 0,
+      "status": "empty",
+      "latency_ms": 40.7
+    },
+    "black_frame": {
+      "objects": 0,
+      "acted": 0,
+      "status": "empty",
+      "latency_ms": 42.2
+    },
+    "white_frame": {
+      "objects": 1,
+      "acted": 0,
+      "status": "ok",
+      "latency_ms": 82.0
+    },
+    "random_noise": {
+      "objects": 0,
+      "acted": 0,
+      "status": "empty",
+      "latency_ms": 42.5
+    },
+    "wood_texture": {
+      "objects": 1,
+      "acted": 0,
+      "status": "ok",
+      "latency_ms": 85.9
+    },
+    "garbage_bytes": {
+      "objects": 0,
+      "acted": 0,
+      "status": "degraded"
+    }
+  }
+}

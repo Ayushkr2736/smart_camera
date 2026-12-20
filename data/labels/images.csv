@@ -1,0 +1,468 @@
+image_id,oi_split,primary_class
+fe04d21ad287f891,train,Chisel
+4f9dddec9e61a10d,train,Chisel
+1c9c30bbe43ff9b0,train,Chisel
+bac4be698141a568,train,Chisel
+01e9f5cbd60dddfc,train,Chisel
+efaf20ab4e29929f,train,Chisel
+e6fc96ce7b4403a1,validation,Chisel
+85e18911d236590b,train,Chisel
+03702f8205edcb39,train,Chisel
+7be7ff3adf49667f,train,Chisel
+86c3f9cf4622e756,train,Chisel
+a25c55e9240b6db6,train,Chisel
+15250689561e23e3,train,Chisel
+0d93eeb2beded8ad,train,Chisel
+74b9ae9a2fdb54e6,train,Chisel
+59e77b14fd065919,train,Chisel
+2b81a70cbec0b990,train,Chisel
+5c54af3b28fc4014,train,Chisel
+5bd4b7b517536615,train,Chisel
+01e80d7cf80f3921,train,Screwdriver
+7748c1a164e026a1,train,Screwdriver
+07bdf29162677236,train,Screwdriver
+09df63bd01367ca3,validation,Screwdriver
+c1fb638b9938a284,train,Screwdriver
+02a90407e6bf3ef8,train,Screwdriver
+66a3beb56e4ca812,train,Screwdriver
+274112131556f171,train,Screwdriver
+a89c4e2c9e92d57b,train,Screwdriver
+4362aebc502d522b,train,Screwdriver
+815c60dd718f4af7,train,Screwdriver
+039d98c90d183417,train,Screwdriver
+781e5078e4428fac,train,Screwdriver
+e374045a80e99928,train,Screwdriver
+96f329e042e6adaf,train,Screwdriver
+27fe462517cc2469,train,Screwdriver
+9f60c5b522ff7460,train,Screwdriver
+8abe387edad1ab14,train,Screwdriver
+05c875fdc13a93cb,train,Screwdriver
+134f5428710fad6b,train,Screwdriver
+479949d71534d9ab,train,Screwdriver
+847e277c728ea051,train,Screwdriver
+1f10b3e18c251566,train,Screwdriver
+481f14efd2b4236a,train,Screwdriver
+27753d996a207805,train,Screwdriver
+3fa576eab76949a8,train,Screwdriver
+7b3d2c79ef4d49d3,train,Stapler
+876b56f7ac7d337e,train,Stapler
+e0ef6207ce514808,train,Stapler
+26a60ccdccd33dc6,train,Stapler
+781d77bcc9e1e8ae,train,Stapler
+7f5b6abb1c8aadb9,train,Stapler
+fa74fc60488a2258,train,Stapler
+ff564da8837c7a58,train,Stapler
+2c599ebb1756c543,train,Stapler
+1365bbfef0239d30,train,Stapler
+5a7f99d34a1a6fdb,train,Stapler
+69cade5e8a1cad48,train,Stapler
+ee4c1458d836ebf0,train,Stapler
+1aa147d84de9890a,train,Stapler
+2ee5c27a91b97e67,train,Stapler
+14a87022525674ee,test,Stapler
+ee54d31461704eed,train,Stapler
+ed56f700b6b7b9cc,train,Stapler
+ca4d7f31441ffbe7,train,Stapler
+a6564f50db176548,train,Stapler
+204e8a14bf357d85,train,Stapler
+077781cc5504fbfa,train,Stapler
+94c9dc0530533549,train,Stapler
+05c1d28f4c5cf49d,train,Stapler
+bc934f983f24a0bf,train,Stapler
+417a49448c8e561b,train,Stapler
+06f543da5a8614ca,train,Wrench
+0c696af549519a32,train,Wrench
+144896df25937d68,train,Wrench
+a1cdc266831f6fe7,train,Wrench
+823d9d10e0efb479,train,Wrench
+8a9d862acec27039,train,Wrench
+e5055c58a1d61dae,train,Wrench
+d56c58a7688b781d,train,Wrench
+56249ddb04518cad,train,Wrench
+e717647025990354,train,Wrench
+2fad02eec077e36b,train,Wrench
+e8321ee04157a465,train,Wrench
+ed280425a08b288a,test,Wrench
+0d7d9541fa283f57,train,Wrench
+5222ec53aa5874d2,train,Wrench
+1628e84283b0acea,train,Wrench
+a39d5d92c7c824a6,train,Wrench
+001c6f8dc90f4552,train,Wrench
+31cc9cd83d8b000b,train,Wrench
+f180379b26672e36,train,Wrench
+9a0e7d1049dde016,train,Wrench
+c343610f7da9e714,train,Wrench
+d392d936f2bc77cb,train,Wrench
+0290c1e6d40f0666,train,Wrench
+eee8d44bfe78b703,train,Wrench
+84b991dc80edd001,train,Wrench
+53a7547a04aec587,train,Flashlight
+2914a357e04fdc8f,validation,Flashlight
+062deedbd6a26c57,train,Flashlight
+8d2c02f4d965bd6a,test,Flashlight
+4362a1de39f730b5,test,Flashlight
+1f40f41fc5c3f025,train,Flashlight
+13a34c70ed0e1c63,train,Flashlight
+d7aacf982f5d7594,test,Flashlight
+b3530d1a32025a01,train,Flashlight
+44748a6603eb43c5,train,Flashlight
+e55976562bb4783e,train,Flashlight
+14080a71cbc9b3b9,train,Flashlight
+0af888298b06c828,test,Flashlight
+386e09380c247554,train,Flashlight
+0b2ecd8bae092a65,train,Flashlight
+521557c2ab7e5954,train,Flashlight
+7b5c316017bd6031,train,Flashlight
+5916e48f5355ef43,train,Flashlight
+106edf48e1ec08fd,train,Flashlight
+a828b27d820872ba,train,Flashlight
+384bdc29b57e6b0b,train,Flashlight
+001e61db0f5130d9,train,Flashlight
+f869f1916253a792,train,Flashlight
+cfd0c9a8638d71ef,validation,Flashlight
+be3a47c20a709b07,train,Flashlight
+4b059ddbfa39c768,train,Flashlight
+6ccffc552ef284e6,train,Adhesive tape
+cd35c572868ceab0,train,Adhesive tape
+90a58bb45bb51742,train,Adhesive tape
+971f6d6d9adc0fa8,train,Adhesive tape
+49497fa71bf866cb,train,Adhesive tape
+737061dd3ad2b080,train,Adhesive tape
+059f992134ceefb2,train,Adhesive tape
+8d93418dddfff9a5,train,Adhesive tape
+6f431f9ddada8a4b,train,Adhesive tape
+99b52ec275aeb875,train,Adhesive tape
+6d725aed28dd3468,train,Adhesive tape
+c2945b68c690e5c3,train,Adhesive tape
+e9407d870b61ec09,train,Adhesive tape
+bee556ffc1e1bcd7,train,Adhesive tape
+4ba85e4b9b76586c,train,Adhesive tape
+cc83310c53a68798,train,Adhesive tape
+0de2da2ecf634049,train,Adhesive tape
+3119a3f90db35572,train,Adhesive tape
+c4fa68e6ee8043cd,train,Adhesive tape
+5f5adbd574235a4d,train,Adhesive tape
+6741fb7bdca17a3f,train,Adhesive tape
+253c1627edc7f6bb,train,Adhesive tape
+00465c66068600a8,train,Adhesive tape
+26655d1ea335ba73,train,Adhesive tape
+15933d23a691031d,train,Adhesive tape
+adcf3466be21526a,train,Adhesive tape
+0d3a194991fa3390,train,Hammer
+1a004eaf5b26ac1b,train,Hammer
+470dd3301028dcb8,train,Hammer
+ce009759bc891fc1,train,Hammer
+5292de36c6093cae,train,Hammer
+9b2c53ecc6c596a3,train,Hammer
+1979fab9df9dd432,train,Hammer
+c56ee63069374df9,train,Hammer
+118ca4644ff1d5e6,train,Hammer
+602193923154b687,train,Hammer
+9c13112091f72f7e,train,Hammer
+5ff6f97556212b72,train,Hammer
+1eba02d7f32ea706,train,Hammer
+4dda68611d5a1cd2,train,Hammer
+89dc30f13e18701a,train,Hammer
+0e7016a51f459667,train,Hammer
+06007c80185794eb,train,Hammer
+3dcc008ebebc6374,train,Hammer
+8d3782a676618f95,train,Hammer
+0eee0c084911664d,train,Hammer
+41e83c9ec1778842,train,Hammer
+7873013b7689aa02,train,Hammer
+1e9bd66f98a98b3d,train,Hammer
+ad86d310d42759b4,train,Hammer
+68bf463e4d9d1383,train,Hammer
+03c14d93aeeb7691,train,Hammer
+0b07b8547c04cddf,train,Drill (Tool)
+ed4cffda1e9c8662,train,Drill (Tool)
+23462e0735050f06,train,Drill (Tool)
+de0300147d7298b0,train,Drill (Tool)
+f4fc517e591b669b,train,Drill (Tool)
+e31e03ec3ca0e331,train,Drill (Tool)
+5b6096dc860be3ec,train,Drill (Tool)
+584ca361a70496dc,train,Drill (Tool)
+ab2b126b311cf7da,train,Drill (Tool)
+73029336967391e0,train,Drill (Tool)
+a056e3cfcd1b04f8,train,Drill (Tool)
+52c6cb95990757a8,train,Drill (Tool)
+f5e088ba5cbf6de6,train,Drill (Tool)
+15d6b86f17fffa43,train,Drill (Tool)
+abc9d19bc76cbb75,train,Drill (Tool)
+7dbf44081cd9f979,train,Drill (Tool)
+62320c18e368fe84,train,Drill (Tool)
+7726701cd15b2be9,train,Drill (Tool)
+cdb2b8caeb9458d1,train,Drill (Tool)
+c57f59aef782b167,train,Drill (Tool)
+1eacddedf1779e5b,train,Drill (Tool)
+e82cbf4e4e8a567f,train,Drill (Tool)
+3a7c17023688c7ca,train,Drill (Tool)
+a1e71b6f03468bcd,train,Drill (Tool)
+030cea12e4e1af55,train,Drill (Tool)
+7347254e6c98ea25,train,Drill (Tool)
+07e3682936c1ec56,train,Calculator
+c4b575c832eb54fb,test,Calculator
+1d073276028b90ac,test,Calculator
+e5685ab32c25090b,test,Calculator
+e23144626feb87bc,train,Calculator
+90df200f25b204ec,validation,Calculator
+0366bc74129b4f8c,train,Calculator
+adb17fbb4752e35f,train,Calculator
+0c334bb4e67f9448,train,Calculator
+5e1d9e0ca6a12172,train,Calculator
+42b627d053171f67,train,Calculator
+dc02d3c9646b4378,train,Calculator
+287e556a7498dbde,test,Calculator
+f795808609ec89c8,train,Calculator
+c8d0d82f9b341f8a,train,Calculator
+403f5d18b9108bb6,train,Calculator
+e199e1574f74c4ac,train,Calculator
+166795a38b4a5c0a,test,Calculator
+143f78f4150ae63d,train,Calculator
+9656cf0ff4214ff6,train,Calculator
+45a23d6b28c34952,test,Calculator
+5e20edfd4836b87f,train,Calculator
+5251debd9deb1e83,train,Calculator
+2112d352b15a2074,train,Calculator
+b38cdb7ae9b41000,train,Calculator
+43e76e7fefc42267,train,Calculator
+54bb0044b2afe1b1,train,Light bulb
+f775f53d8a66b8b0,train,Light bulb
+157a69e616220d6f,test,Light bulb
+b65d0ba255e8f66e,train,Light bulb
+99b6866a4bcc327f,train,Light bulb
+3e88c10c1f7ae5da,train,Light bulb
+898e4cf222156837,train,Light bulb
+c1eaaad1af69a0ec,train,Light bulb
+0ee5625c25cc2a30,test,Light bulb
+dc63c5c36be1edce,train,Light bulb
+635e157009e69d8b,train,Light bulb
+4f1a40a4aa09f879,train,Light bulb
+df9ea78ce7db5f76,validation,Light bulb
+b4a6eeeb6dc5a448,test,Light bulb
+3fcf24a06e61d9f3,train,Light bulb
+3bbf5bbcbd1512c3,train,Light bulb
+56bf9c10721c1135,train,Light bulb
+24e6bf413f2a985b,train,Light bulb
+314f108855da2433,train,Light bulb
+2cfb86e58b4a4016,train,Light bulb
+6bedcc765ac2b7d6,train,Light bulb
+e4bd3b1c73e89d7f,test,Light bulb
+8d4a01fc42712463,train,Light bulb
+594dc7d146104456,train,Light bulb
+927dc0bb9819b3e5,train,Light bulb
+1e8dd45113e1c46d,test,Light bulb
+f014a4a5907d926c,train,Scissors
+8bb1a6a6194b643a,train,Scissors
+2c11ab9c97b18bde,train,Scissors
+99e98d02841f8cc2,train,Scissors
+ba5182360c88597a,train,Scissors
+0a60804b4ad7e329,train,Scissors
+2b1e106c488c0c13,train,Scissors
+f79cb0bfd8807f2a,train,Scissors
+6c2d1c8b7a73e18d,train,Scissors
+5a71eb1661d3246e,train,Scissors
+1121d4176822178a,train,Scissors
+4cf439d71969bf08,train,Scissors
+03e7a11797de44ae,train,Scissors
+0729e3cb5953e65b,train,Scissors
+64037f58cfe3ea9d,train,Scissors
+2c23d1d4d1a12c5d,train,Scissors
+5384c83bcc0cd7b7,train,Scissors
+d74f1cf160521665,train,Scissors
+d8b21c7c18b9e21f,train,Scissors
+310192cb7c99bd11,validation,Scissors
+f9edd33f49866b79,train,Scissors
+9784ca505160fdda,train,Scissors
+1dbdf73ff63697b7,test,Scissors
+93c56b102008673b,train,Scissors
+caf2a691ea39874a,train,Scissors
+0665cd6767d4c327,train,Scissors
+1fdb9ba87ce6506d,train,Ruler
+ce5aff5b19d4f0ea,train,Ruler
+29fa74057214c669,train,Ruler
+23de66ad78278ab8,train,Ruler
+078f5b3c3da7c7fc,train,Ruler
+10831925755a724d,train,Ruler
+26c850516ac577f7,train,Ruler
+78773180b7580290,train,Ruler
+c0388d0395926494,test,Ruler
+04fda31a8b91f99b,train,Ruler
+a1056a4de45ab9b6,train,Ruler
+0034f52bcd0a54be,train,Ruler
+a7bfe4cdc8ee8068,train,Ruler
+8a4fed9a4139092c,train,Ruler
+932a6a869574cdf2,train,Ruler
+23cc9f1315824855,test,Ruler
+dd32cae94a4253b3,train,Ruler
+326460cce95af6b2,train,Ruler
+74fd0d0f3873b0d6,train,Ruler
+f982dad5dd86ae0b,train,Ruler
+2e5f8a9e00e2903e,train,Ruler
+41cb220ede313d68,train,Ruler
+0dd3535587794996,train,Ruler
+0d705c2cabdfdc69,train,Ruler
+cafce599b5f8bad8,train,Ruler
+1359e6657004411b,validation,Ruler
+738c8483835ef3f3,train,Banana
+9e8e450b879429df,train,Banana
+927f662001948e85,train,Banana
+d9dbe693bbac5e9f,train,Banana
+5e679ed04fed7db2,train,Banana
+3f1f25754abd7e6b,train,Banana
+bf04b661960d0947,train,Banana
+67df5ace00052cc1,train,Banana
+feb0236c0b6281a9,train,Banana
+e651d00d4bac29f4,train,Banana
+7ca018213629ff5a,train,Banana
+100940397939f11e,train,Banana
+5b909d92a8e958ed,train,Computer mouse
+2177968de26108bb,train,Computer mouse
+e043920f554972ef,train,Computer mouse
+f2d53bbf9987ec30,train,Computer mouse
+5e04f87aedf56b48,train,Computer mouse
+0cce561ebcd7d699,train,Computer mouse
+65cb28a0412e7958,train,Computer mouse
+0a51fd1a18528f7f,test,Computer mouse
+1d4f1e7dda33a4a9,train,Computer mouse
+369abd9b52e43d5a,train,Computer mouse
+bbab8026793bfe00,train,Computer mouse
+753ea11ed4c2f796,train,Computer mouse
+0e59aa3a29365552,train,Computer mouse
+c28008013ec7db59,test,Computer mouse
+4561a031dc3cc746,train,Computer mouse
+058aba79732f5a04,train,Computer mouse
+01679a88ce1ed69e,train,Computer mouse
+dd878b1089326be1,test,Computer mouse
+6c4480ad2b1bc930,train,Computer mouse
+8fe5916688c14275,train,Computer mouse
+6992abc159cbc19e,train,Computer mouse
+1af719ca7dc88e51,train,Computer mouse
+1cbeb03e6efca760,test,Computer mouse
+e14d999df3152649,train,Computer mouse
+277497a1666b8800,train,Computer mouse
+3a1fd03ca8b3ece8,train,Computer mouse
+e1805a3977f44cfb,train,Apple
+ec27531967696a52,test,Apple
+dd95ee5a42971197,train,Apple
+188579ecec6d3faa,train,Apple
+f6d564bd1a412584,validation,Apple
+104dc7cf58ff7298,train,Apple
+bb199b34c5805576,test,Apple
+1aec902b1a6e3dc2,test,Apple
+520751701a4f5a7c,train,Apple
+a741179a0cf5aab0,test,Apple
+02cc329ef3f1f7fb,train,Apple
+cfe6cb38a72a4397,test,Apple
+8d4a3c93093ed6c9,train,Knife
+0d854d62b14b9b92,validation,Knife
+66913729a0c61b51,validation,Knife
+1909fcdcdc54d91e,train,Knife
+dd701c45824bb172,train,Knife
+543e74fc3dfed7c7,train,Knife
+8e80ff0b234aea2e,train,Knife
+15b1f000dfae5658,train,Knife
+856328045088bb94,test,Knife
+f4081f4ba208771a,train,Knife
+088af1925dd38378,train,Knife
+2090ed2cec0836b6,train,Knife
+808f194f9a863fe8,train,Knife
+89af2ca1aab6be8c,test,Knife
+270fe3cf8a833f17,train,Knife
+6c871ac98cd21d04,test,Knife
+957656f2c142ee17,train,Knife
+3ed73e841f8aa182,train,Knife
+b6e2ff26a4f26301,train,Knife
+ee32b6dbc8e67f35,train,Knife
+af403410b6934966,validation,Knife
+5371b3e48c6d1f5c,test,Knife
+03d51a7823b79dfc,train,Knife
+00e57fff9d65a8a2,train,Knife
+6c9802aec7cf747d,train,Knife
+ea90a29eb9a4b525,train,Knife
+ef3626518bfb0813,train,Pen
+884d7f506677cbbb,train,Pen
+c291bf9f43981a3d,train,Pen
+022080e4ade97180,train,Pen
+fe5c3c2683ca086c,train,Pen
+69900d80372fcdbf,train,Pen
+acccc4e92d1d2847,train,Pen
+c129f154c86a6cb9,train,Pen
+09377382ec04a847,train,Pen
+6cde7d312780c7cb,validation,Pen
+197abd5658cba158,train,Pen
+815dfe3199230517,train,Pen
+b942ec27de4aca3a,train,Pen
+e801b7d8837d7e8c,train,Pen
+67c5a8c8f71b6acf,train,Pen
+0a2d60b6476dd3b6,train,Pen
+404afafd43b273e8,train,Pen
+016da5f9bdbfed5a,train,Pen
+329e94a6b04a5a40,train,Pen
+54ff2279789dcd93,test,Pen
+6c488a7104559da2,test,Pen
+41976cd4d62bb04e,train,Pen
+608d3c0c0fc6f4d0,train,Pen
+2bb3b46583396afd,train,Pen
+2782dbc1bef4dcb2,train,Pen
+18746eb1d55b016b,train,Pen
+a00b61e302334fb0,validation,Teddy bear
+064f08085a6c289e,train,Teddy bear
+06484b88c5555a12,train,Teddy bear
+adf85960dccb93b6,train,Teddy bear
+258608ae0a6e7253,train,Teddy bear
+e23cb448863fdc9a,train,Teddy bear
+9d046990b4f620c8,train,Teddy bear
+bd9dbd04af80b408,train,Teddy bear
+b65a453c10500f82,train,Teddy bear
+10484639fb162768,train,Teddy bear
+34f7030f1a9eb95f,validation,Teddy bear
+dfad2b0fa4ef371e,train,Teddy bear
+4b8bd0cfaf196a35,train,Spoon
+ad8f8fc4ba3a04ed,train,Spoon
+b7340f0b2a0af998,test,Spoon
+9c945f0c8269776c,test,Spoon
+3d030db0f29a8ca7,train,Spoon
+8ddae2ac20c6911f,train,Spoon
+510e8f9253c867b4,train,Spoon
+0cc230a10644a4c7,train,Spoon
+1b797fa4b35bfa5f,train,Spoon
+7cb39fd3bde72454,train,Spoon
+3d4244d83e4b2071,train,Spoon
+bdaab37bad53646f,test,Spoon
+53244186e0123daa,train,Watch
+0883905cc65838df,train,Watch
+78ff3ddfb4c5c36f,train,Watch
+d3dedef151f2446e,train,Watch
+b2e619d7fb45e897,train,Watch
+a7fabb3bd4936e1d,train,Watch
+60a49d5f9b412838,train,Watch
+c4faa881d05168fd,train,Watch
+1f0740e109077d22,train,Watch
+4f092f2a6cf4a565,train,Watch
+8dd472da013d0cd2,train,Watch
+d26e01fa01d8b14a,train,Watch
+03834fe53189e700,train,Mug
+793bae4807fe01d2,train,Mug
+c4e1de1efff83cd4,test,Mug
+21dd3a1c2da2a765,train,Mug
+a4d2cf44205fe034,train,Mug
+957e46fa0bc32f73,train,Mug
+dd3ffb8bb2426388,train,Mug
+2b95cdf4f530b160,train,Mug
+8b94367e79f76929,train,Mug
+beaaa9a495f5756f,train,Mug
+9f09544a192ee02f,train,Mug
+608bb719d128fbbe,train,Mug
+ecf52820d79d06cc,train,Mobile phone
+126a8964ac4b8812,train,Mobile phone
+e4d37e6a824c4d8a,train,Mobile phone
+6ce294bb367476f6,train,Mobile phone
+d8b6bad3d2c47e15,train,Mobile phone
+008230603abe6ff1,train,Mobile phone
+e0186c1c62818654,train,Mobile phone
+0732662db082423f,test,Mobile phone
+02b3edc84a087b53,train,Mobile phone
+386d033d0aad48d7,train,Mobile phone
+380eb342bc0b4d9d,train,Mobile phone
+01b32704f5a7cc89,train,Mobile phone

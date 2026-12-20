@@ -1,0 +1,5 @@
+{
+  "3_failure": "Mobile phone (not in catalogue) log_part as P-CAL-08: WRONG autonomous action",
+  "1_normal": "Screwdriver: acted correctly",
+  "2_low_confidence": "Apple (not in catalogue): escalated"
+}

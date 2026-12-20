@@ -1,0 +1,932 @@
+crop,image_id,split,parent_part_id,parent_name,parent_description,human_part_id,primary_class
+fe04d21ad287f891_0.jpg,fe04d21ad287f891,train,other,woodworking tool with wooden handle and刃,a woodworking tool with a wooden handle and a sharp刃,,Chisel
+4f9dddec9e61a10d_0.jpg,4f9dddec9e61a10d,train,other,woodworking tools set up in a wooden box,"a collection of chisels and other woodworking tools neatly arranged in a wooden,",,Chisel
+4f9dddec9e61a10d_1.jpg,4f9dddec9e61a10d,train,other,woodworking tools set up in a wooden box,"a collection of chisels and other woodworking tools neatly arranged in a wooden,",P-CHS-06,Chisel
+1c9c30bbe43ff9b0_0.jpg,1c9c30bbe43ff9b0,train,P-DRL-04,yellow drill with black handle and black,yellow and black power drill,P-DRL-04,Chisel
+1c9c30bbe43ff9b0_1.jpg,1c9c30bbe43ff9b0,train,other,metal tool,long metal tool with blue tip,P-CHS-06,Chisel
+1c9c30bbe43ff9b0_2.jpg,1c9c30bbe43ff9b0,train,other,metal tool,short metal tool with black tip,P-CHS-06,Chisel
+bac4be698141a568_0.jpg,bac4be698141a568,train,P-CHS-06,wood chisel,sharp tool for carving wood,,Chisel
+bac4be698141a568_1.jpg,bac4be698141a568,train,other,wood piece,wooden block for carving,,Chisel
+bac4be698141a568_2.jpg,bac4be698141a568,train,other,wood piece,wooden block for carving,,Chisel
+01e9f5cbd60dddfc_0.jpg,01e9f5cbd60dddfc,val,other,wooden plank on a workbench,a piece of wood lying flat on a surface,,Chisel
+01e9f5cbd60dddfc_1.jpg,01e9f5cbd60dddfc,val,other,wooden plank on a workbench,a piece of wood standing upright on a surface,,Chisel
+efaf20ab4e29929f_0.jpg,efaf20ab4e29929f,train,P-CHS-06,wood chisel with wooden handle and metal,hand tool for woodworking,P-CHS-06,Chisel
+e6fc96ce7b4403a1_0.jpg,e6fc96ce7b4403a1,train,other,saw on tablecloth on workbench on table.,saw on tablecloth on workbench on table.,,Chisel
+85e18911d236590b_0.jpg,85e18911d236590b,train,P-CHS-06,wooden-handled chisel or gouge tool,metallic blade with wooden handle,P-SCR-02,Chisel
+03702f8205edcb39_0.jpg,03702f8205edcb39,test,other,carved stone block,gray stone with intricate carvings,,Chisel
+03702f8205edcb39_1.jpg,03702f8205edcb39,test,other,sculpting tool,black-handled sculpting tool,,Chisel
+7be7ff3adf49667f_0.jpg,7be7ff3adf49667f,train,P-CHS-06,wood chisel,metal tool with wooden handle,P-CHS-06,Chisel
+7be7ff3adf49667f_1.jpg,7be7ff3adf49667f,train,other,wood,long wooden plank,,Chisel
+86c3f9cf4622e756_0.jpg,86c3f9cf4622e756,val,other,wooden tool with metal tip,handy tool with wooden handle and metal tip,P-CHS-06,Chisel
+a25c55e9240b6db6_0.jpg,a25c55e9240b6db6,test,P-CHS-06,wood chisel with yellow handle and black,a chisel used for carving or shaping wood,P-CHS-06,Chisel
+a25c55e9240b6db6_1.jpg,a25c55e9240b6db6,test,P-HAM-01,hammer with black handle,a tool used for driving nails or hitting objects,P-HAM-01,Chisel
+15250689561e23e3_0.jpg,15250689561e23e3,train,other,paintbrush with wooden handle and metal),brush for painting or cleaning,,Chisel
+15250689561e23e3_1.jpg,15250689561e23e3,train,other,metal tool with wooden handle and metal),tool for construction or repair,,Chisel
+0d93eeb2beded8ad_0.jpg,0d93eeb2beded8ad,train,P-HAM-01,wooden piece with chisel and hammer on a,wooden piece with chisel and hammer on a,,Chisel
+0d93eeb2beded8ad_1.jpg,0d93eeb2beded8ad,train,P-HAM-01,hammer,hammer with a wooden handle and a metal head,P-HAM-01,Chisel
+74b9ae9a2fdb54e6_0.jpg,74b9ae9a2fdb54e6,test,P-CHS-06,chisel with metal handle and wooden ferr,metal chisel with wooden ferr on a metal handle,P-CHS-06,Chisel
+74b9ae9a2fdb54e6_1.jpg,74b9ae9a2fdb54e6,test,P-CHS-06,chisel with red handle,chisel with red plastic ferr and metal handle,,Chisel
+74b9ae9a2fdb54e6_2.jpg,74b9ae9a2fdb54e6,test,P-CHS-06,chisel with metal handle,metal chisel with metal handle,,Chisel
+74b9ae9a2fdb54e6_3.jpg,74b9ae9a2fdb54e6,test,other,metal file,metal file with metal handle,,Chisel
+74b9ae9a2fdb54e6_4.jpg,74b9ae9a2fdb54e6,test,other,metal file,metal file with metal handle,P-CHS-06,Chisel
+59e77b14fd065919_0.jpg,59e77b14fd065919,train,other,"blue tool with blue handle and blue tip,",blue tool with blue handle and blue tip,,Chisel
+59e77b14fd065919_1.jpg,59e77b14fd065919,train,other,black tool with purple handle and black,black tool with purple handle and black,,Chisel
+59e77b14fd065919_2.jpg,59e77b14fd065919,train,other,brown tool with black handle and brown,brown tool with black handle and brown,,Chisel
+59e77b14fd065919_3.jpg,59e77b14fd065919,train,other,brown tool with black handle and brown,brown tool with black handle and brown,P-CHS-06,Chisel
+59e77b14fd065919_4.jpg,59e77b14fd065919,train,other,brown tool with black handle and brown,brown tool with black handle and brown,,Chisel
+2b81a70cbec0b990_0.jpg,2b81a70cbec0b990,train,other,wooden tool handle,handle of a woodworking tool,,Chisel
+2b81a70cbec0b990_1.jpg,2b81a70cbec0b990,train,P-CHS-06,woodworking chisel,sharp tool for carving wood,P-CHS-06,Chisel
+5c54af3b28fc4014_0.jpg,5c54af3b28fc4014,test,other,wooden-handled tool with metal head and ,14mm socket,P-CHS-06,Chisel
+5c54af3b28fc4014_1.jpg,5c54af3b28fc4014,test,P-WRN-03,hand wrench,metal wrench with wooden handle,,Chisel
+5bd4b7b517536615_0.jpg,5bd4b7b517536615,train,P-CHS-06,wood chisel with blue handle and metal,a metal tool with a blue handle,P-CHS-06,Chisel
+5bd4b7b517536615_1.jpg,5bd4b7b517536615,train,other,wooden plank,a piece of wood with a rough texture,,Chisel
+01e80d7cf80f3921_0.jpg,01e80d7cf80f3921,train,P-SCR-02,screwdriver with red tip and black shaft,a tool with a red tip and black shaft,P-SCR-02,Screwdriver
+01e80d7cf80f3921_1.jpg,01e80d7cf80f3921,train,other,screws,small metal screws scattered on the surface,,Screwdriver
+01e80d7cf80f3921_2.jpg,01e80d7cf80f3921,train,other,screws,small metal screws scattered on the surface,,Screwdriver
+01e80d7cf80f3921_3.jpg,01e80d7cf80f3921,train,other,screws,small metal screws scattered on the surface,,Screwdriver
+7748c1a164e026a1_0.jpg,7748c1a164e026a1,train,P-SCR-02,black and yellow screwdriver with white膏,black and yellow screwdriver with white膏,,Screwdriver
+7748c1a164e026a1_1.jpg,7748c1a164e026a1,train,other,white paper,white paper,,Screwdriver
+07bdf29162677236_0.jpg,07bdf29162677236,train,P-DRL-04,screw on drill bit,metal screw with threading,,Screwdriver
+07bdf29162677236_1.jpg,07bdf29162677236,train,other,screw on table,small metal screw,,Screwdriver
+09df63bd01367ca3_0.jpg,09df63bd01367ca3,train,other,metal rod with green coating,"long, cylindrical metal rod with a green coating",P-SCR-02,Screwdriver
+09df63bd01367ca3_1.jpg,09df63bd01367ca3,train,other,metal rod,"long, cylindrical metal rod",,Screwdriver
+09df63bd01367ca3_2.jpg,09df63bd01367ca3,train,other,metal rod,"long, cylindrical metal rod",,Screwdriver
+c1fb638b9938a284_0.jpg,c1fb638b9938a284,train,P-SCR-02,red and black screwdriver with flat tip,red and black screwdriver with flat tip,P-SCR-02,Screwdriver
+02a90407e6bf3ef8_0.jpg,02a90407e6bf3ef8,val,P-SCR-02,black and red screwdriver with FRS logo,long-handled screwdriver with a black handle and red FRS logo,P-SCR-02,Screwdriver
+02a90407e6bf3ef8_1.jpg,02a90407e6bf3ef8,val,other,red and black playing card,A card with a red car and FRS logo,,Screwdriver
+02a90407e6bf3ef8_2.jpg,02a90407e6bf3ef8,val,other,black and white keychain,keychain with a black and white design,,Screwdriver
+66a3beb56e4ca812_0.jpg,66a3beb56e4ca812,train,P-SCR-02,screwdriver,black handle with red grip,,Screwdriver
+66a3beb56e4ca812_1.jpg,66a3beb56e4ca812,train,P-WRN-03,wrench,silver with red grip,,Screwdriver
+66a3beb56e4ca812_2.jpg,66a3beb56e4ca812,train,P-WRN-03,wrench,silver with red grip,,Screwdriver
+66a3beb56e4ca812_3.jpg,66a3beb56e4ca812,train,P-WRN-03,wrench,silver with red grip,,Screwdriver
+274112131556f171_0.jpg,274112131556f171,train,P-SCR-02,electric screwdriver,blue and black electric screwdriver,P-SCR-02,Screwdriver
+a89c4e2c9e92d57b_0.jpg,a89c4e2c9e92d57b,train,P-SCR-02,yellow screwdriver with black handle and,yellow screwdriver with black handle and,P-SCR-02,Screwdriver
+a89c4e2c9e92d57b_1.jpg,a89c4e2c9e92d57b,train,P-SCR-02,red screwdriver with orange handle and,red screwdriver with orange handle and,P-SCR-02,Screwdriver
+4362aebc502d522b_0.jpg,4362aebc502d522b,train,P-SCR-02,"yellow and black screwdriver with black,",sharp tip and black handle,P-SCR-02,Screwdriver
+815c60dd718f4af7_0.jpg,815c60dd718f4af7,train,P-SCS-05,scissors,black-handled scissors,P-SCS-05,Screwdriver
+815c60dd718f4af7_1.jpg,815c60dd718f4af7,train,P-SCR-02,phillips screwdriver,green-handled screwdriver,P-SCR-02,Screwdriver
+815c60dd718f4af7_2.jpg,815c60dd718f4af7,train,P-SCR-02,small screwdriver,metallic screwdriver,,Screwdriver
+039d98c90d183417_0.jpg,039d98c90d183417,train,P-SCR-02,Craftsman screwdriver with red handle,Tool for driving screws into wood or metal,P-SCR-02,Screwdriver
+781e5078e4428fac_0.jpg,781e5078e4428fac,test,P-SCR-02,screwdriver with red handle and flat tip,long-handled tool for driving screws,P-SCR-02,Screwdriver
+e374045a80e99928_0.jpg,e374045a80e99928,test,P-SCR-02,screwdriver with foam handle and metal,metallic screwdriver with foam handle,P-SCR-02,Screwdriver
+96f329e042e6adaf_0.jpg,96f329e042e6adaf,val,P-SCR-02,screwdriver with green handle and metal,tool for driving screws,P-SCR-02,Screwdriver
+27fe462517cc2469_0.jpg,27fe462517cc2469,train,other,black cylindrical object with hole in it,possibly a tool or a piece of equipment,P-SCR-02,Screwdriver
+9f60c5b522ff7460_0.jpg,9f60c5b522ff7460,train,other,removable tip tool with foam handle and ,metallic shaft and black foam grip,P-SCR-02,Screwdriver
+8abe387edad1ab14_0.jpg,8abe387edad1ab14,val,P-SCR-02,screwdriver,black and red screwdriver with 'Made in Germany' label,P-SCR-02,Screwdriver
+05c875fdc13a93cb_0.jpg,05c875fdc13a93cb,test,other,square metal plate with screws,a square metal plate with four screws,,Screwdriver
+05c875fdc13a93cb_1.jpg,05c875fdc13a93cb,test,other,wooden handle,a wooden handle attached to a door,,Screwdriver
+134f5428710fad6b_0.jpg,134f5428710fad6b,test,P-SCR-02,black-handled screwdriver on wooden base,black-handled screwdriver lying on a wooden surface,P-SCR-02,Screwdriver
+479949d71534d9ab_0.jpg,479949d71534d9ab,test,P-SCR-02,"red screwdriver with black handle and ""O","red screwdriver with black handle and ""O",P-SCR-02,Screwdriver
+479949d71534d9ab_1.jpg,479949d71534d9ab,test,P-SCR-02,black-handled screwdriver,black-handled screwdriver with yellow tip,P-SCR-02,Screwdriver
+479949d71534d9ab_2.jpg,479949d71534d9ab,test,P-SCR-02,yellow-handled screwdriver,yellow-handled screwdriver with black body,P-SCR-02,Screwdriver
+847e277c728ea051_0.jpg,847e277c728ea051,train,P-SCR-02,red-handled screwdriver with pencil in a,red-handled screwdriver with pencil in a,P-SCR-02,Screwdriver
+847e277c728ea051_1.jpg,847e277c728ea051,train,P-PEN-15,metallic pencil sharpener,metallic pencil sharpener,,Screwdriver
+1f10b3e18c251566_0.jpg,1f10b3e18c251566,train,P-SCR-02,screwdriver with yellow handle and metal,"long, metallic screwdriver with yellow plastic handle",P-SCR-02,Screwdriver
+1f10b3e18c251566_1.jpg,1f10b3e18c251566,train,P-SCR-02,red-handled screwdriver,"short, red-handled screwdriver with metal tip",P-SCR-02,Screwdriver
+481f14efd2b4236a_0.jpg,481f14efd2b4236a,train,P-SCR-02,screwdriver with red handle and black sh,a tool with a red handle and black sh,P-SCR-02,Screwdriver
+481f14efd2b4236a_1.jpg,481f14efd2b4236a,train,other,small white card,a small white card with blue and red symbols,,Screwdriver
+481f14efd2b4236a_2.jpg,481f14efd2b4236a,train,other,smartphone,a smartphone with a black screen and silver frame,,Screwdriver
+481f14efd2b4236a_3.jpg,481f14efd2b4236a,train,other,laptop,a white laptop with a closed lid,,Screwdriver
+27753d996a207805_0.jpg,27753d996a207805,train,P-SCR-02,pink-handled screwdriver with white tip,"long, thin, purple shaft with pink handle and white tip",P-SCR-02,Screwdriver
+3fa576eab76949a8_0.jpg,3fa576eab76949a8,train,P-SCR-02,screwdriver with orange handle and metal,tool for driving screws,P-SCR-02,Screwdriver
+7b3d2c79ef4d49d3_0.jpg,7b3d2c79ef4d49d3,train,P-STP-09,red stapler with Verizon logo and URL on,red stapler with Verizon logo and URL on,P-STP-09,Stapler
+876b56f7ac7d337e_0.jpg,876b56f7ac7d337e,train,P-STP-09,stapler with penny on top of it,stapler with a penny on top of it,P-STP-09,Stapler
+e0ef6207ce514808_0.jpg,e0ef6207ce514808,train,P-STP-09,stapler with staples inside it on a desk,stapler with staples inside it on a desk,P-STP-09,Stapler
+e0ef6207ce514808_1.jpg,e0ef6207ce514808,train,P-PEN-15,pens on a desk,pens on a desk,,Stapler
+e0ef6207ce514808_2.jpg,e0ef6207ce514808,train,P-PEN-15,blue pens on a desk,blue pens on a desk,,Stapler
+e0ef6207ce514808_3.jpg,e0ef6207ce514808,train,other,box on a desk,box on a desk,,Stapler
+e0ef6207ce514808_4.jpg,e0ef6207ce514808,train,other,box on a desk,box on a desk,,Stapler
+e0ef6207ce514808_5.jpg,e0ef6207ce514808,train,P-MOU-12,mouse on a desk,mouse on a desk,,Stapler
+26a60ccdccd33dc6_0.jpg,26a60ccdccd33dc6,train,P-STP-09,stapler with blue staple strip and metal,stapler with blue staple strip and metal,P-STP-09,Stapler
+781d77bcc9e1e8ae_0.jpg,781d77bcc9e1e8ae,test,P-STP-09,"stapler with blue body and black handle,",stapler with blue body and black handle,P-STP-09,Stapler
+781d77bcc9e1e8ae_1.jpg,781d77bcc9e1e8ae,test,P-STP-09,stapler with grey body and gold handle,stapler with grey body and gold handle,P-STP-09,Stapler
+781d77bcc9e1e8ae_2.jpg,781d77bcc9e1e8ae,test,P-TAP-10,"tape dispenser with grey body and brown,",tape dispenser with grey body and brown,,Stapler
+7f5b6abb1c8aadb9_0.jpg,7f5b6abb1c8aadb9,train,other,blue electronic device with plug and USB,blue electronic device with plug and USB,P-STP-09,Stapler
+fa74fc60488a2258_0.jpg,fa74fc60488a2258,train,P-STP-09,stapler with shiny red top and silver pl,stapler with shiny red top and silver pl,P-STP-09,Stapler
+ff564da8837c7a58_0.jpg,ff564da8837c7a58,val,P-STP-09,red stapler on table,red stapler on a wooden table,P-STP-09,Stapler
+2c599ebb1756c543_0.jpg,2c599ebb1756c543,test,P-STP-09,stapler with black and silver body and a,stapler with black and silver body and a,P-STP-09,Stapler
+1365bbfef0239d30_0.jpg,1365bbfef0239d30,train,other,staple gun,metallic tool with yellow handle,P-STP-09,Stapler
+1365bbfef0239d30_1.jpg,1365bbfef0239d30,train,other,unidentifiable food,stack of white items,,Stapler
+5a7f99d34a1a6fdb_0.jpg,5a7f99d34a1a6fdb,train,P-STP-09,stapler with metallic finish and black t,stapler with metallic finish and black t,P-STP-09,Stapler
+69cade5e8a1cad48_0.jpg,69cade5e8a1cad48,train,P-STP-09,stapler on workbench,yellow and brown stapler,P-STP-09,Stapler
+ee4c1458d836ebf0_0.jpg,ee4c1458d836ebf0,train,P-STP-09,black stapler on table,stapler with metal parts,P-STP-09,Stapler
+1aa147d84de9890a_0.jpg,1aa147d84de9890a,train,P-STP-09,stapler with standard staples inside it,black stapler with a metallic mechanism mechanism mechanism mechanism mechanism,P-STP-09,Stapler
+2ee5c27a91b97e67_0.jpg,2ee5c27a91b97e67,train,P-STP-09,red stapler with staple strip visible,red stapler with staple strip visible,P-STP-09,Stapler
+14a87022525674ee_0.jpg,14a87022525674ee,test,P-STP-09,"red stapler with metal parts and a red,凸","red stapler with metal parts and a red,凸",P-STP-09,Stapler
+ee54d31461704eed_0.jpg,ee54d31461704eed,test,P-STP-09,red stapler on workbench,orange stapler on wooden surface,P-STP-09,Stapler
+ee54d31461704eed_1.jpg,ee54d31461704eed,test,other,clear glass mug,transparent mug with cat illustrations,,Stapler
+ed56f700b6b7b9cc_0.jpg,ed56f700b6b7b9cc,train,P-STP-09,stapler for binding documents and papers,metallic stapler with a shiny finish,P-STP-09,Stapler
+ca4d7f31441ffbe7_0.jpg,ca4d7f31441ffbe7,val,P-STP-09,stapler on table top,metallic stapler on wooden surface,P-STP-09,Stapler
+a6564f50db176548_0.jpg,a6564f50db176548,train,P-STP-09,red stapler on table,red stapler on a wooden table,P-STP-09,Stapler
+204e8a14bf357d85_0.jpg,204e8a14bf357d85,train,P-STP-09,red stapler with ghost face decoration,red stapler with ghost face decoration,P-STP-09,Stapler
+077781cc5504fbfa_0.jpg,077781cc5504fbfa,train,P-STP-09,black stapler with metal parts and a red,stapler with a red button and metal parts,P-STP-09,Stapler
+94c9dc0530533549_0.jpg,94c9dc0530533549,test,P-STP-09,blue stapler on white surface,blue stapler with open mechanism,P-STP-09,Stapler
+05c1d28f4c5cf49d_0.jpg,05c1d28f4c5cf49d,train,P-STP-09,"red stapler with metal parts and screws,",red stapler with metal parts and screws,P-STP-09,Stapler
+05c1d28f4c5cf49d_1.jpg,05c1d28f4c5cf49d,train,other,white cup with red lid,white cup with red lid,,Stapler
+05c1d28f4c5cf49d_2.jpg,05c1d28f4c5cf49d,train,other,white cup with red lid,white cup with red lid,,Stapler
+05c1d28f4c5cf49d_3.jpg,05c1d28f4c5cf49d,train,other,white cup with red lid,white cup with red lid,,Stapler
+05c1d28f4c5cf49d_4.jpg,05c1d28f4c5cf49d,train,other,metal spoon,metal spoon,,Stapler
+05c1d28f4c5cf49d_5.jpg,05c1d28f4c5cf49d,train,other,metal spoon,metal spoon,,Stapler
+bc934f983f24a0bf_0.jpg,bc934f983f24a0bf,val,P-STP-09,blue stapler on table,stapler with ACCO 50 label,P-STP-09,Stapler
+417a49448c8e561b_0.jpg,417a49448c8e561b,train,P-STP-09,black stapler on table top surface,stapler with metal base and black handle,P-STP-09,Stapler
+06f543da5a8614ca_0.jpg,06f543da5a8614ca,val,P-WRN-03,wrench,metal tool with curved jaws and adjustable head,P-WRN-03,Wrench
+0c696af549519a32_0.jpg,0c696af549519a32,train,other,tool set in case,collection of various tools in a case,,Wrench
+0c696af549519a32_1.jpg,0c696af549519a32,train,P-WRN-03,spanner,metal wrench for tightening bolts,,Wrench
+0c696af549519a32_2.jpg,0c696af549519a32,train,P-WRN-03,wrench,metal tool for tightening nuts and bolts,P-WRN-03,Wrench
+0c696af549519a32_3.jpg,0c696af549519a32,train,P-SCR-02,screwdriver,tool for driving screws into wood,,Wrench
+0c696af549519a32_4.jpg,0c696af549519a32,train,P-SCR-02,screwdriver,tool for driving screws into wood,,Wrench
+0c696af549519a32_5.jpg,0c696af549519a32,train,P-SCR-02,screwdriver,tool for driving screws into wood,,Wrench
+0c696af549519a32_6.jpg,0c696af549519a32,train,P-SCR-02,screwdriver,tool for driving screws into wood,,Wrench
+0c696af549519a32_7.jpg,0c696af549519a32,train,P-SCR-02,screwdriver,tool for driving screws into wood,,Wrench
+144896df25937d68_0.jpg,144896df25937d68,train,P-WRN-03,wrench,"black, metallic, with textured grip",P-WRN-03,Wrench
+a1cdc266831f6fe7_0.jpg,a1cdc266831f6fe7,train,P-HAM-01,"hammer with yellow handle and red head, ","hammer with yellow handle and red head,  ",P-HAM-01,Wrench
+a1cdc266831f6fe7_1.jpg,a1cdc266831f6fe7,train,P-HAM-01,"hammer with yellow handle and red head, ","hammer with yellow handle and red head,  ",P-HAM-01,Wrench
+823d9d10e0efb479_0.jpg,823d9d10e0efb479,train,P-WRN-03,wrench with hex socket head cap screw on,tool for tightening nuts and bolts,P-WRN-03,Wrench
+823d9d10e0efb479_1.jpg,823d9d10e0efb479,train,P-WRN-03,wrench with hex socket head cap screw on,tool for tightening nuts and bolts,P-WRN-03,Wrench
+8a9d862acec27039_0.jpg,8a9d862acec27039,train,other,blue-handled tool with black handle and ,blue-handled tool with black handle and black handle,,Wrench
+e5055c58a1d61dae_0.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench
+e5055c58a1d61dae_1.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench
+e5055c58a1d61dae_2.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench
+e5055c58a1d61dae_3.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench
+e5055c58a1d61dae_4.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench
+e5055c58a1d61dae_5.jpg,e5055c58a1d61dae,test,other,bolt with hex head and black finish,bolt with hex head and black finish,,Wrench
+d56c58a7688b781d_0.jpg,d56c58a7688b781d,train,P-WRN-03,metal wrench on red cloth on workbench.,"A metal wrench with a textured grip and a silver finish, lying on a red cloth on",P-WRN-03,Wrench
+d56c58a7688b781d_1.jpg,d56c58a7688b781d,train,other,bolt with metal shank on cloth,"A bolt with a threaded metal shank, lying on a red cloth on the workbench.",,Wrench
+d56c58a7688b781d_2.jpg,d56c58a7688b781d,train,other,metal square tool on cloth,"A metal square tool with a flat, square face, lying on a red cloth on the work",,Wrench
+d56c58a7688b781d_3.jpg,d56c58a7688b781d,train,other,bolt with metal shank on cloth,"A bolt with a threaded metal shank, lying on a red cloth on the workbench.",,Wrench
+d56c58a7688b781d_4.jpg,d56c58a7688b781d,train,other,bolt with metal shank on cloth,"A bolt with a threaded metal shank, lying on a red cloth on the workbench.",,Wrench
+56249ddb04518cad_0.jpg,56249ddb04518cad,train,other,tool set in case with various tools and筒,tool set in case with various tools and筒,P-WRN-03,Wrench
+e717647025990354_0.jpg,e717647025990354,train,P-WRN-03,wrench on pegboard,metal wrench hanging on pegboard,P-WRN-03,Wrench
+2fad02eec077e36b_0.jpg,2fad02eec077e36b,train,P-WRN-03,red pipe wrenches on a dark surface,red pipe wrenches on a dark surface,P-WRN-03,Wrench
+e8321ee04157a465_0.jpg,e8321ee04157a465,train,P-WRN-03,rusty wrench,"old, rusty wrench on a workbench",P-WRN-03,Wrench
+ed280425a08b288a_0.jpg,ed280425a08b288a,train,P-WRN-03,spanner wrenches,metal tools with open ends,P-WRN-03,Wrench
+ed280425a08b288a_1.jpg,ed280425a08b288a,train,P-WRN-03,spanner wrench,metal tool with open ends,P-WRN-03,Wrench
+ed280425a08b288a_2.jpg,ed280425a08b288a,train,P-WRN-03,spanner wrench,metal tool with open ends,P-WRN-03,Wrench
+0d7d9541fa283f57_0.jpg,0d7d9541fa283f57,train,P-WRN-03,metal wrench with 8-inch handle and grog,metal wrench with 8-inch handle and grog,P-WRN-03,Wrench
+0d7d9541fa283f57_1.jpg,0d7d9541fa283f57,train,P-WRN-03,metal wrench with grog,metal wrench with grog,P-WRN-03,Wrench
+5222ec53aa5874d2_0.jpg,5222ec53aa5874d2,test,P-WRN-03,black wrench with curved handle and flat,black wrench with curved handle and flat,P-WRN-03,Wrench
+5222ec53aa5874d2_1.jpg,5222ec53aa5874d2,test,other,black hex key,black hex key with long shaft,,Wrench
+5222ec53aa5874d2_2.jpg,5222ec53aa5874d2,test,other,black socket,black socket with 5.5 mm diameter,,Wrench
+5222ec53aa5874d2_3.jpg,5222ec53aa5874d2,test,other,black bolt,black bolt with hex head,,Wrench
+1628e84283b0acea_0.jpg,1628e84283b0acea,train,P-WRN-03,spoke wrench,metal tool for adjusting bicycle spokes,P-WRN-03,Wrench
+1628e84283b0acea_1.jpg,1628e84283b0acea,train,P-WRN-03,spoke wrench,metal tool for adjusting bicycle spokes,,Wrench
+a39d5d92c7c824a6_0.jpg,a39d5d92c7c824a6,test,P-WRN-03,hand wrenches,metal tools with curved handles,P-WRN-03,Wrench
+a39d5d92c7c824a6_1.jpg,a39d5d92c7c824a6,test,P-WRN-03,hand wrenches,metal tools with curved handles,P-WRN-03,Wrench
+a39d5d92c7c824a6_2.jpg,a39d5d92c7c824a6,test,P-WRN-03,hand wrenches,metal tools with curved handles,P-WRN-03,Wrench
+001c6f8dc90f4552_0.jpg,001c6f8dc90f4552,train,other,set of metal tools on paper sheet.,collection of various metal tools arranged on a white paper sheet.,,Wrench
+31cc9cd83d8b000b_0.jpg,31cc9cd83d8b000b,train,other,walnut,a whole walnut,,Wrench
+31cc9cd83d8b000b_1.jpg,31cc9cd83d8b000b,train,other,walnut,a whole walnut,,Wrench
+31cc9cd83d8b000b_2.jpg,31cc9cd83d8b000b,train,P-WRN-03,wrench,a silver wrench,P-WRN-03,Wrench
+31cc9cd83d8b000b_3.jpg,31cc9cd83d8b000b,train,P-WRN-03,wrench,a silver wrench,P-WRN-03,Wrench
+f180379b26672e36_0.jpg,f180379b26672e36,test,P-WRN-03,hand wrench,metal tool with adjustable jaws,P-WRN-03,Wrench
+9a0e7d1049dde016_0.jpg,9a0e7d1049dde016,train,P-WRN-03,black wrench on white surface,black wrench with engraved text on a white surface,P-WRN-03,Wrench
+c343610f7da9e714_0.jpg,c343610f7da9e714,val,P-WRN-03,wrench,blue plastic wrench,P-WRN-03,Wrench
+d392d936f2bc77cb_0.jpg,d392d936f2bc77cb,val,P-WRN-03,13mm wrench,metallic tool with two ends,P-WRN-03,Wrench
+eee8d44bfe78b703_0.jpg,eee8d44bfe78b703,test,P-WRN-03,Crescent wrench with black handle and 'C,Tool for tightening or loosening nuts and bolts.,P-WRN-03,Wrench
+84b991dc80edd001_0.jpg,84b991dc80edd001,train,P-WRN-03,black wrench on beige surface,black wrench with a curved handle and a flat head,P-WRN-03,Wrench
+53a7547a04aec587_0.jpg,53a7547a04aec587,test,P-FLS-07,red flashlight with California text on a,red flashlight with California text on a,P-FLS-07,Flashlight
+2914a357e04fdc8f_0.jpg,2914a357e04fdc8f,train,P-FLS-07,black flashlight with handle and strap,flashlight with a black handle and strap,P-FLS-07,Flashlight
+062deedbd6a26c57_0.jpg,062deedbd6a26c57,test,other,electric shaver on table top view,black and blue electric shaver on a wooden surface,P-FLS-07,Flashlight
+8d2c02f4d965bd6a_0.jpg,8d2c02f4d965bd6a,val,P-FLS-07,flashlight with battery and battery case,black flashlight with a battery and battery case,P-FLS-07,Flashlight
+8d2c02f4d965bd6a_1.jpg,8d2c02f4d965bd6a,val,P-FLS-07,flashlight with battery,flashlight with a battery,,Flashlight
+8d2c02f4d965bd6a_2.jpg,8d2c02f4d965bd6a,val,P-FLS-07,flashlight with battery,flashlight with a battery,P-FLS-07,Flashlight
+8d2c02f4d965bd6a_3.jpg,8d2c02f4d965bd6a,val,other,battery,blue battery,,Flashlight
+8d2c02f4d965bd6a_4.jpg,8d2c02f4d965bd6a,val,other,cup,black cup,,Flashlight
+1f40f41fc5c3f025_0.jpg,1f40f41fc5c3f025,test,other,red light tool with coiled cord and red/,red light tool with coiled cord and red light,P-FLS-07,Flashlight
+13a34c70ed0e1c63_0.jpg,13a34c70ed0e1c63,train,P-FLS-07,"flashlight with yellow and black casing,",flashlight with yellow and black casing,P-FLS-07,Flashlight
+13a34c70ed0e1c63_1.jpg,13a34c70ed0e1c63,train,P-FLS-07,"flashlight with yellow and black casing,",flashlight with yellow and black casing,P-FLS-07,Flashlight
+d7aacf982f5d7594_0.jpg,d7aacf982f5d7594,train,other,"gun with multiple barrels and a handle, ",gun with multiple barrels and a handle,P-FLS-07,Flashlight
+b3530d1a32025a01_0.jpg,b3530d1a32025a01,train,P-FLS-07,flashlight with illuminated bulb on a工作台,flashlight with a glowing white light,P-FLS-07,Flashlight
+44748a6603eb43c5_0.jpg,44748a6603eb43c5,train,P-FLS-07,Hummer Shake Flashlight with box and tag,Silver and black flashlight with a tag and box in the background.,P-FLS-07,Flashlight
+44748a6603eb43c5_1.jpg,44748a6603eb43c5,train,P-FLS-07,Hummer Shake Flashlight,Silver and black flashlight with a tag and box in the background.,P-FLS-07,Flashlight
+44748a6603eb43c5_2.jpg,44748a6603eb43c5,train,P-FLS-07,Hummer Shake Flashlight,Silver and black flashlight with a tag and box in the background.,,Flashlight
+e55976562bb4783e_0.jpg,e55976562bb4783e,train,other,green frog with red eyes,colorful frog with bright red eyes,,Flashlight
+14080a71cbc9b3b9_0.jpg,14080a71cbc9b3b9,train,P-FLS-07,"black flashlight with a clip and a lens,",black flashlight with a clip and a lens,P-FLS-07,Flashlight
+14080a71cbc9b3b9_1.jpg,14080a71cbc9b3b9,train,other,black package with white text,black package with white text,,Flashlight
+0af888298b06c828_0.jpg,0af888298b06c828,train,P-FLS-07,black flashlight with lens and switch on,5W Super Bright Waterproof USA,P-FLS-07,Flashlight
+386e09380c247554_0.jpg,386e09380c247554,train,P-PEN-15,"pen with blue light and silver body, key","pen with blue light and silver body, key",P-FLS-07,Flashlight
+0b2ecd8bae092a65_0.jpg,0b2ecd8bae092a65,train,other,black remote control with red light and ,black remote control with red light and buttons,P-FLS-07,Flashlight
+0b2ecd8bae092a65_1.jpg,0b2ecd8bae092a65,train,other,purple light,purple light emitting from a circular object,,Flashlight
+521557c2ab7e5954_0.jpg,521557c2ab7e5954,train,P-FLS-07,black flashlight with Genzo logo and X0-,"compact, cylindrical, black flashlight with a textured grip and a lens at the前端",P-FLS-07,Flashlight
+7b5c316017bd6031_0.jpg,7b5c316017bd6031,val,other,camera with tripod mount and battery box,black camera with a tripod mount and a red battery charger,P-FLS-07,Flashlight
+7b5c316017bd6031_1.jpg,7b5c316017bd6031,val,other,battery charger,red battery charger with a digital display,,Flashlight
+5916e48f5355ef43_0.jpg,5916e48f5355ef43,train,P-FLS-07,black flashlight with textured grip and ,three settings,P-FLS-07,Flashlight
+106edf48e1ec08fd_0.jpg,106edf48e1ec08fd,test,P-FLS-07,black flashlight with white text and a 2,flashlight with a cylindrical body and a textured grip,P-FLS-07,Flashlight
+106edf48e1ec08fd_1.jpg,106edf48e1ec08fd,test,P-FLS-07,black flashlight with textured grip,flashlight with a cylindrical body and a textured grip,,Flashlight
+a828b27d820872ba_0.jpg,a828b27d820872ba,train,P-FLS-07,flashlight with metallic finish and lens,flashlight with metallic finish and lens,P-FLS-07,Flashlight
+a828b27d820872ba_1.jpg,a828b27d820872ba,train,P-FLS-07,flashlight with textured finish,flashlight with textured finish,,Flashlight
+384bdc29b57e6b0b_0.jpg,384bdc29b57e6b0b,train,P-FLS-07,blue flashlight with key ring,portable flashlight with key ring attachment,P-FLS-07,Flashlight
+001e61db0f5130d9_0.jpg,001e61db0f5130d9,train,P-FLS-07,black flashlight with adjustable focus,"compact, black flashlight with a focus adjustment knob",P-FLS-07,Flashlight
+f869f1916253a792_0.jpg,f869f1916253a792,train,P-FLS-07,black flashlight with blue accents and 4,flashlight with a blue label and a 4Sevens logo,P-FLS-07,Flashlight
+f869f1916253a792_1.jpg,f869f1916253a792,train,other,CR123A lithium battery,blue battery with white text and a 4Sevens logo,,Flashlight
+f869f1916253a792_2.jpg,f869f1916253a792,train,other,4Sevens battery,blue battery with white text and a 4Sevens logo,,Flashlight
+cfd0c9a8638d71ef_0.jpg,cfd0c9a8638d71ef,train,other,roller for physical therapy or exercise,black cylindrical object with textured grip and strap,P-FLS-07,Flashlight
+be3a47c20a709b07_0.jpg,be3a47c20a709b07,train,P-FLS-07,black flashlight with yellow band and K',flashlight with a black body and yellow band,P-FLS-07,Flashlight
+be3a47c20a709b07_1.jpg,be3a47c20a709b07,train,other,shiny crystal ball,"shiny, round crystal ball",,Flashlight
+4b059ddbfa39c768_0.jpg,4b059ddbfa39c768,val,P-FLS-07,flashlight on camouflage fabric,flashlight with a metallic body and a lens,P-FLS-07,Flashlight
+6ccffc552ef284e6_0.jpg,6ccffc552ef284e6,train,P-TAP-10,"yellow tape roll with blue stripe and ""E","yellow tape roll with blue stripe and ""E",P-TAP-10,Adhesive tape
+6ccffc552ef284e6_1.jpg,6ccffc552ef284e6,train,other,yellow notebook,yellow notebook with lined pages,,Adhesive tape
+6ccffc552ef284e6_2.jpg,6ccffc552ef284e6,train,other,cleaning pad,pad cleaning no. 1,,Adhesive tape
+6ccffc552ef284e6_3.jpg,6ccffc552ef284e6,train,other,red phone,red phone with silver button,,Adhesive tape
+6ccffc552ef284e6_4.jpg,6ccffc552ef284e6,train,P-TAP-10,red tape roll,"red tape roll with ""ASTER""",,Adhesive tape
+cd35c572868ceab0_0.jpg,cd35c572868ceab0,train,P-TAP-10,yellow tape roll,yellow adhesive tape with white backing,P-TAP-10,Adhesive tape
+90a58bb45bb51742_0.jpg,90a58bb45bb51742,test,P-TAP-10,orange tape roll,orange adhesive tape roll,P-TAP-10,Adhesive tape
+90a58bb45bb51742_1.jpg,90a58bb45bb51742,test,P-TAP-10,orange tape roll,orange adhesive tape roll,P-TAP-10,Adhesive tape
+971f6d6d9adc0fa8_0.jpg,971f6d6d9adc0fa8,train,P-TAP-10,Scotch Packaging Tape High Performance 1,Red packaging tape with a dispenser.,P-TAP-10,Adhesive tape
+49497fa71bf866cb_0.jpg,49497fa71bf866cb,train,other,blue box with white label and green logo,blue box with white label and green logo,,Adhesive tape
+49497fa71bf866cb_1.jpg,49497fa71bf866cb,train,P-TAP-10,brown tape with green label,brown tape with green label,P-TAP-10,Adhesive tape
+737061dd3ad2b080_0.jpg,737061dd3ad2b080,train,P-TAP-10,orange masking tape roll,orange tape roll in packaging,P-TAP-10,Adhesive tape
+059f992134ceefb2_0.jpg,059f992134ceefb2,train,P-TAP-10,Scotch Shipping Packaging Tape,1.88 in x 54.6 yd (48 mm x 50 m),P-TAP-10,Adhesive tape
+059f992134ceefb2_1.jpg,059f992134ceefb2,train,P-TAP-10,Scotch Shipping Packaging Tape,1.88 in x 54.6 yd (48 mm x 50 m),P-TAP-10,Adhesive tape
+8d93418dddfff9a5_0.jpg,8d93418dddfff9a5,train,other,stacked books with colorful covers and a,stack of books with colorful covers and a black label,,Adhesive tape
+8d93418dddfff9a5_1.jpg,8d93418dddfff9a5,train,P-TAP-10,gaffer tape,stack of gaffer tape in green and pink colors,P-TAP-10,Adhesive tape
+8d93418dddfff9a5_2.jpg,8d93418dddfff9a5,train,P-TAP-10,gaffer tape,stack of gaffer tape in yellow and pink colors,P-TAP-10,Adhesive tape
+8d93418dddfff9a5_3.jpg,8d93418dddfff9a5,train,P-TAP-10,gaffer tape,stack of gaffer tape in pink and orange colors,P-TAP-10,Adhesive tape
+6f431f9ddada8a4b_0.jpg,6f431f9ddada8a4b,train,P-TAP-10,foil grip sealant tape roll,black and white tape roll with red and white text,P-TAP-10,Adhesive tape
+99b52ec275aeb875_0.jpg,99b52ec275aeb875,train,P-SCS-05,scissors with blue handles and pink body,scissors with blue handles and pink body,,Adhesive tape
+99b52ec275aeb875_1.jpg,99b52ec275aeb875,train,P-TAP-10,pink tape,pink tape with white label,P-TAP-10,Adhesive tape
+99b52ec275aeb875_2.jpg,99b52ec275aeb875,train,other,blue ribbon,blue ribbon with white label,,Adhesive tape
+6d725aed28dd3468_0.jpg,6d725aed28dd3468,test,other,stacked cards with red cover and white ',stacked cards with red cover and white text,,Adhesive tape
+6d725aed28dd3468_1.jpg,6d725aed28dd3468,test,other,cut card,cut card on green cutting mat,,Adhesive tape
+6d725aed28dd3468_2.jpg,6d725aed28dd3468,test,other,folded card,folded card on green cutting mat,,Adhesive tape
+c2945b68c690e5c3_0.jpg,c2945b68c690e5c3,train,P-TAP-10,blue painter's tape roll,"14 mm wide, ideal for painting and masking",P-TAP-10,Adhesive tape
+e9407d870b61ec09_0.jpg,e9407d870b61ec09,test,P-KNF-14,plastic fork and knife set with green t-,set of utensils with green handles,,Adhesive tape
+e9407d870b61ec09_1.jpg,e9407d870b61ec09,test,other,colorful beads,beads in a cup,,Adhesive tape
+e9407d870b61ec09_2.jpg,e9407d870b61ec09,test,P-TAP-10,yellow tape,spool of yellow tape,P-TAP-10,Adhesive tape
+bee556ffc1e1bcd7_0.jpg,bee556ffc1e1bcd7,train,P-TAP-10,Scotch Shipping Packaging Tape Heavy-Dut,20x Stronger than acrylic tapes,P-TAP-10,Adhesive tape
+4ba85e4b9b76586c_0.jpg,4ba85e4b9b76586c,train,P-TAP-10,striped tape with black border and white,striped tape with black border and white,,Adhesive tape
+4ba85e4b9b76586c_1.jpg,4ba85e4b9b76586c,train,P-TAP-10,striped tape with floral pattern,striped tape with floral pattern,,Adhesive tape
+4ba85e4b9b76586c_2.jpg,4ba85e4b9b76586c,train,P-TAP-10,striped tape with floral pattern,striped tape with floral pattern,,Adhesive tape
+4ba85e4b9b76586c_3.jpg,4ba85e4b9b76586c,train,P-TAP-10,striped tape with colorful squares,striped tape with colorful squares,P-TAP-10,Adhesive tape
+4ba85e4b9b76586c_4.jpg,4ba85e4b9b76586c,train,P-TAP-10,striped tape with pink and white,striped tape with pink and white,,Adhesive tape
+cc83310c53a68798_0.jpg,cc83310c53a68798,train,P-TAP-10,blue painter's tape roll on newspaper,blue painter's tape roll on newspaper,P-TAP-10,Adhesive tape
+cc83310c53a68798_1.jpg,cc83310c53a68798,train,other,white paint bottle,white paint bottle on newspaper,,Adhesive tape
+cc83310c53a68798_2.jpg,cc83310c53a68798,train,other,metal paint palette,metal paint palette on newspaper,,Adhesive tape
+cc83310c53a68798_3.jpg,cc83310c53a68798,train,other,red birdhouse,red birdhouse on newspaper,,Adhesive tape
+cc83310c53a68798_4.jpg,cc83310c53a68798,train,other,wooden birdhouse,wooden birdhouse on newspaper,,Adhesive tape
+cc83310c53a68798_5.jpg,cc83310c53a68798,train,other,red leg,red leg on newspaper,,Adhesive tape
+0de2da2ecf634049_0.jpg,0de2da2ecf634049,train,other,green blocks on table side view 1064x784,green blocks on table side view,,Adhesive tape
+0de2da2ecf634049_1.jpg,0de2da2ecf634049,train,other,green blocks on table side view 1064x784,green blocks on table side view,,Adhesive tape
+0de2da2ecf634049_2.jpg,0de2da2ecf634049,train,other,green blocks on table side view 1064x784,green blocks on table side view,,Adhesive tape
+0de2da2ecf634049_3.jpg,0de2da2ecf634049,train,other,green blocks on table side view 1064x784,green blocks on table side view,,Adhesive tape
+0de2da2ecf634049_4.jpg,0de2da2ecf634049,train,other,green coins on table side view 1064x784,green coins on table side view,P-TAP-10,Adhesive tape
+0de2da2ecf634049_5.jpg,0de2da2ecf634049,train,other,green coins on table side view 1064x784,green coins on table side view,P-TAP-10,Adhesive tape
+3119a3f90db35572_0.jpg,3119a3f90db35572,val,P-TAP-10,yellow tape roll with red and blue text,a roll of yellow tape with red and blue text,P-TAP-10,Adhesive tape
+c4fa68e6ee8043cd_0.jpg,c4fa68e6ee8043cd,train,other,black smartphone with a black screen and,a black screen and buttons,other,Adhesive tape
+c4fa68e6ee8043cd_1.jpg,c4fa68e6ee8043cd,train,P-TAP-10,yellow tape,a roll of yellow tape,P-TAP-10,Adhesive tape
+c4fa68e6ee8043cd_2.jpg,c4fa68e6ee8043cd,train,P-PEN-15,blue pencil,a blue pencil with a white eraser,,Adhesive tape
+5f5adbd574235a4d_0.jpg,5f5adbd574235a4d,test,P-TAP-10,colorful tape rolls,various colors and patterns,,Adhesive tape
+5f5adbd574235a4d_1.jpg,5f5adbd574235a4d,test,P-TAP-10,houndstooth tape,black and white patterned tape,P-TAP-10,Adhesive tape
+6741fb7bdca17a3f_0.jpg,6741fb7bdca17a3f,val,other,plastic cup with pink ball inside it,hand holding a plastic cup containing a pink ball,,Adhesive tape
+6741fb7bdca17a3f_1.jpg,6741fb7bdca17a3f,val,other,plastic cup with water,clear plastic cup filled with water,,Adhesive tape
+6741fb7bdca17a3f_2.jpg,6741fb7bdca17a3f,val,P-TAP-10,black electrical tape,roll of black electrical tape with white label,P-TAP-10,Adhesive tape
+253c1627edc7f6bb_0.jpg,253c1627edc7f6bb,train,P-SCS-05,orange-handled scissors with metal blade,orange-handled scissors with metal blade,P-SCS-05,Adhesive tape
+253c1627edc7f6bb_1.jpg,253c1627edc7f6bb,train,P-KNF-14,gray utility knife,gray utility knife with yellow blade,,Adhesive tape
+00465c66068600a8_0.jpg,00465c66068600a8,train,P-TAP-10,"tape dispenser with roll of tape inside,",black and white image of a tape dispenser with a roll of tape inside.,,Adhesive tape
+26655d1ea335ba73_0.jpg,26655d1ea335ba73,val,P-TAP-10,blue tape roll on workbench (any kind: 1,blue tape roll on workbench,P-TAP-10,Adhesive tape
+26655d1ea335ba73_1.jpg,26655d1ea335ba73,val,other,silver bell on workbench (any kind: 1,silver bell on workbench,,Adhesive tape
+26655d1ea335ba73_2.jpg,26655d1ea335ba73,val,other,red bell on workbench (any kind: 1,red bell on workbench,,Adhesive tape
+26655d1ea335ba73_3.jpg,26655d1ea335ba73,val,other,red jar on workbench (any kind: 1,red jar on workbench,,Adhesive tape
+26655d1ea335ba73_4.jpg,26655d1ea335ba73,val,other,mod podge on workbench (any kind: 1,mod podge on workbench,,Adhesive tape
+26655d1ea335ba73_5.jpg,26655d1ea335ba73,val,other,white glue on workbench (any kind: 1,white glue on workbench,,Adhesive tape
+26655d1ea335ba73_6.jpg,26655d1ea335ba73,val,other,brown twine on workbench (any kind: 1,brown twine on workbench,,Adhesive tape
+adcf3466be21526a_0.jpg,adcf3466be21526a,test,P-KNF-14,metal knife with sharp edge and handle.,"A metal knife with a sharp edge and a handle, likely used for cutting or carving",,Adhesive tape
+adcf3466be21526a_1.jpg,adcf3466be21526a,test,other,toy with bright colors and shapes.,A small toy with bright colors and various shapes,,Adhesive tape
+adcf3466be21526a_2.jpg,adcf3466be21526a,test,P-TAP-10,duct tape roll with image.,A roll of beige duct tape with a printed image on it,P-TAP-10,Adhesive tape
+adcf3466be21526a_3.jpg,adcf3466be21526a,test,other,plate with reflective surface.,A round plate with a reflective surface,,Adhesive tape
+adcf3466be21526a_4.jpg,adcf3466be21526a,test,other,unknown object.,"A small, dark object that is not clearly identifiable",,Adhesive tape
+0d3a194991fa3390_0.jpg,0d3a194991fa3390,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+0d3a194991fa3390_1.jpg,0d3a194991fa3390,train,P-CHS-06,chisel with metal handle,chisel with metal handle,,Hammer
+0d3a194991fa3390_2.jpg,0d3a194991fa3390,train,P-CHS-06,chisel with metal handle,chisel with metal handle,,Hammer
+1a004eaf5b26ac1b_0.jpg,1a004eaf5b26ac1b,train,P-HAM-01,hammer with blue handle,hammer with blue handle,P-HAM-01,Hammer
+470dd3301028dcb8_0.jpg,470dd3301028dcb8,test,P-HAM-01,hammer with wooden handle and metal head,hand holding a hammer with a wooden handle and metal head,P-HAM-01,Hammer
+ce009759bc891fc1_0.jpg,ce009759bc891fc1,test,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+ce009759bc891fc1_1.jpg,ce009759bc891fc1,test,P-WRN-03,wrench with metal handle and black grip,wrench with metal handle and black grip,,Hammer
+ce009759bc891fc1_2.jpg,ce009759bc891fc1,test,other,candle with black wax,candle with black wax,,Hammer
+5292de36c6093cae_0.jpg,5292de36c6093cae,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+5292de36c6093cae_1.jpg,5292de36c6093cae,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+5292de36c6093cae_2.jpg,5292de36c6093cae,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+9b2c53ecc6c596a3_0.jpg,9b2c53ecc6c596a3,train,P-HAM-01,hammer with wooden handle and black head,hammer with wooden handle and black head,P-HAM-01,Hammer
+1979fab9df9dd432_0.jpg,1979fab9df9dd432,train,other,wooden gavel with metal base and handle,a wooden gavel with a metal base and handle,P-HAM-01,Hammer
+c56ee63069374df9_0.jpg,c56ee63069374df9,test,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+c56ee63069374df9_1.jpg,c56ee63069374df9,test,other,ax with wooden handle and red head,ax with wooden handle and red head,,Hammer
+118ca4644ff1d5e6_0.jpg,118ca4644ff1d5e6,val,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+602193923154b687_0.jpg,602193923154b687,train,P-HAM-01,hammer with claw head and metal handle.,A claw hammer with a metal handle and a claw head for prying and driving nails.,P-HAM-01,Hammer
+602193923154b687_1.jpg,602193923154b687,train,P-TAP-10,orange measuring tape,A yellow and orange measuring tape with black markings and a black handle.,,Hammer
+602193923154b687_2.jpg,602193923154b687,train,other,metal nails,Several metal nails of various sizes scattered on the wooden surface.,,Hammer
+9c13112091f72f7e_0.jpg,9c13112091f72f7e,train,P-HAM-01,metal hammer with wooden handle,hammer with metal head and wooden handle,P-HAM-01,Hammer
+5ff6f97556212b72_0.jpg,5ff6f97556212b72,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+1eba02d7f32ea706_0.jpg,1eba02d7f32ea706,train,P-HAM-01,wooden hammer with rubber head and wood,hammer with wooden handle and rubber head,P-HAM-01,Hammer
+4dda68611d5a1cd2_0.jpg,4dda68611d5a1cd2,val,P-HAM-01,hammer with wooden handle and black head,hammer with wooden handle and black head,P-HAM-01,Hammer
+0e7016a51f459667_0.jpg,0e7016a51f459667,train,other,wooden tool with handle and base plate,handheld wooden tool with a handle and a base plate,P-HAM-01,Hammer
+06007c80185794eb_0.jpg,06007c80185794eb,train,P-HAM-01,hammer with curved head and wooden grip,old hammer with a curved head and wooden handle,P-HAM-01,Hammer
+8d3782a676618f95_0.jpg,8d3782a676618f95,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+8d3782a676618f95_1.jpg,8d3782a676618f95,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+8d3782a676618f95_2.jpg,8d3782a676618f95,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+8d3782a676618f95_3.jpg,8d3782a676618f95,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+8d3782a676618f95_4.jpg,8d3782a676618f95,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,,Hammer
+8d3782a676618f95_5.jpg,8d3782a676618f95,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,,Hammer
+0eee0c084911664d_0.jpg,0eee0c084911664d,train,P-HAM-01,wooden hammer with wooden handle and a l,hammer with wooden handle and a l-shaped head,P-HAM-01,Hammer
+41e83c9ec1778842_0.jpg,41e83c9ec1778842,val,other,rock on ground,square rock with rough texture,,Hammer
+41e83c9ec1778842_1.jpg,41e83c9ec1778842,val,other,hatchet,metal tool with wooden handle,P-HAM-01,Hammer
+7873013b7689aa02_0.jpg,7873013b7689aa02,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+1e9bd66f98a98b3d_0.jpg,1e9bd66f98a98b3d,train,P-HAM-01,wooden hammer with rubber head,hammer with wooden handle and rubber head,,Hammer
+1e9bd66f98a98b3d_1.jpg,1e9bd66f98a98b3d,train,P-HAM-01,wooden hammer with black handle,hammer with wooden handle and black handle,,Hammer
+1e9bd66f98a98b3d_2.jpg,1e9bd66f98a98b3d,train,P-HAM-01,wooden hammer with rubber head,hammer with wooden handle and rubber head,P-HAM-01,Hammer
+ad86d310d42759b4_0.jpg,ad86d310d42759b4,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+ad86d310d42759b4_1.jpg,ad86d310d42759b4,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+ad86d310d42759b4_2.jpg,ad86d310d42759b4,train,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer
+68bf463e4d9d1383_0.jpg,68bf463e4d9d1383,train,P-HAM-01,hammer with orange handle and metal head,hammer with orange handle and metal head,P-HAM-01,Hammer
+68bf463e4d9d1383_1.jpg,68bf463e4d9d1383,train,other,screw,screw with metal head,,Hammer
+68bf463e4d9d1383_2.jpg,68bf463e4d9d1383,train,other,screw,screw with metal head,,Hammer
+68bf463e4d9d1383_3.jpg,68bf463e4d9d1383,train,other,white paper,white paper with black writing,,Hammer
+03c14d93aeeb7691_0.jpg,03c14d93aeeb7691,test,other,metal tool with blue handle,hand holding a metal tool with a blue handle,P-HAM-01,Hammer
+0b07b8547c04cddf_0.jpg,0b07b8547c04cddf,train,P-DRL-04,electric drill with orange handle and DE,yellow and black power tool,P-DRL-04,Drill (Tool)
+0b07b8547c04cddf_1.jpg,0b07b8547c04cddf,train,other,blue tool,blue object on shelf,,Drill (Tool)
+0b07b8547c04cddf_2.jpg,0b07b8547c04cddf,train,other,black tool,black object on shelf,,Drill (Tool)
+ed4cffda1e9c8662_0.jpg,ed4cffda1e9c8662,train,P-DRL-04,electric drill with battery pack and bit,orange and black cordless drill with battery pack attached,P-DRL-04,Drill (Tool)
+23462e0735050f06_0.jpg,23462e0735050f06,train,P-DRL-04,electric drill with corded motor and bit,yellow and black power tool with black cord,,Drill (Tool)
+de0300147d7298b0_0.jpg,de0300147d7298b0,train,other,black wire on countertop,black wire on countertop,,Drill (Tool)
+de0300147d7298b0_1.jpg,de0300147d7298b0,train,other,yellow tool,yellow tool on countertop,,Drill (Tool)
+f4fc517e591b669b_0.jpg,f4fc517e591b669b,train,other,blue-handled pliers with metal jaws and ,blue-handled pliers with metal jaws and metal tips,,Drill (Tool)
+f4fc517e591b669b_1.jpg,f4fc517e591b669b,train,P-DRL-04,black and red cordless drill,black and red cordless drill with a battery pack attached,P-DRL-04,Drill (Tool)
+f4fc517e591b669b_2.jpg,f4fc517e591b669b,train,other,black battery pack,black battery pack with a rectangular shape and a slot for a battery,,Drill (Tool)
+e31e03ec3ca0e331_0.jpg,e31e03ec3ca0e331,train,P-SCR-02,screwdriver,blue and black screwdriver with a wooden handle,P-CHS-06,Drill (Tool)
+e31e03ec3ca0e331_1.jpg,e31e03ec3ca0e331,train,P-HAM-01,wooden mallet,wooden hammer with a wooden handle,,Drill (Tool)
+e31e03ec3ca0e331_2.jpg,e31e03ec3ca0e331,train,P-DRL-04,drill,blue and black cordless drill with a metal bit,P-DRL-04,Drill (Tool)
+e31e03ec3ca0e331_3.jpg,e31e03ec3ca0e331,train,other,c-clamp,orange and black c-clamp holding a piece of wood,,Drill (Tool)
+5b6096dc860be3ec_0.jpg,5b6096dc860be3ec,train,other,workbench with tools and materials on it,a flat surface with various items on it,,Drill (Tool)
+584ca361a70496dc_0.jpg,584ca361a70496dc,train,other,workbench surface,"flat, circular surface for tools and materials",,Drill (Tool)
+584ca361a70496dc_1.jpg,584ca361a70496dc,train,P-DRL-04,drill bit,"sharp, pointed tool for drilling holes",P-DRL-04,Drill (Tool)
+584ca361a70496dc_2.jpg,584ca361a70496dc,train,P-DRL-04,drill stand,vertical support for the drill bit,,Drill (Tool)
+ab2b126b311cf7da_0.jpg,ab2b126b311cf7da,train,P-DRL-04,"black cordless drill with silver chuck, ",black cordless drill with silver chuck,P-DRL-04,Drill (Tool)
+73029336967391e0_0.jpg,73029336967391e0,test,P-DRL-04,red cordless drill with battery pack and,powerful tool for drilling and screwing,P-DRL-04,Drill (Tool)
+73029336967391e0_1.jpg,73029336967391e0,test,other,black battery pack,power source for the cordless drill,,Drill (Tool)
+73029336967391e0_2.jpg,73029336967391e0,test,other,short metal bit,used for drilling holes,,Drill (Tool)
+73029336967391e0_3.jpg,73029336967391e0,test,other,short metal bit,used for drilling holes,,Drill (Tool)
+a056e3cfcd1b04f8_0.jpg,a056e3cfcd1b04f8,test,P-DRL-04,yellow and black power drill with blue d,yellow and black power drill with blue d,P-DRL-04,Drill (Tool)
+52c6cb95990757a8_0.jpg,52c6cb95990757a8,val,P-DRL-04,black and white power drill with battery,black and white cordless drill with battery attached,,Drill (Tool)
+52c6cb95990757a8_1.jpg,52c6cb95990757a8,val,other,black battery,black battery for power drill,,Drill (Tool)
+f5e088ba5cbf6de6_0.jpg,f5e088ba5cbf6de6,train,other,wooden object being worked on with a drl,a small wooden object being worked on with a drill,,Drill (Tool)
+15d6b86f17fffa43_0.jpg,15d6b86f17fffa43,train,P-DRL-04,electric drill with bit attached to it,black and white cordless drill with a bit attached,P-DRL-04,Drill (Tool)
+abc9d19bc76cbb75_0.jpg,abc9d19bc76cbb75,test,P-SCR-02,"screwdriver with metal handle and black,","screwdriver with metal handle and black, sharp, pointed tip.",,Drill (Tool)
+abc9d19bc76cbb75_1.jpg,abc9d19bc76cbb75,test,other,red and black tool,red and black tool with black handle and red body.,,Drill (Tool)
+abc9d19bc76cbb75_2.jpg,abc9d19bc76cbb75,test,other,red and black tool,red and black tool with black handle and red body.,,Drill (Tool)
+abc9d19bc76cbb75_3.jpg,abc9d19bc76cbb75,test,other,red and black tool,red and black tool with black handle and red body.,,Drill (Tool)
+7dbf44081cd9f979_0.jpg,7dbf44081cd9f979,train,P-DRL-04,drill machine,blue and black electric drill,,Drill (Tool)
+7dbf44081cd9f979_1.jpg,7dbf44081cd9f979,train,P-SCR-02,screwdriver,blue and white plastic screwdriver,,Drill (Tool)
+7dbf44081cd9f979_2.jpg,7dbf44081cd9f979,train,other,rain boots,pink rubber boots with white soles,,Drill (Tool)
+62320c18e368fe84_0.jpg,62320c18e368fe84,train,P-SCR-02,Bosch drill with screwdriver bit,Black and red cordless drill with a screwdriver bit attached.,P-DRL-04,Drill (Tool)
+62320c18e368fe84_1.jpg,62320c18e368fe84,train,other,Wooden piece with screw,Light-colored wooden piece with a screw in it.,,Drill (Tool)
+7726701cd15b2be9_0.jpg,7726701cd15b2be9,train,other,circular saw with battery pack and cord,electric circular saw with a battery pack and a cord attached,,Drill (Tool)
+7726701cd15b2be9_1.jpg,7726701cd15b2be9,train,other,reciprocating saw,electric reciprocating saw with a battery pack and a cord attached,P-DRL-04,Drill (Tool)
+7726701cd15b2be9_2.jpg,7726701cd15b2be9,train,P-DRL-04,drill,electric drill with a battery pack and a cord attached,,Drill (Tool)
+7726701cd15b2be9_3.jpg,7726701cd15b2be9,train,other,tool bag,black and blue tool bag with a strap,,Drill (Tool)
+7726701cd15b2be9_4.jpg,7726701cd15b2be9,train,other,battery charger,electric battery charger with a cord attached,,Drill (Tool)
+cdb2b8caeb9458d1_0.jpg,cdb2b8caeb9458d1,val,other,air gun or air tool,blue and silver device with a hose,P-DRL-04,Drill (Tool)
+c57f59aef782b167_0.jpg,c57f59aef782b167,test,P-DRL-04,"Bosch GSB 16RE drill with corded power, ",blue and silver corded drill with red accents,P-DRL-04,Drill (Tool)
+1eacddedf1779e5b_0.jpg,1eacddedf1779e5b,train,P-DRL-04,"yellow drill with black handle and cord,",yellow and black power drill with black handle and cord.,P-DRL-04,Drill (Tool)
+1eacddedf1779e5b_1.jpg,1eacddedf1779e5b,train,P-DRL-04,metal drill bit,metal drill bit with a sharp point.,,Drill (Tool)
+1eacddedf1779e5b_2.jpg,1eacddedf1779e5b,train,P-DRL-04,metal drill bit,metal drill bit with a sharp point.,,Drill (Tool)
+e82cbf4e4e8a567f_0.jpg,e82cbf4e4e8a567f,test,P-DRL-04,red and black drill with corded power on,red and black corded power drill,P-DRL-04,Drill (Tool)
+e82cbf4e4e8a567f_1.jpg,e82cbf4e4e8a567f,test,P-SCR-02,blue screwdriver with black handle,blue screwdriver with black handle,,Drill (Tool)
+e82cbf4e4e8a567f_2.jpg,e82cbf4e4e8a567f,test,P-HAM-01,black hammer with gold head,black hammer with gold head,,Drill (Tool)
+e82cbf4e4e8a567f_3.jpg,e82cbf4e4e8a567f,test,P-SCR-02,red screwdriver with black handle,red screwdriver with black handle,,Drill (Tool)
+e82cbf4e4e8a567f_4.jpg,e82cbf4e4e8a567f,test,P-SCR-02,black screwdriver with black handle,black screwdriver with black handle,,Drill (Tool)
+3a7c17023688c7ca_0.jpg,3a7c17023688c7ca,train,P-DRL-04,Bosch GDR 18V-LI Professional drill,blue and red cordless drill,P-DRL-04,Drill (Tool)
+a1e71b6f03468bcd_0.jpg,a1e71b6f03468bcd,train,P-DRL-04,yellow and black cordless drill with XRP,cordless drill with XRP branding,P-DRL-04,Drill (Tool)
+a1e71b6f03468bcd_1.jpg,a1e71b6f03468bcd,train,P-SCR-02,yellow and black screwdriver,screwdriver with black handle,,Drill (Tool)
+a1e71b6f03468bcd_2.jpg,a1e71b6f03468bcd,train,P-DRL-04,metal drill bit,metal drill bit for drilling holes,,Drill (Tool)
+a1e71b6f03468bcd_3.jpg,a1e71b6f03468bcd,train,other,white scribe,scribe for marking holes,,Drill (Tool)
+a1e71b6f03468bcd_4.jpg,a1e71b6f03468bcd,train,other,clear plastic bottle,empty plastic bottle with cap,,Drill (Tool)
+a1e71b6f03468bcd_5.jpg,a1e71b6f03468bcd,train,other,plastic bottle cap,white plastic bottle cap,,Drill (Tool)
+030cea12e4e1af55_0.jpg,030cea12e4e1af55,train,P-DRL-04,blue Makita drill with red base and blue,power tool for drilling holes,P-DRL-04,Drill (Tool)
+030cea12e4e1af55_1.jpg,030cea12e4e1af55,train,P-SCS-05,gray-handled scissors,cutting tool with yellow rubber grip,,Drill (Tool)
+030cea12e4e1af55_2.jpg,030cea12e4e1af55,train,P-TAP-10,yellow-green tape measure,measuring tool with black handle,,Drill (Tool)
+7347254e6c98ea25_0.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool)
+7347254e6c98ea25_1.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool)
+7347254e6c98ea25_2.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool)
+7347254e6c98ea25_3.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool)
+7347254e6c98ea25_4.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool)
+7347254e6c98ea25_5.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool)
+7347254e6c98ea25_6.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool)
+07e3682936c1ec56_0.jpg,07e3682936c1ec56,train,P-CAL-08,MK-52 calculator and keyboard set,An old electronic calculator and keyboard set.,P-CAL-08,Calculator
+07e3682936c1ec56_1.jpg,07e3682936c1ec56,train,other,Electronics book,A book about electronics.,,Calculator
+07e3682936c1ec56_2.jpg,07e3682936c1ec56,train,other,Electronics book,A book about electronics.,,Calculator
+07e3682936c1ec56_3.jpg,07e3682936c1ec56,train,other,Exam paper,A piece of paper with handwritten notes.,,Calculator
+c4b575c832eb54fb_0.jpg,c4b575c832eb54fb,train,P-CAL-08,"scientific calculator with 56 functions,","black and silver, displaying 9.380083152",P-CAL-08,Calculator
+e5685ab32c25090b_0.jpg,e5685ab32c25090b,train,P-CAL-08,calculator with printer attachment,old Hewlett-Packard 97S I/O calculator with printer attachment,P-CAL-08,Calculator
+e23144626feb87bc_0.jpg,e23144626feb87bc,val,P-CAL-08,black calculator with buttons and screen,a black calculator with a screen and buttons,,Calculator
+e23144626feb87bc_1.jpg,e23144626feb87bc,val,P-CAL-08,black calculator with buttons and screen,a black calculator with a screen and buttons,,Calculator
+e23144626feb87bc_2.jpg,e23144626feb87bc,val,P-CAL-08,black calculator with buttons and screen,a black calculator with a screen and buttons,P-CAL-08,Calculator
+90df200f25b204ec_0.jpg,90df200f25b204ec,train,P-CAL-08,calculator on a surface (likely a work台台,blue Texas Instruments TI-1726 calculator with a digital display showing a large,P-CAL-08,Calculator
+0366bc74129b4f8c_0.jpg,0366bc74129b4f8c,test,P-CAL-08,calculator on workbench,calculator with buttons and screen,P-CAL-08,Calculator
+adb17fbb4752e35f_0.jpg,adb17fbb4752e35f,train,P-CAL-08,black calculator with buttons and screen,black calculator with buttons and screen,P-CAL-08,Calculator
+0c334bb4e67f9448_0.jpg,0c334bb4e67f9448,train,P-CAL-08,calculator on table top,black calculator with blue and yellow buttons,P-CAL-08,Calculator
+0c334bb4e67f9448_1.jpg,0c334bb4e67f9448,train,other,stacked coins,various colored coins on table,,Calculator
+42b627d053171f67_0.jpg,42b627d053171f67,train,P-CAL-08,black calculator-like device with keypad,black rectangular device with a keypad and buttons,P-CAL-08,Calculator
+dc02d3c9646b4378_0.jpg,dc02d3c9646b4378,test,other,cup with toothpicks inside it,cup filled with toothpicks,,Calculator
+dc02d3c9646b4378_1.jpg,dc02d3c9646b4378,test,P-CAL-08,calculator,white calculator with black buttons,P-CAL-08,Calculator
+dc02d3c9646b4378_2.jpg,dc02d3c9646b4378,test,other,phone,black phone with buttons,,Calculator
+dc02d3c9646b4378_3.jpg,dc02d3c9646b4378,test,P-MOU-12,mouse,black computer mouse,P-MOU-12,Calculator
+dc02d3c9646b4378_4.jpg,dc02d3c9646b4378,test,other,headset,black headset with microphone,,Calculator
+287e556a7498dbde_0.jpg,287e556a7498dbde,test,P-CAL-08,black Casio calculator with fraction and,scientific functions,P-CAL-08,Calculator
+f795808609ec89c8_0.jpg,f795808609ec89c8,train,P-CAL-08,black calculator with white buttons and ,black calculator with white buttons and a green screen,P-CAL-08,Calculator
+f795808609ec89c8_1.jpg,f795808609ec89c8,train,other,stack of hundred dollar bills,stack of hundred dollar bills with Benjamin Franklin's face,,Calculator
+c8d0d82f9b341f8a_0.jpg,c8d0d82f9b341f8a,train,P-CAL-08,scientific calculator with a screen and ,buttons for arithmetic operations and functions,P-CAL-08,Calculator
+c8d0d82f9b341f8a_1.jpg,c8d0d82f9b341f8a,train,other,book with a yellow cover,book with a yellow cover and a title 'Fast Food Nation',,Calculator
+c8d0d82f9b341f8a_2.jpg,c8d0d82f9b341f8a,train,other,book with a green cover,book with a green cover and a title 'Fast Food Nation',,Calculator
+403f5d18b9108bb6_0.jpg,403f5d18b9108bb6,test,P-CAL-08,black scientific calculator with a large,screen and various buttons,P-CAL-08,Calculator
+166795a38b4a5c0a_0.jpg,166795a38b4a5c0a,train,P-CAL-08,"yellow calculator with digital display, ","yellow calculator with digital display, 12:00, 02345678, x, ÷, C, CE, +, -, %, 7",P-CAL-08,Calculator
+143f78f4150ae63d_0.jpg,143f78f4150ae63d,train,P-CAL-08,calculator in case,black and white Casio calculator in a case,,Calculator
+9656cf0ff4214ff6_0.jpg,9656cf0ff4214ff6,val,P-CAL-08,scientific calculator with touchscreen,black and silver calculator with a touchscreen,P-CAL-08,Calculator
+5e20edfd4836b87f_0.jpg,5e20edfd4836b87f,train,P-CAL-08,black calculator with buttons and screen,black calculator with buttons and screen,P-CAL-08,Calculator
+5e20edfd4836b87f_1.jpg,5e20edfd4836b87f,train,P-PEN-15,brown pencil,brown pencil with eraser,,Calculator
+5e20edfd4836b87f_2.jpg,5e20edfd4836b87f,train,P-PEN-15,blue pen,blue pen with blue cap,,Calculator
+5251debd9deb1e83_0.jpg,5251debd9deb1e83,train,P-CAL-08,calculator on table top surface,calculator with buttons and screen,P-CAL-08,Calculator
+5251debd9deb1e83_1.jpg,5251debd9deb1e83,train,P-PEN-15,pen on table top surface,blue pen with black tip,,Calculator
+5251debd9deb1e83_2.jpg,5251debd9deb1e83,train,other,banknotes on table top surface,stack of 10 euro banknotes,,Calculator
+2112d352b15a2074_0.jpg,2112d352b15a2074,train,other,small electronic device with screen and ,black and green,,Calculator
+2112d352b15a2074_1.jpg,2112d352b15a2074,train,other,black electronic device,with buttons and screen,P-CAL-08,Calculator
+2112d352b15a2074_2.jpg,2112d352b15a2074,train,other,black electronic device,with buttons and screen,P-CAL-08,Calculator
+2112d352b15a2074_3.jpg,2112d352b15a2074,train,other,black electronic device,with buttons and screen,,Calculator
+2112d352b15a2074_4.jpg,2112d352b15a2074,train,other,black electronic device,with buttons and screen,,Calculator
+2112d352b15a2074_5.jpg,2112d352b15a2074,train,other,black electronic device,with buttons and screen,,Calculator
+b38cdb7ae9b41000_0.jpg,b38cdb7ae9b41000,train,other,black HP 20b Business Consultant pocket/,calculator with green screen and black buttons,P-CAL-08,Calculator
+43e76e7fefc42267_0.jpg,43e76e7fefc42267,train,P-CAL-08,calculator with coins around it,calculator with blue buttons and coins on the table,P-CAL-08,Calculator
+54bb0044b2afe1b1_0.jpg,54bb0044b2afe1b1,train,other,ornate chandelier with glass tubes and a,golden hue,P-BLB-13,Light bulb
+f775f53d8a66b8b0_0.jpg,f775f53d8a66b8b0,train,P-BLB-13,ultraviolet light bulb,ultraviolet light bulb emitting a blue light,P-BLB-13,Light bulb
+b65d0ba255e8f66e_0.jpg,b65d0ba255e8f66e,train,P-BLB-13,glowing light bulb on stand,illuminated bulb on a stand,,Light bulb
+99b6866a4bcc327f_0.jpg,99b6866a4bcc327f,train,P-BLB-13,glowing light bulb with filament visible,a vintage-style light bulb with a visible filament inside,P-BLB-13,Light bulb
+3e88c10c1f7ae5da_0.jpg,3e88c10c1f7ae5da,train,P-BLB-13,light bulb base,transparent base of a light bulb,,Light bulb
+898e4cf222156837_0.jpg,898e4cf222156837,train,P-BLB-13,light bulb,white light bulb with orange base,P-BLB-13,Light bulb
+c1eaaad1af69a0ec_0.jpg,c1eaaad1af69a0ec,test,other,red light on traffic light,red light illuminated on traffic light,,Light bulb
+c1eaaad1af69a0ec_1.jpg,c1eaaad1af69a0ec,test,other,green light on traffic light,green light illuminated on traffic light,P-BLB-13,Light bulb
+0ee5625c25cc2a30_0.jpg,0ee5625c25cc2a30,val,P-BLB-13,light bulb on workbench,illuminating the workspace,,Light bulb
+dc63c5c36be1edce_0.jpg,dc63c5c36be1edce,train,P-BLB-13,light bulb hanging from ceiling,old-fashioned light bulb with filament visible,P-BLB-13,Light bulb
+dc63c5c36be1edce_1.jpg,dc63c5c36be1edce,train,P-BLB-13,light bulb hanging from ceiling,old-fashioned light bulb with filament visible,P-BLB-13,Light bulb
+dc63c5c36be1edce_2.jpg,dc63c5c36be1edce,train,P-BLB-13,light bulb hanging from ceiling,old-fashioned light bulb with filament visible,,Light bulb
+635e157009e69d8b_0.jpg,635e157009e69d8b,train,P-BLB-13,glowing light bulb,illuminated bulb with a warm glow,P-BLB-13,Light bulb
+4f1a40a4aa09f879_0.jpg,4f1a40a4aa09f879,val,P-BLB-13,illuminated light bulb with coiled wire,a vintage-style light bulb with a coiled filament inside a glass bulb,P-BLB-13,Light bulb
+df9ea78ce7db5f76_0.jpg,df9ea78ce7db5f76,test,P-BLB-13,compact fluorescent light bulb,energy-saving bulb with spiral design,P-BLB-13,Light bulb
+df9ea78ce7db5f76_1.jpg,df9ea78ce7db5f76,test,P-BLB-13,ultraviolet light bulb,blacklight bulb with spiral design,P-BLB-13,Light bulb
+b4a6eeeb6dc5a448_0.jpg,b4a6eeeb6dc5a448,train,P-BLB-13,light bulb in lampshade,glowing light bulb in a lampshade,,Light bulb
+3fcf24a06e61d9f3_0.jpg,3fcf24a06e61d9f3,test,P-BLB-13,light bulb,glowing light bulb on a stand,,Light bulb
+3fcf24a06e61d9f3_1.jpg,3fcf24a06e61d9f3,test,P-BLB-13,light bulb,glowing light bulb on a stand,P-BLB-13,Light bulb
+3fcf24a06e61d9f3_2.jpg,3fcf24a06e61d9f3,test,P-BLB-13,light bulb,glowing light bulb on a stand,P-BLB-13,Light bulb
+3fcf24a06e61d9f3_3.jpg,3fcf24a06e61d9f3,test,P-BLB-13,light bulb,glowing light bulb on a stand,P-BLB-13,Light bulb
+3bbf5bbcbd1512c3_0.jpg,3bbf5bbcbd1512c3,train,P-BLB-13,white light bulb with black base and red,a white light bulb with a black base and a red wire.,,Light bulb
+3bbf5bbcbd1512c3_1.jpg,3bbf5bbcbd1512c3,train,other,black and white base,a black and white base with a light bulb attached.,,Light bulb
+56bf9c10721c1135_0.jpg,56bf9c10721c1135,val,P-BLB-13,light bulb,a white light bulb held by a hand,P-BLB-13,Light bulb
+24e6bf413f2a985b_0.jpg,24e6bf413f2a985b,train,P-BLB-13,glowing light bulb,burning light bulb in a dark room,P-BLB-13,Light bulb
+314f108855da2433_0.jpg,314f108855da2433,train,P-BLB-13,base of the bulb,the base of the bulb where it connects to the socket,,Light bulb
+314f108855da2433_1.jpg,314f108855da2433,train,P-BLB-13,filament of the bulb,the thin wire inside the bulb that emits light,,Light bulb
+2cfb86e58b4a4016_0.jpg,2cfb86e58b4a4016,train,P-BLB-13,energy-saving light bulb,compact fluorescent bulb with spiral design,P-BLB-13,Light bulb
+6bedcc765ac2b7d6_0.jpg,6bedcc765ac2b7d6,test,P-BLB-13,glowing light bulb,illuminated bulb with visible filament,P-BLB-13,Light bulb
+e4bd3b1c73e89d7f_0.jpg,e4bd3b1c73e89d7f,train,other,"paper lantern hanging from ceiling, lit,","orange paper lantern with golden base, hanging from chain",P-BLB-13,Light bulb
+8d4a01fc42712463_0.jpg,8d4a01fc42712463,train,P-BLB-13,LED light bulb with PAR38 shape and E26/,White LED bulb with a PAR38 shape and E26 base.,P-BLB-13,Light bulb
+594dc7d146104456_0.jpg,594dc7d146104456,train,P-BLB-13,LED light bulb with warm glow and E27/E2,"A round, white LED light bulb with a warm glow and an E27/E2 base.",P-BLB-13,Light bulb
+927dc0bb9819b3e5_0.jpg,927dc0bb9819b3e5,train,P-BLB-13,yellow light bulb,illuminated light bulb in a dark setting,,Light bulb
+927dc0bb9819b3e5_1.jpg,927dc0bb9819b3e5,train,P-BLB-13,orange light bulb,illuminated light bulb in a dark setting,,Light bulb
+1e8dd45113e1c46d_0.jpg,1e8dd45113e1c46d,test,P-BLB-13,glowing light bulb with filament visible,a lit light bulb hanging from a wire,P-BLB-13,Light bulb
+f014a4a5907d926c_0.jpg,f014a4a5907d926c,train,P-SCS-05,scissors with black handles and silver t,a pair of scissors with black handles and silver t,P-SCS-05,Scissors
+f014a4a5907d926c_1.jpg,f014a4a5907d926c,train,P-RUL-11,ruler with yellow edge,a ruler with a yellow edge,,Scissors
+8bb1a6a6194b643a_0.jpg,8bb1a6a6194b643a,test,P-SCS-05,pink-handled scissors with white blades,scissors with pink handles and white blades,P-SCS-05,Scissors
+8bb1a6a6194b643a_1.jpg,8bb1a6a6194b643a,test,other,brown and black patterned fabric,brown and black patterned fabric with a zigzag pattern,,Scissors
+2c11ab9c97b18bde_0.jpg,2c11ab9c97b18bde,train,other,"blue cable tie, 10 cm long, blue plastic",blue plastic cable tie,,Scissors
+2c11ab9c97b18bde_1.jpg,2c11ab9c97b18bde,train,other,"blue plastic cable tie, 10 cm long, blue",blue plastic cable tie,,Scissors
+2c11ab9c97b18bde_2.jpg,2c11ab9c97b18bde,train,P-SCS-05,"scissors, black handle",black-handled scissors,P-SCS-05,Scissors
+2c11ab9c97b18bde_3.jpg,2c11ab9c97b18bde,train,P-PEN-15,orange plastic pencil sharpener,orange plastic pencil sharpener,,Scissors
+2c11ab9c97b18bde_4.jpg,2c11ab9c97b18bde,train,P-PEN-15,"red pencil, sharpened","red pencil, sharpened",,Scissors
+2c11ab9c97b18bde_5.jpg,2c11ab9c97b18bde,train,P-PEN-15,"black and white marker, 12 cm long",black and white marker,,Scissors
+2c11ab9c97b18bde_6.jpg,2c11ab9c97b18bde,train,other,red and blue election sign,red and blue election sign,,Scissors
+99e98d02841f8cc2_0.jpg,99e98d02841f8cc2,train,P-SCS-05,scissors on paper,metal scissors on top of a piece of paper,P-SCS-05,Scissors
+99e98d02841f8cc2_1.jpg,99e98d02841f8cc2,train,P-PEN-15,pen on paper,black pen lying on top of a piece of paper,,Scissors
+ba5182360c88597a_0.jpg,ba5182360c88597a,train,P-SCS-05,"metal scissors with sharp edges and a h""","metal scissors with sharp edges and a h""",P-SCS-05,Scissors
+ba5182360c88597a_1.jpg,ba5182360c88597a,train,P-SCS-05,"metal scissors with sharp edges and a h""","metal scissors with sharp edges and a h""",P-SCS-05,Scissors
+0a60804b4ad7e329_0.jpg,0a60804b4ad7e329,val,other,sparkly fabric piece with sequins and a ,sparkly fabric piece with sequins and a shiny texture,,Scissors
+0a60804b4ad7e329_1.jpg,0a60804b4ad7e329,val,P-SCS-05,scissors,pink-handled scissors with a black thread,P-SCS-05,Scissors
+0a60804b4ad7e329_2.jpg,0a60804b4ad7e329,val,other,knitwear,knitted garment with a light color and ribbed edges,,Scissors
+2b1e106c488c0c13_0.jpg,2b1e106c488c0c13,train,P-SCS-05,scissors with black handles and blue eye,a pair of scissors with black handles and a blue eye,P-SCS-05,Scissors
+2b1e106c488c0c13_1.jpg,2b1e106c488c0c13,train,other,needle with a thin thread,a needle with a thin thread attached,,Scissors
+f79cb0bfd8807f2a_0.jpg,f79cb0bfd8807f2a,train,other,"spoon-like utensil with hole in handle, ","long, white spoon with hole in handle",,Scissors
+f79cb0bfd8807f2a_1.jpg,f79cb0bfd8807f2a,train,other,"strainer with handle,  ",white strainer with metal mesh and handle,,Scissors
+f79cb0bfd8807f2a_2.jpg,f79cb0bfd8807f2a,train,other,"tongs with heart-shaped ends,  ",tongs with heart-shaped ends,,Scissors
+f79cb0bfd8807f2a_3.jpg,f79cb0bfd8807f2a,train,P-SCS-05,"scissors with blue handles,  ",scissors with blue handles,P-SCS-05,Scissors
+6c2d1c8b7a73e18d_0.jpg,6c2d1c8b7a73e18d,test,P-SCS-05,orange-handled scissors with metal blade,orange-handled scissors with metal blade,P-SCS-05,Scissors
+6c2d1c8b7a73e18d_1.jpg,6c2d1c8b7a73e18d,test,P-PEN-15,red pen with black cap,red pen with black cap,,Scissors
+6c2d1c8b7a73e18d_2.jpg,6c2d1c8b7a73e18d,test,P-PEN-15,black marker with silver cap,black marker with silver cap,,Scissors
+5a71eb1661d3246e_0.jpg,5a71eb1661d3246e,train,P-SCS-05,orange scissors with green handles and a,blue and white label,,Scissors
+5a71eb1661d3246e_1.jpg,5a71eb1661d3246e,train,P-SCS-05,green scissors,with a white and black label,P-SCS-05,Scissors
+5a71eb1661d3246e_2.jpg,5a71eb1661d3246e,train,other,orange ball,with a pink and white label,,Scissors
+5a71eb1661d3246e_3.jpg,5a71eb1661d3246e,train,other,yellow candle,with a white base,,Scissors
+1121d4176822178a_0.jpg,1121d4176822178a,train,P-SCS-05,child holding scissors with purple and y,child holding scissors with purple and yellow handles,P-SCS-05,Scissors
+4cf439d71969bf08_0.jpg,4cf439d71969bf08,train,P-SCS-05,scissors on table,black-handled scissors on wooden table,P-SCS-05,Scissors
+4cf439d71969bf08_1.jpg,4cf439d71969bf08,train,other,tennis ball on stand,yellow tennis ball on a stand,,Scissors
+4cf439d71969bf08_2.jpg,4cf439d71969bf08,train,P-RUL-11,ruler on table,ruler on wooden table,,Scissors
+03e7a11797de44ae_0.jpg,03e7a11797de44ae,val,P-KNF-14,stainless steel knife with engraved text,shiny metal blade with engraved text,P-SCS-05,Scissors
+0729e3cb5953e65b_0.jpg,0729e3cb5953e65b,train,P-SCS-05,metal scissors on table,shiny metal scissors with silver handles,P-SCS-05,Scissors
+0729e3cb5953e65b_1.jpg,0729e3cb5953e65b,train,other,blue cup,blue cup on table,,Scissors
+0729e3cb5953e65b_2.jpg,0729e3cb5953e65b,train,other,orange cup,orange cup on table,,Scissors
+64037f58cfe3ea9d_0.jpg,64037f58cfe3ea9d,train,P-SCS-05,pink scissors with white handle and pink,scissors with white handle and pink,P-SCS-05,Scissors
+64037f58cfe3ea9d_1.jpg,64037f58cfe3ea9d,train,other,stacked white paper,stacked white paper,,Scissors
+2c23d1d4d1a12c5d_0.jpg,2c23d1d4d1a12c5d,train,P-SCS-05,scissors for cutting paper or fabric,a pair of scissors with black handles and silver blades,P-SCS-05,Scissors
+5384c83bcc0cd7b7_0.jpg,5384c83bcc0cd7b7,test,P-SCS-05,red-handled scissors with metal blades,a pair of scissors with red handles and metal blades,P-SCS-05,Scissors
+d74f1cf160521665_0.jpg,d74f1cf160521665,train,P-SCS-05,stainless steel scissors in packaging,orange-handled scissors in a black and white package,,Scissors
+d8b21c7c18b9e21f_0.jpg,d8b21c7c18b9e21f,train,P-SCS-05,stainless steel chef's scissors,metallic kitchen shears,P-SCS-05,Scissors
+310192cb7c99bd11_0.jpg,310192cb7c99bd11,test,other,glue stick on table top surface.,A glue stick is placed on the table top surface.,,Scissors
+f9edd33f49866b79_0.jpg,f9edd33f49866b79,test,P-SCS-05,scissors with black handles and orange筋线,a pair of scissors with black handles and orange筋线,P-SCS-05,Scissors
+f9edd33f49866b79_1.jpg,f9edd33f49866b79,test,other,black fabric,a piece of black fabric,,Scissors
+9784ca505160fdda_0.jpg,9784ca505160fdda,train,other,thread roll with yellow cap and pink spn,thread roll with yellow cap and pink spn,,Scissors
+9784ca505160fdda_1.jpg,9784ca505160fdda,train,other,sewing kit,package of sewing needles,,Scissors
+9784ca505160fdda_2.jpg,9784ca505160fdda,train,other,dressmaker's pins,blue plastic container with dressmaker's pins,,Scissors
+9784ca505160fdda_3.jpg,9784ca505160fdda,train,P-SCS-05,scissors,gold scissors with yellow handles,P-SCS-05,Scissors
+9784ca505160fdda_4.jpg,9784ca505160fdda,train,other,zipper,red zipper with pink label,,Scissors
+1dbdf73ff63697b7_0.jpg,1dbdf73ff63697b7,train,P-SCS-05,scissors with floral patterned handles,silver blades and floral handles,,Scissors
+1dbdf73ff63697b7_1.jpg,1dbdf73ff63697b7,train,P-SCS-05,scissors with floral patterned handles,silver blades and floral handles,P-SCS-05,Scissors
+1dbdf73ff63697b7_2.jpg,1dbdf73ff63697b7,train,P-TAP-10,measuring tape with floral patterned end,yellow and white tape with floral patterned end,,Scissors
+1dbdf73ff63697b7_3.jpg,1dbdf73ff63697b7,train,P-SCR-02,6-in-1 screwdriver,silver and blue handle,,Scissors
+93c56b102008673b_0.jpg,93c56b102008673b,train,P-SCS-05,red-handled scissors with metal blades,a pair of scissors with red handles and metal blades,P-SCS-05,Scissors
+caf2a691ea39874a_0.jpg,caf2a691ea39874a,train,other,toothpaste tube with mint flavor and lid,red and white tube with mint flavor and lid,,Scissors
+caf2a691ea39874a_1.jpg,caf2a691ea39874a,train,other,toothpaste tube with mint flavor and lid,green and white tube with mint flavor and lid,,Scissors
+caf2a691ea39874a_2.jpg,caf2a691ea39874a,train,other,toothpaste tube with mint flavor and lid,red and white tube with mint flavor and lid,,Scissors
+caf2a691ea39874a_3.jpg,caf2a691ea39874a,train,other,toothpaste tube with mint flavor and lid,white tube with mint flavor and lid,,Scissors
+caf2a691ea39874a_4.jpg,caf2a691ea39874a,train,P-SCS-05,scissors,black-handled scissors,,Scissors
+caf2a691ea39874a_5.jpg,caf2a691ea39874a,train,P-PEN-15,marker,blue marker with black cap,,Scissors
+caf2a691ea39874a_6.jpg,caf2a691ea39874a,train,P-SCS-05,scissors,black-handled scissors,,Scissors
+caf2a691ea39874a_7.jpg,caf2a691ea39874a,train,P-SCS-05,scissors,black-handled scissors,,Scissors
+0665cd6767d4c327_0.jpg,0665cd6767d4c327,val,P-SCS-05,blue-handled scissors with metal blades,blue-handled scissors with metal blades,P-SCS-05,Scissors
+0665cd6767d4c327_1.jpg,0665cd6767d4c327,val,other,red stop sign,red stop sign with black text,,Scissors
+1fdb9ba87ce6506d_0.jpg,1fdb9ba87ce6506d,val,P-RUL-11,metal ruler on wood surface,metal ruler with black markings and numbers,P-RUL-11,Ruler
+1fdb9ba87ce6506d_1.jpg,1fdb9ba87ce6506d,val,other,green moth,small moth with greenish wings,,Ruler
+ce5aff5b19d4f0ea_0.jpg,ce5aff5b19d4f0ea,train,other,plant bud on red surface,small green plant bud on red surface,,Ruler
+29fa74057214c669_0.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler
+29fa74057214c669_1.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler
+29fa74057214c669_2.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler
+29fa74057214c669_3.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler
+29fa74057214c669_4.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler
+29fa74057214c669_5.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler
+29fa74057214c669_6.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler
+29fa74057214c669_7.jpg,29fa74057214c669,test,other,microscopic organism,"long, thin, segmented structure",,Ruler
+23de66ad78278ab8_0.jpg,23de66ad78278ab8,train,other,toy gun,gray plastic toy gun,,Ruler
+23de66ad78278ab8_1.jpg,23de66ad78278ab8,train,P-RUL-11,ruler,metal ruler with measurements,P-RUL-11,Ruler
+078f5b3c3da7c7fc_0.jpg,078f5b3c3da7c7fc,train,other,gold bead,"small, round, gold-colored bead",,Ruler
+078f5b3c3da7c7fc_1.jpg,078f5b3c3da7c7fc,train,other,gold bead,"small, irregularly shaped gold-colored bead",,Ruler
+10831925755a724d_0.jpg,10831925755a724d,train,other,seeds on a white surface,"small, round, brown seeds",,Ruler
+26c850516ac577f7_0.jpg,26c850516ac577f7,train,other,metal ring with loop and hole,silver-colored metal ring with a loop and a hole,,Ruler
+78773180b7580290_0.jpg,78773180b7580290,train,other,measuring tool,straight ruler with measurement markings,P-RUL-11,Ruler
+04fda31a8b91f99b_0.jpg,04fda31a8b91f99b,train,other,hexagonal nut with threaded hole,"metallic, hexagonal, threaded",,Ruler
+04fda31a8b91f99b_1.jpg,04fda31a8b91f99b,train,other,hexagonal nut,"metallic, hexagonal, threaded",,Ruler
+04fda31a8b91f99b_2.jpg,04fda31a8b91f99b,train,other,hexagonal nut,"metallic, hexagonal, threaded",,Ruler
+04fda31a8b91f99b_3.jpg,04fda31a8b91f99b,train,P-RUL-11,metal ruler,measuring tool with measurements,P-RUL-11,Ruler
+a1056a4de45ab9b6_0.jpg,a1056a4de45ab9b6,train,other,transparent plastic bag with fish inside,clear plastic bag containing a small fish,,Ruler
+a1056a4de45ab9b6_1.jpg,a1056a4de45ab9b6,train,P-TAP-10,yellow measuring tape,measuring tape with black markings and numbers,P-RUL-11,Ruler
+0034f52bcd0a54be_0.jpg,0034f52bcd0a54be,test,other,black cylindrical object with gold top,"small, cylindrical object with a gold-colored top",,Ruler
+0034f52bcd0a54be_1.jpg,0034f52bcd0a54be,test,other,small black and red object,"small, black and red cylindrical object",,Ruler
+0034f52bcd0a54be_2.jpg,0034f52bcd0a54be,test,other,small black ring,"small, black ring-like object",,Ruler
+0034f52bcd0a54be_3.jpg,0034f52bcd0a54be,test,other,small metallic object,"small, metallic object with a hole in the center",,Ruler
+0034f52bcd0a54be_4.jpg,0034f52bcd0a54be,test,other,small red objects,three small red objects,,Ruler
+a7bfe4cdc8ee8068_0.jpg,a7bfe4cdc8ee8068,train,other,magnet on a workbench,a small black magnet,,Ruler
+8a4fed9a4139092c_0.jpg,8a4fed9a4139092c,test,P-TAP-10,measuring tape on floorboard,yellow tape measure on wooden floorboard,P-RUL-11,Ruler
+932a6a869574cdf2_0.jpg,932a6a869574cdf2,train,P-RUL-11,striped object on ruler,striped object on ruler,P-RUL-11,Ruler
+23cc9f1315824855_0.jpg,23cc9f1315824855,test,other,"yellow-handled tool with yellow handle, ",likely a screwdriver or similar tool,P-PEN-15,Ruler
+23cc9f1315824855_1.jpg,23cc9f1315824855,test,other,metal scraper,with two metal buttons,,Ruler
+dd32cae94a4253b3_0.jpg,dd32cae94a4253b3,val,other,rock on white surface,brown rock with rough texture,,Ruler
+326460cce95af6b2_0.jpg,326460cce95af6b2,train,other,tooth on red surface,"small, white object with a central hole",,Ruler
+74fd0d0f3873b0d6_0.jpg,74fd0d0f3873b0d6,train,P-RUL-11,red object on ruler,"thin, elongated red object",,Ruler
+f982dad5dd86ae0b_0.jpg,f982dad5dd86ae0b,train,P-RUL-11,ruler with measurement markings,ruler with measurement markings,P-RUL-11,Ruler
+f982dad5dd86ae0b_1.jpg,f982dad5dd86ae0b,train,other,tool with black handle,tool with black handle,,Ruler
+2e5f8a9e00e2903e_0.jpg,2e5f8a9e00e2903e,train,other,seeds or beans with brown spots,dark brown seeds with red spots,,Ruler
+41cb220ede313d68_0.jpg,41cb220ede313d68,test,other,Texas Instruments DLP chip,Golden-colored chip with 'DLP' and 'Texas Instruments' text,,Ruler
+41cb220ede313d68_1.jpg,41cb220ede313d68,test,P-RUL-11,ruler,Yellow ruler with measurements in centimeters,P-RUL-11,Ruler
+0dd3535587794996_0.jpg,0dd3535587794996,val,P-PEN-15,metal clip holding paper and pen on desk,metal clip holding paper and pen on desk,,Ruler
+0dd3535587794996_1.jpg,0dd3535587794996,val,P-RUL-11,metal ruler,metal ruler on desk,P-RUL-11,Ruler
+0dd3535587794996_2.jpg,0dd3535587794996,val,P-PEN-15,black pen,black pen on desk,P-PEN-15,Ruler
+0dd3535587794996_3.jpg,0dd3535587794996,val,other,white paper,white paper with red text on desk,,Ruler
+0d705c2cabdfdc69_0.jpg,0d705c2cabdfdc69,train,other,metal object with looped edge,"small, round, metallic object with a looped edge",,Ruler
+cafce599b5f8bad8_0.jpg,cafce599b5f8bad8,train,other,measuring tool,yellow ruler with black markings,P-RUL-11,Ruler
+1359e6657004411b_0.jpg,1359e6657004411b,train,other,measuring tool,metal ruler with yellow markings,P-RUL-11,Ruler
+738c8483835ef3f3_0.jpg,738c8483835ef3f3,val,other,bananas with stickers on them,a bunch of bananas with blue and yellow stickers,other,Banana
+9e8e450b879429df_0.jpg,9e8e450b879429df,val,other,banana with stem attached,yellow banana with brown stem,other,Banana
+927f662001948e85_0.jpg,927f662001948e85,val,other,"banana with cartoon face drawn on it, 89","a banana with a cartoon face drawn on it, 89",other,Banana
+d9dbe693bbac5e9f_0.jpg,d9dbe693bbac5e9f,val,other,banana,ripened yellow banana with brown spots,other,Banana
+d9dbe693bbac5e9f_1.jpg,d9dbe693bbac5e9f,val,other,banana,ripened yellow banana with brown spots,other,Banana
+5e679ed04fed7db2_0.jpg,5e679ed04fed7db2,val,other,mixed fruits and vegetables in a plastic,a clear plastic bag containing a variety of fruits and vegetables,,Banana
+5e679ed04fed7db2_1.jpg,5e679ed04fed7db2,val,other,preserve,a white and blue plastic tool,,Banana
+5e679ed04fed7db2_2.jpg,5e679ed04fed7db2,val,P-SCS-05,scissors,a pair of black scissors,,Banana
+5e679ed04fed7db2_3.jpg,5e679ed04fed7db2,val,other,coffee bag,a brown burlap bag with coffee beans,,Banana
+3f1f25754abd7e6b_0.jpg,3f1f25754abd7e6b,val,other,banana,single ripe banana with brown tip,other,Banana
+bf04b661960d0947_0.jpg,bf04b661960d0947,val,other,jar of peanut butter with label and lid.,A jar of peanut butter with a label and a lid.,,Banana
+bf04b661960d0947_1.jpg,bf04b661960d0947,val,other,jar lid,A jar lid placed on the table.,,Banana
+bf04b661960d0947_2.jpg,bf04b661960d0947,val,other,banana,A ripe banana with brown spots.,,Banana
+bf04b661960d0947_3.jpg,bf04b661960d0947,val,other,banana,A ripe banana with brown spots.,other,Banana
+bf04b661960d0947_4.jpg,bf04b661960d0947,val,other,peanut,A peanut on the table.,,Banana
+bf04b661960d0947_5.jpg,bf04b661960d0947,val,other,peanut,A peanut on the table.,,Banana
+bf04b661960d0947_6.jpg,bf04b661960d0947,val,other,peanut,A peanut on the table.,,Banana
+bf04b661960d0947_7.jpg,bf04b661960d0947,val,other,peanut,A peanut on the table.,,Banana
+67df5ace00052cc1_0.jpg,67df5ace00052cc1,val,other,yellow banana with writing on it,a ripe banana with a message written on it,other,Banana
+67df5ace00052cc1_1.jpg,67df5ace00052cc1,val,other,black keyboard,part of a laptop keyboard,other,Banana
+feb0236c0b6281a9_0.jpg,feb0236c0b6281a9,val,other,milk in glass cup,milk in a glass cup,,Banana
+feb0236c0b6281a9_1.jpg,feb0236c0b6281a9,val,other,yogurt in bowl,yogurt in a bowl,,Banana
+feb0236c0b6281a9_2.jpg,feb0236c0b6281a9,val,other,nuts on table,nuts scattered on a table,,Banana
+feb0236c0b6281a9_3.jpg,feb0236c0b6281a9,val,other,corn on table,corn on a table,,Banana
+feb0236c0b6281a9_4.jpg,feb0236c0b6281a9,val,other,carrots on table,carrots on a table,,Banana
+feb0236c0b6281a9_5.jpg,feb0236c0b6281a9,val,other,carrots on table,carrots on a table,,Banana
+feb0236c0b6281a9_6.jpg,feb0236c0b6281a9,val,other,peas on table,peas on a table,,Banana
+e651d00d4bac29f4_0.jpg,e651d00d4bac29f4,val,other,banana with fork in it,yellow banana with fork inserted,other,Banana
+e651d00d4bac29f4_1.jpg,e651d00d4bac29f4,val,other,banana with fork in it,yellow banana with fork inserted,other,Banana
+e651d00d4bac29f4_2.jpg,e651d00d4bac29f4,val,other,banana with fork in it,yellow banana with fork inserted,,Banana
+e651d00d4bac29f4_3.jpg,e651d00d4bac29f4,val,other,laptop,silver laptop with pirate logo,,Banana
+e651d00d4bac29f4_4.jpg,e651d00d4bac29f4,val,other,cable,white cable connected to laptop,,Banana
+e651d00d4bac29f4_5.jpg,e651d00d4bac29f4,val,other,cable,red cable connected to laptop,,Banana
+7ca018213629ff5a_0.jpg,7ca018213629ff5a,val,other,nuts on plate,several nuts arranged in a row,,Banana
+7ca018213629ff5a_1.jpg,7ca018213629ff5a,val,other,banana on plate,a peeled banana,other,Banana
+7ca018213629ff5a_2.jpg,7ca018213629ff5a,val,other,cherries on plate,two cherries,,Banana
+7ca018213629ff5a_3.jpg,7ca018213629ff5a,val,other,nut on plate,a single nut,,Banana
+100940397939f11e_0.jpg,100940397939f11e,val,other,coffee cup with dark liquid inside it on,a woven surface,,Banana
+100940397939f11e_1.jpg,100940397939f11e,val,other,glass with orange liquid inside it,on a woven surface,,Banana
+100940397939f11e_2.jpg,100940397939f11e,val,other,apple with red and yellow skin,on a woven surface,other,Banana
+100940397939f11e_3.jpg,100940397939f11e,val,other,banana with yellow skin,on a woven surface,other,Banana
+5b909d92a8e958ed_0.jpg,5b909d92a8e958ed,test,P-MOU-12,computer mouse,"white, oval-shaped device with a cord",P-MOU-12,Computer mouse
+2177968de26108bb_0.jpg,2177968de26108bb,train,other,black and blue tool with hexagonal shape,black and blue tool with hexagonal shape,,Computer mouse
+2177968de26108bb_1.jpg,2177968de26108bb,train,other,black and blue tool with hexagonal shape,black and blue tool with hexagonal shape,P-MOU-12,Computer mouse
+f2d53bbf9987ec30_0.jpg,f2d53bbf9987ec30,train,P-MOU-12,apple magic mouse 2nd generation,white apple computer mouse,P-MOU-12,Computer mouse
+f2d53bbf9987ec30_1.jpg,f2d53bbf9987ec30,train,other,apple magic keyboard,silver apple keyboard,,Computer mouse
+5e04f87aedf56b48_0.jpg,5e04f87aedf56b48,train,P-MOU-12,Apple Magic Mouse 2,wireless computer mouse,P-MOU-12,Computer mouse
+5e04f87aedf56b48_1.jpg,5e04f87aedf56b48,train,other,Apple MacBook Pro,laptop computer,,Computer mouse
+0cce561ebcd7d699_0.jpg,0cce561ebcd7d699,train,P-MOU-12,wireless mouse,"black, glossy, wireless",P-MOU-12,Computer mouse
+65cb28a0412e7958_0.jpg,65cb28a0412e7958,train,P-MOU-12,"computer mouse with corded design, white","a computer mouse with a cord attached, white in color",P-MOU-12,Computer mouse
+65cb28a0412e7958_1.jpg,65cb28a0412e7958,train,other,black keyboard,a black keyboard with white keys,,Computer mouse
+0a51fd1a18528f7f_0.jpg,0a51fd1a18528f7f,train,other,blue object,"smooth, oval-shaped, blue object",P-MOU-12,Computer mouse
+1d4f1e7dda33a4a9_0.jpg,1d4f1e7dda33a4a9,test,P-MOU-12,Razer Chroma Gaming Mouse with Charging底,black gaming mouse with green accents,P-MOU-12,Computer mouse
+369abd9b52e43d5a_0.jpg,369abd9b52e43d5a,train,P-MOU-12,computer mouse with green light and logo,black and green computer mouse with a logo and a green light,P-MOU-12,Computer mouse
+369abd9b52e43d5a_1.jpg,369abd9b52e43d5a,train,P-MOU-12,computer mouse,black computer mouse with a logo and a green light,,Computer mouse
+bbab8026793bfe00_0.jpg,bbab8026793bfe00,train,P-MOU-12,white computer mouse,"oval-shaped, smooth surface",P-MOU-12,Computer mouse
+bbab8026793bfe00_1.jpg,bbab8026793bfe00,train,P-MOU-12,gray computer mouse,"oval-shaped, ergonomic design",P-MOU-12,Computer mouse
+753ea11ed4c2f796_0.jpg,753ea11ed4c2f796,train,P-MOU-12,black and red gaming mouse with textured,gaming mouse with red accents and textured surface,P-MOU-12,Computer mouse
+0e59aa3a29365552_0.jpg,0e59aa3a29365552,train,P-MOU-12,red and black computer mouse with a wire,"a sleek, ergonomic design with a red and black color scheme",P-MOU-12,Computer mouse
+c28008013ec7db59_0.jpg,c28008013ec7db59,train,P-MOU-12,"black computer mouse with scroll wheel, ",black computer mouse with scroll wheel,P-MOU-12,Computer mouse
+4561a031dc3cc746_0.jpg,4561a031dc3cc746,train,P-MOU-12,orange computer mouse with glowing lines,orange computer mouse with glowing lines,P-MOU-12,Computer mouse
+058aba79732f5a04_0.jpg,058aba79732f5a04,test,P-MOU-12,black gaming mouse with G logo on mouse垫,black gaming mouse with G logo on mouse pad,P-MOU-12,Computer mouse
+01679a88ce1ed69e_0.jpg,01679a88ce1ed69e,test,other,controller buttons,hexagonal buttons with numbers,,Computer mouse
+dd878b1089326be1_0.jpg,dd878b1089326be1,train,P-MOU-12,computer mouse with blue buttons and a W,a computer mouse with a blue scroll wheel and two blue buttons,P-MOU-12,Computer mouse
+6c4480ad2b1bc930_0.jpg,6c4480ad2b1bc930,val,P-MOU-12,wireless mouse (pink),"small, oval-shaped, wireless computer mouse",P-MOU-12,Computer mouse
+6c4480ad2b1bc930_1.jpg,6c4480ad2b1bc930,val,P-MOU-12,wireless mouse (white),"small, oval-shaped, wireless computer mouse",P-MOU-12,Computer mouse
+8fe5916688c14275_0.jpg,8fe5916688c14275,val,other,battery pack,two AA batteries,,Computer mouse
+8fe5916688c14275_1.jpg,8fe5916688c14275,val,P-MOU-12,wireless mouse,"gray, 2.4GHz cordless",P-MOU-12,Computer mouse
+8fe5916688c14275_2.jpg,8fe5916688c14275,val,other,battery,"black, micro USB",,Computer mouse
+8fe5916688c14275_3.jpg,8fe5916688c14275,val,other,user manual,"gray, white, green",,Computer mouse
+6992abc159cbc19e_0.jpg,6992abc159cbc19e,train,P-MOU-12,black computer mouse with a wire and a h,"a small, round, black computer mouse with a wire attached to it.",P-MOU-12,Computer mouse
+1af719ca7dc88e51_0.jpg,1af719ca7dc88e51,test,P-MOU-12,computer mouse,black and silver gaming mouse with red accents,P-MOU-12,Computer mouse
+1cbeb03e6efca760_0.jpg,1cbeb03e6efca760,train,P-MOU-12,red ladybug-shaped computer mouse with a,red body with black spots and a black scroll wheel.,P-MOU-12,Computer mouse
+e14d999df3152649_0.jpg,e14d999df3152649,train,other,smartphone with gold case,gold-colored smartphone with a sleek design,,Computer mouse
+e14d999df3152649_1.jpg,e14d999df3152649,train,other,black electronic device,black electronic device with a glossy surface,P-MOU-12,Computer mouse
+277497a1666b8800_0.jpg,277497a1666b8800,val,P-MOU-12,wireless mouse,"black and silver, Bluetooth logo",P-MOU-12,Computer mouse
+277497a1666b8800_1.jpg,277497a1666b8800,val,P-MOU-12,wireless mouse,"black, Logitech logo",P-MOU-12,Computer mouse
+3a1fd03ca8b3ece8_0.jpg,3a1fd03ca8b3ece8,train,P-MOU-12,wireless mouse and charger set,black wireless mouse and its charging base,P-MOU-12,Computer mouse
+e1805a3977f44cfb_0.jpg,e1805a3977f44cfb,test,other,"red tomato with stem intact, wet surface","large, round, red tomato with a green stem, showing water droplets on its skin.",,Apple
+e1805a3977f44cfb_1.jpg,e1805a3977f44cfb,test,other,red apple with water droplets,"large, round, red apple with a smooth surface, showing water droplets.",other,Apple
+e1805a3977f44cfb_2.jpg,e1805a3977f44cfb,test,other,red pepper,"large, round, red pepper with a smooth surface, showing water droplets.",,Apple
+e1805a3977f44cfb_3.jpg,e1805a3977f44cfb,test,other,red pepper,"large, round, red pepper with a smooth surface, showing water droplets.",,Apple
+e1805a3977f44cfb_4.jpg,e1805a3977f44cfb,test,other,red pepper,"small, round, red pepper with a smooth surface, showing water droplets.",,Apple
+dd95ee5a42971197_0.jpg,dd95ee5a42971197,test,other,apple-like fruit with stem on top left,"small, round, orange fruit with a stem",,Apple
+dd95ee5a42971197_1.jpg,dd95ee5a42971197,test,other,apple-like fruit with stem in the middle,"medium-sized, round, orange fruit with a stem",,Apple
+dd95ee5a42971197_2.jpg,dd95ee5a42971197,test,other,apple-like fruit with stem on the right,"large, round, red fruit with a stem",other,Apple
+188579ecec6d3faa_0.jpg,188579ecec6d3faa,test,other,red apple with green leaves,ripe apple hanging from tree,other,Apple
+188579ecec6d3faa_1.jpg,188579ecec6d3faa,test,other,red apple with green leaves,ripe apple hanging from tree,other,Apple
+f6d564bd1a412584_0.jpg,f6d564bd1a412584,test,other,green apple with pink blush,unripe apple with a pink blush on the skin,other,Apple
+f6d564bd1a412584_1.jpg,f6d564bd1a412584,test,other,green apple with pink blush,unripe apple with a pink blush on the skin,other,Apple
+104dc7cf58ff7298_0.jpg,104dc7cf58ff7298,test,other,apples in wooden crate,fresh apples in a wooden crate,other,Apple
+bb199b34c5805576_0.jpg,bb199b34c5805576,test,other,green apple,fresh green apple,other,Apple
+bb199b34c5805576_1.jpg,bb199b34c5805576,test,other,green apple,fresh green apple,other,Apple
+1aec902b1a6e3dc2_0.jpg,1aec902b1a6e3dc2,test,other,pomegranate with stem,large red fruit with a brownish stem,,Apple
+1aec902b1a6e3dc2_1.jpg,1aec902b1a6e3dc2,test,other,apple,red apple with a stem,other,Apple
+1aec902b1a6e3dc2_2.jpg,1aec902b1a6e3dc2,test,other,small pomegranate,small red fruit with a brownish stem,,Apple
+520751701a4f5a7c_0.jpg,520751701a4f5a7c,test,other,golden spoon with honey and gummy bear,golden spoon with honey and gummy bear,,Apple
+520751701a4f5a7c_1.jpg,520751701a4f5a7c,test,other,red apple,red apple with honey and gummy bear,other,Apple
+a741179a0cf5aab0_0.jpg,a741179a0cf5aab0,test,other,lemon fruit with yellow skin and green r,"a round, yellow fruit with a green rind",,Apple
+a741179a0cf5aab0_1.jpg,a741179a0cf5aab0,test,other,apple with green skin and red blush,"a round, green fruit with a red blush on the skin",other,Apple
+a741179a0cf5aab0_2.jpg,a741179a0cf5aab0,test,other,peach with orange skin,"a round, orange fruit with a smooth skin",,Apple
+a741179a0cf5aab0_3.jpg,a741179a0cf5aab0,test,other,persimmon with orange skin,"a round, orange fruit with a smooth skin",,Apple
+a741179a0cf5aab0_4.jpg,a741179a0cf5aab0,test,other,green grapes,"a bunch of small, green grapes",,Apple
+a741179a0cf5aab0_5.jpg,a741179a0cf5aab0,test,other,green grapes,"a bunch of small, green grapes",,Apple
+02cc329ef3f1f7fb_0.jpg,02cc329ef3f1f7fb,test,other,fruit tart with blackberries and almonds,"a dessert with sliced apples, blackberries, and almonds.",other,Apple
+cfe6cb38a72a4397_0.jpg,cfe6cb38a72a4397,test,other,red apple with bite taken out of it,red apple with bite taken out of it,other,Apple
+8d4a3c93093ed6c9_0.jpg,8d4a3c93093ed6c9,train,P-KNF-14,sharpened knife blade with wooden handle,sharpened knife blade with wooden handle,P-KNF-14,Knife
+0d854d62b14b9b92_0.jpg,0d854d62b14b9b92,train,P-KNF-14,rusty knife blade,"long, sharp blade with red rust spots",P-KNF-14,Knife
+66913729a0c61b51_0.jpg,66913729a0c61b51,train,other,cutting tool with yellow handle and grey,knife with yellow handle and grey blade,P-KNF-14,Knife
+1909fcdcdc54d91e_0.jpg,1909fcdcdc54d91e,val,P-KNF-14,knife handle with checkered pattern and ,metallic finish,P-KNF-14,Knife
+dd701c45824bb172_0.jpg,dd701c45824bb172,test,P-KNF-14,long knife with wooden handle and metal,a large knife with a wooden handle and metal blade,P-KNF-14,Knife
+543e74fc3dfed7c7_0.jpg,543e74fc3dfed7c7,train,P-KNF-14,knife with serrated blade and black grip,knife with serrated blade and black grip,P-KNF-14,Knife
+8e80ff0b234aea2e_0.jpg,8e80ff0b234aea2e,train,P-KNF-14,blue pocket knife with textured handle,blue pocket knife with textured handle,P-KNF-14,Knife
+15b1f000dfae5658_0.jpg,15b1f000dfae5658,val,P-KNF-14,black and pink knife with鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘,black and pink knife with鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘,P-KNF-14,Knife
+15b1f000dfae5658_1.jpg,15b1f000dfae5658,val,other,pink handcuffs,pink handcuffs with black handles,,Knife
+856328045088bb94_0.jpg,856328045088bb94,train,P-KNF-14,knife with yellow blade and wooden grip,knife with yellow blade and wooden grip,P-KNF-14,Knife
+f4081f4ba208771a_0.jpg,f4081f4ba208771a,train,P-KNF-14,knife with cheese on it,knife with cheese on it,P-KNF-14,Knife
+f4081f4ba208771a_1.jpg,f4081f4ba208771a,train,P-KNF-14,knife with cheese on it,knife with cheese on it,,Knife
+f4081f4ba208771a_2.jpg,f4081f4ba208771a,train,P-KNF-14,knife with cheese on it,knife with cheese on it,,Knife
+f4081f4ba208771a_3.jpg,f4081f4ba208771a,train,P-KNF-14,knife with cheese on it,knife with cheese on it,,Knife
+f4081f4ba208771a_4.jpg,f4081f4ba208771a,train,P-KNF-14,cheese on a knife,cheese on a knife,,Knife
+f4081f4ba208771a_5.jpg,f4081f4ba208771a,train,P-KNF-14,cheese on a knife,cheese on a knife,,Knife
+f4081f4ba208771a_6.jpg,f4081f4ba208771a,train,P-KNF-14,cheese on a knife,cheese on a knife,,Knife
+f4081f4ba208771a_7.jpg,f4081f4ba208771a,train,P-KNF-14,cheese on a knife,cheese on a knife,,Knife
+088af1925dd38378_0.jpg,088af1925dd38378,train,other,plate with food on it,white plate with food,,Knife
+088af1925dd38378_1.jpg,088af1925dd38378,train,P-KNF-14,knife,metal knife on table,P-KNF-14,Knife
+088af1925dd38378_2.jpg,088af1925dd38378,train,other,fork,metal fork on table,,Knife
+2090ed2cec0836b6_0.jpg,2090ed2cec0836b6,test,P-KNF-14,foldable pocket knife with serrated edge,metallic folding knife with serrated blade,P-KNF-14,Knife
+808f194f9a863fe8_0.jpg,808f194f9a863fe8,train,other,sword with black handle and gold accents,a sword with a black handle and gold accents,P-KNF-14,Knife
+89af2ca1aab6be8c_0.jpg,89af2ca1aab6be8c,test,P-KNF-14,foldable knife with black handle and a h,a knife with a black handle and a blue blade,P-KNF-14,Knife
+270fe3cf8a833f17_0.jpg,270fe3cf8a833f17,train,P-KNF-14,sharpened knife blade with black handle,sharpened knife blade with black handle,,Knife
+270fe3cf8a833f17_1.jpg,270fe3cf8a833f17,train,other,silver watch with black face,silver watch with black face,,Knife
+6c871ac98cd21d04_0.jpg,6c871ac98cd21d04,test,P-KNF-14,knife blade with wooden handle,knife blade with wooden handle,P-KNF-14,Knife
+957656f2c142ee17_0.jpg,957656f2c142ee17,train,P-KNF-14,black folding knife with black handle,a black folding knife with a black handle,P-KNF-14,Knife
+3ed73e841f8aa182_0.jpg,3ed73e841f8aa182,val,P-KNF-14,sharp knife with wooden handle,knife with wooden handle and metal blade,P-KNF-14,Knife
+b6e2ff26a4f26301_0.jpg,b6e2ff26a4f26301,train,P-KNF-14,wooden-handled knife with red handle and,sharpened blade,P-KNF-14,Knife
+b6e2ff26a4f26301_1.jpg,b6e2ff26a4f26301,train,P-KNF-14,wooden-handled knife with light wood,handle and sharp blade,P-KNF-14,Knife
+ee32b6dbc8e67f35_0.jpg,ee32b6dbc8e67f35,train,P-KNF-14,gray folding knife with blue bolt and be,gray folding knife with blue bolt and be,P-KNF-14,Knife
+ee32b6dbc8e67f35_1.jpg,ee32b6dbc8e67f35,train,other,blue fishing reel,blue fishing reel with blue line,,Knife
+ee32b6dbc8e67f35_2.jpg,ee32b6dbc8e67f35,train,other,gold fishing reel,gold fishing reel with blue line,,Knife
+ee32b6dbc8e67f35_3.jpg,ee32b6dbc8e67f35,train,other,gray fishing reel,gray fishing reel with blue line,,Knife
+af403410b6934966_0.jpg,af403410b6934966,train,P-KNF-14,sharpened knife with wooden handle and a,sharpened knife with wooden handle and a gold emblem.,P-KNF-14,Knife
+5371b3e48c6d1f5c_0.jpg,5371b3e48c6d1f5c,test,P-KNF-14,knife with black handle and white blade,knife with black handle and white blade,P-KNF-14,Knife
+5371b3e48c6d1f5c_1.jpg,5371b3e48c6d1f5c,test,P-KNF-14,knife with black handle and white blade,knife with black handle and white blade,P-KNF-14,Knife
+03d51a7823b79dfc_0.jpg,03d51a7823b79dfc,train,other,grilled steak with bone in it,grilled steak with bone in it,,Knife
+03d51a7823b79dfc_1.jpg,03d51a7823b79dfc,train,other,grilled steak,grilled steak,,Knife
+03d51a7823b79dfc_2.jpg,03d51a7823b79dfc,train,P-KNF-14,chef's knife,chef's knife with black handle,P-KNF-14,Knife
+03d51a7823b79dfc_3.jpg,03d51a7823b79dfc,train,other,frying pan,frying pan with black handle,,Knife
+00e57fff9d65a8a2_0.jpg,00e57fff9d65a8a2,train,other,sliced oranges on a cutting board,a round wooden cutting board with 10 orange slices arranged in a circular shape,,Knife
+00e57fff9d65a8a2_1.jpg,00e57fff9d65a8a2,train,other,juicer,a white juicer with a black handle and a clear plastic container,,Knife
+00e57fff9d65a8a2_2.jpg,00e57fff9d65a8a2,train,P-KNF-14,knife,a black-handled knife with a serrated blade,P-KNF-14,Knife
+6c9802aec7cf747d_0.jpg,6c9802aec7cf747d,train,other,loaf of bread,cut in half,,Knife
+6c9802aec7cf747d_1.jpg,6c9802aec7cf747d,train,P-KNF-14,knife,on cutting board,P-KNF-14,Knife
+6c9802aec7cf747d_2.jpg,6c9802aec7cf747d,train,other,wooden handle,on cutting board,,Knife
+6c9802aec7cf747d_3.jpg,6c9802aec7cf747d,train,other,foil,on cutting board,,Knife
+ea90a29eb9a4b525_0.jpg,ea90a29eb9a4b525,train,P-KNF-14,knife for cutting cake or bread,a knife with a black handle and a metal blade,P-KNF-14,Knife
+ea90a29eb9a4b525_1.jpg,ea90a29eb9a4b525,train,other,cake being sliced,a layered cake with white frosting and green sprinkles,,Knife
+ef3626518bfb0813_0.jpg,ef3626518bfb0813,train,other,dinosaur toy standing on cans and phone.,A green and red dinosaur toy standing on a stack of small cans and a smartphone.,,Pen
+884d7f506677cbbb_0.jpg,884d7f506677cbbb,train,P-PEN-15,"blue pen with white cap and blue label, ",blue pen with white cap and blue label,P-PEN-15,Pen
+884d7f506677cbbb_1.jpg,884d7f506677cbbb,train,P-SCR-02,screwdriver,screwdriver with black handle and silver tip,,Pen
+884d7f506677cbbb_2.jpg,884d7f506677cbbb,train,other,metal tool,metal tool with black handle and silver tip,,Pen
+884d7f506677cbbb_3.jpg,884d7f506677cbbb,train,other,Arduino board,Arduino board with blue circuit board,,Pen
+884d7f506677cbbb_4.jpg,884d7f506677cbbb,train,other,battery,battery with black casing and silver terminals,,Pen
+884d7f506677cbbb_5.jpg,884d7f506677cbbb,train,other,battery charger,battery charger with blue casing and white base,,Pen
+884d7f506677cbbb_6.jpg,884d7f506677cbbb,train,other,speaker,black speaker with silver top,,Pen
+c291bf9f43981a3d_0.jpg,c291bf9f43981a3d,train,P-PEN-15,book with pen on it,person writing in a book,,Pen
+022080e4ade97180_0.jpg,022080e4ade97180,train,P-PEN-15,blue pen with black grip and silver clip,a pen with a blue barrel and black grip,P-PEN-15,Pen
+022080e4ade97180_1.jpg,022080e4ade97180,train,other,zippo lighter,a silver zippo lighter with engraved text,,Pen
+fe5c3c2683ca086c_0.jpg,fe5c3c2683ca086c,train,P-PEN-15,pen with black cap and blue ink pen tip.,pen with black cap and blue ink pen tip.,P-PEN-15,Pen
+69900d80372fcdbf_0.jpg,69900d80372fcdbf,train,P-PEN-15,black pen with silver cap and grid-like迷,black pen with silver cap and grid-like迷,P-PEN-15,Pen
+acccc4e92d1d2847_0.jpg,acccc4e92d1d2847,test,P-PEN-15,"green pen with green cap and green body,",green pen with green cap and green body,P-PEN-15,Pen
+c129f154c86a6cb9_0.jpg,c129f154c86a6cb9,train,P-PEN-15,"black marker with green cap and red cap,",marker with black ink and green and red caps,P-PEN-15,Pen
+c129f154c86a6cb9_1.jpg,c129f154c86a6cb9,train,P-PEN-15,black marker with yellow cap,marker with black ink and yellow cap,P-PEN-15,Pen
+09377382ec04a847_0.jpg,09377382ec04a847,test,P-PEN-15,"blue pen with blue ink cap and blue ink,",blue pen with blue ink cap and blue ink,P-PEN-15,Pen
+09377382ec04a847_1.jpg,09377382ec04a847,test,other,white cup with black logo,white cup with black logo,,Pen
+197abd5658cba158_0.jpg,197abd5658cba158,train,P-PEN-15,black pen with silver accents and red er,pen with silver accents and red er,P-PEN-15,Pen
+815dfe3199230517_0.jpg,815dfe3199230517,test,P-PEN-15,black pen with fine tip and button on it,pen with fine tip and button on it,P-PEN-15,Pen
+b942ec27de4aca3a_0.jpg,b942ec27de4aca3a,val,P-PEN-15,black pen with gold accents,"a sleek, elegant pen with a black body and gold accents",P-PEN-15,Pen
+e801b7d8837d7e8c_0.jpg,e801b7d8837d7e8c,train,P-PEN-15,"blue pen with turquoise cap and barrel, ",blue pen with turquoise cap and barrel,P-PEN-15,Pen
+e801b7d8837d7e8c_1.jpg,e801b7d8837d7e8c,train,other,non-planner book,"book with teal and white cover, titled 'The Non-Planner Book'",,Pen
+67c5a8c8f71b6acf_0.jpg,67c5a8c8f71b6acf,train,P-PEN-15,black pen with silver cap and black grip,pen with black grip and silver cap,P-PEN-15,Pen
+67c5a8c8f71b6acf_1.jpg,67c5a8c8f71b6acf,train,other,metal cup with engraved design,metal cup with engraved design,,Pen
+67c5a8c8f71b6acf_2.jpg,67c5a8c8f71b6acf,train,other,small box with clear lid,small box with clear lid,,Pen
+67c5a8c8f71b6acf_3.jpg,67c5a8c8f71b6acf,train,other,blue notebook with black string bookmark,blue notebook with black string bookmark,,Pen
+0a2d60b6476dd3b6_0.jpg,0a2d60b6476dd3b6,test,P-PEN-15,open notebook with writing and pen on it,black and white photo of an open notebook with writing and a pen on it.,,Pen
+0a2d60b6476dd3b6_1.jpg,0a2d60b6476dd3b6,test,other,cup,blurred image of a cup in the background.,,Pen
+404afafd43b273e8_0.jpg,404afafd43b273e8,val,other,coffee cup with horse logo and text 'Pav,coffee cup with horse logo and text 'Pav,,Pen
+404afafd43b273e8_1.jpg,404afafd43b273e8,val,P-PEN-15,black pen,black pen with a white cap,,Pen
+016da5f9bdbfed5a_0.jpg,016da5f9bdbfed5a,train,P-PEN-15,black pen with blue ink cap,pen with blue ink cap,,Pen
+329e94a6b04a5a40_0.jpg,329e94a6b04a5a40,train,P-PEN-15,metallic pen with grey barrel and silver,a pen with a metallic body and a grey barrel,P-PEN-15,Pen
+54ff2279789dcd93_0.jpg,54ff2279789dcd93,val,other,pink crayon with yellow tip and black Cr,pink crayon with yellow tip and black Cr,P-PEN-15,Pen
+54ff2279789dcd93_1.jpg,54ff2279789dcd93,val,other,pink crayon with black Cr,pink crayon with black Cr,P-PEN-15,Pen
+54ff2279789dcd93_2.jpg,54ff2279789dcd93,val,other,yellow crayon with green Cr,yellow crayon with green Cr,,Pen
+54ff2279789dcd93_3.jpg,54ff2279789dcd93,val,other,orange crayon with purple Cr,orange crayon with purple Cr,,Pen
+54ff2279789dcd93_4.jpg,54ff2279789dcd93,val,other,blue crayon with pink Cr,blue crayon with pink Cr,,Pen
+54ff2279789dcd93_5.jpg,54ff2279789dcd93,val,other,purple crayon with green Cr,purple crayon with green Cr,,Pen
+54ff2279789dcd93_6.jpg,54ff2279789dcd93,val,other,green crayon with blue Cr,green crayon with blue Cr,,Pen
+6c488a7104559da2_0.jpg,6c488a7104559da2,train,P-PEN-15,Staedtler Marsmatic 700 pen with blue在校笔,A blue Staedtler Marsmatic 700 pen with a textured grip and a black clip.,P-PEN-15,Pen
+6c488a7104559da2_1.jpg,6c488a7104559da2,train,P-PEN-15,Staedtler Marsmatic 700 pen with black在校,A black Staedtler Marsmatic 700 pen with a textured grip and a black clip.,P-PEN-15,Pen
+41976cd4d62bb04e_0.jpg,41976cd4d62bb04e,test,P-PEN-15,"blue pen with white cap and blue body, 1","blue pen with white cap and blue body, 1",P-PEN-15,Pen
+608d3c0c0fc6f4d0_0.jpg,608d3c0c0fc6f4d0,train,P-PEN-15,"red pen with black clip and cap, blue er","red pen with black clip and cap, blue er",P-PEN-15,Pen
+608d3c0c0fc6f4d0_1.jpg,608d3c0c0fc6f4d0,train,P-PEN-15,"blue pen with black clip and cap, white","blue pen with black clip and cap, white",P-PEN-15,Pen
+2bb3b46583396afd_0.jpg,2bb3b46583396afd,train,P-PEN-15,red metal ballpoint pen with clip and tr,red metal ballpoint pen with clip and tr,P-PEN-15,Pen
+2782dbc1bef4dcb2_0.jpg,2782dbc1bef4dcb2,train,P-PEN-15,black pen with silver clip and cap on a ,black and white notebook page,P-PEN-15,Pen
+18746eb1d55b016b_0.jpg,18746eb1d55b016b,train,P-PEN-15,fountain pen nib and barrel,close-up of a fountain pen nib and barrel,P-PEN-15,Pen
+a00b61e302334fb0_0.jpg,a00b61e302334fb0,val,other,small dog sitting on blanket,small dog with black and brown fur sitting on a white blanket,,Teddy bear
+a00b61e302334fb0_1.jpg,a00b61e302334fb0,val,other,brown teddy bear,large brown teddy bear with purple tag,other,Teddy bear
+064f08085a6c289e_0.jpg,064f08085a6c289e,val,other,brown teddy bear with white paws and bow,soft toy with brown fur and white paws,other,Teddy bear
+064f08085a6c289e_1.jpg,064f08085a6c289e,val,other,pink and white toy,small plush toy with bow and label,,Teddy bear
+06484b88c5555a12_0.jpg,06484b88c5555a12,val,other,teddy bear dressed as superhero with red,teddy bear wearing a red cape and bow tie,other,Teddy bear
+adf85960dccb93b6_0.jpg,adf85960dccb93b6,val,other,white teddy bear wearing red shirt with徽,white teddy bear with red shirt and emblem,other,Teddy bear
+258608ae0a6e7253_0.jpg,258608ae0a6e7253,val,other,plush toy with blue details and white p数,a plush toy with blue details and white p数,,Teddy bear
+e23cb448863fdc9a_0.jpg,e23cb448863fdc9a,val,other,colorful string toy with beads and rings,toy with colorful beads and rings,,Teddy bear
+e23cb448863fdc9a_1.jpg,e23cb448863fdc9a,val,other,orange and blue teether,teether with orange and blue parts,,Teddy bear
+e23cb448863fdc9a_2.jpg,e23cb448863fdc9a,val,other,lion plush toy,soft lion stuffed animal,,Teddy bear
+e23cb448863fdc9a_3.jpg,e23cb448863fdc9a,val,other,brown teddy bear,large brown teddy bear,other,Teddy bear
+e23cb448863fdc9a_4.jpg,e23cb448863fdc9a,val,other,brown teddy bear,small brown teddy bear,,Teddy bear
+e23cb448863fdc9a_5.jpg,e23cb448863fdc9a,val,other,brown teddy bear,large brown teddy bear,other,Teddy bear
+9d046990b4f620c8_0.jpg,9d046990b4f620c8,val,other,stuffed animal in box,black and white plush toy in a box,,Teddy bear
+bd9dbd04af80b408_0.jpg,bd9dbd04af80b408,val,other,red stuffed animal with black stripes on,red stuffed animal with black stripes on,,Teddy bear
+bd9dbd04af80b408_1.jpg,bd9dbd04af80b408,val,other,red plush toy with black paw pads,red plush toy with black paw pads,,Teddy bear
+bd9dbd04af80b408_2.jpg,bd9dbd04af80b408,val,other,pink plush toy with black paw pads,pink plush toy with black paw pads,other,Teddy bear
+bd9dbd04af80b408_3.jpg,bd9dbd04af80b408,val,other,red plush toy with black paw pads,red plush toy with black paw pads,,Teddy bear
+b65a453c10500f82_0.jpg,b65a453c10500f82,val,other,base of a bottle holder,metallic base holding a bottle,,Teddy bear
+b65a453c10500f82_1.jpg,b65a453c10500f82,val,other,coca-cola bottle,transparent bottle with red label,,Teddy bear
+b65a453c10500f82_2.jpg,b65a453c10500f82,val,other,coca-cola bottle,transparent bottle with red label,,Teddy bear
+b65a453c10500f82_3.jpg,b65a453c10500f82,val,other,coca-cola cup,red cup with white label,,Teddy bear
+b65a453c10500f82_4.jpg,b65a453c10500f82,val,other,coca-cola cup,red cup with white label,,Teddy bear
+10484639fb162768_0.jpg,10484639fb162768,val,other,red and white toy with white spots and a,red and white toy with white spots and a brown bear-like figure holding it.,,Teddy bear
+34f7030f1a9eb95f_0.jpg,34f7030f1a9eb95f,val,other,bow tie with red ribbon and button,bow tie with red ribbon and button,,Teddy bear
+34f7030f1a9eb95f_1.jpg,34f7030f1a9eb95f,val,other,yellow shirt with button,yellow shirt with button,,Teddy bear
+dfad2b0fa4ef371e_0.jpg,dfad2b0fa4ef371e,val,other,toy car with yellow and black design and,blue and white branding,,Teddy bear
+4b8bd0cfaf196a35_0.jpg,4b8bd0cfaf196a35,test,other,bowl of cereal and fruit,"a bowl containing cereal, strawberries, raspberries, and blueberries",,Spoon
+4b8bd0cfaf196a35_1.jpg,4b8bd0cfaf196a35,test,other,metal spoon,a silver spoon on a cloth,other,Spoon
+ad8f8fc4ba3a04ed_0.jpg,ad8f8fc4ba3a04ed,test,other,bottle of vinegar and beer bottle,bottle of vinegar and beer bottle,,Spoon
+ad8f8fc4ba3a04ed_1.jpg,ad8f8fc4ba3a04ed,test,other,salt shaker,white salt shaker,,Spoon
+ad8f8fc4ba3a04ed_2.jpg,ad8f8fc4ba3a04ed,test,other,bowl,white bowl with spoon,,Spoon
+ad8f8fc4ba3a04ed_3.jpg,ad8f8fc4ba3a04ed,test,other,glass of beer,glass of beer,,Spoon
+ad8f8fc4ba3a04ed_4.jpg,ad8f8fc4ba3a04ed,test,other,spoon,white spoon,other,Spoon
+ad8f8fc4ba3a04ed_5.jpg,ad8f8fc4ba3a04ed,test,other,food,three small round food items,,Spoon
+ad8f8fc4ba3a04ed_6.jpg,ad8f8fc4ba3a04ed,test,other,food,small round food item,,Spoon
+b7340f0b2a0af998_0.jpg,b7340f0b2a0af998,test,other,spoon,metallic spoon for eating,other,Spoon
+9c945f0c8269776c_0.jpg,9c945f0c8269776c,test,other,spoon and fork on napkin,metallic utensils on a white napkin,other,Spoon
+3d030db0f29a8ca7_0.jpg,3d030db0f29a8ca7,test,other,orange soup bowl with herbs and lime on巾,orange soup in a bowl with herbs and a lime wedge on a white cloth,,Spoon
+3d030db0f29a8ca7_1.jpg,3d030db0f29a8ca7,test,other,metal spoon,metal spoon on a white cloth,other,Spoon
+8ddae2ac20c6911f_0.jpg,8ddae2ac20c6911f,test,other,"stainless steel pot with soup and herbs,",containing a mixture of vegetables and spices.,,Spoon
+8ddae2ac20c6911f_1.jpg,8ddae2ac20c6911f,test,other,white plastic spoon,"in the pot, partially submerged in soup.",other,Spoon
+510e8f9253c867b4_0.jpg,510e8f9253c867b4,test,other,spoon,metal spoon with a handle,other,Spoon
+510e8f9253c867b4_1.jpg,510e8f9253c867b4,test,other,spoon,metal spoon with a handle,,Spoon
+0cc230a10644a4c7_0.jpg,0cc230a10644a4c7,test,other,spoon with strawberry on it,a spoon holding a strawberry,other,Spoon
+1b797fa4b35bfa5f_0.jpg,1b797fa4b35bfa5f,test,other,spoon with ice cream and mint leaves,a spoon with ice cream and mint leaves,other,Spoon
+1b797fa4b35bfa5f_1.jpg,1b797fa4b35bfa5f,test,other,spoon on workbench,a spoon on a workbench,other,Spoon
+1b797fa4b35bfa5f_2.jpg,1b797fa4b35bfa5f,test,other,glass with ice cream,a glass with ice cream,,Spoon
+7cb39fd3bde72454_0.jpg,7cb39fd3bde72454,test,other,spoon,metallic spoon with a shiny surface,other,Spoon
+7cb39fd3bde72454_1.jpg,7cb39fd3bde72454,test,other,spoon,metallic spoon with a shiny surface,,Spoon
+3d4244d83e4b2071_0.jpg,3d4244d83e4b2071,test,other,"spoon with ornate handle and bowl, shiny","a silver spoon with an ornate handle and bowl, reflecting light",other,Spoon
+3d4244d83e4b2071_1.jpg,3d4244d83e4b2071,test,P-KNF-14,knife with black handle and silver blade,a silver knife with a black handle and a shiny blade,,Spoon
+3d4244d83e4b2071_2.jpg,3d4244d83e4b2071,test,other,fork with ornate handle and bowl,"a silver fork with an ornate handle and bowl, reflecting light",,Spoon
+3d4244d83e4b2071_3.jpg,3d4244d83e4b2071,test,other,fork with ornate handle and bowl,"a silver fork with an ornate handle and bowl, reflecting light",,Spoon
+bdaab37bad53646f_0.jpg,bdaab37bad53646f,test,other,coffee cup with latte art and sugar cube,white cup with latte art and sugar cube,other,Spoon
+bdaab37bad53646f_1.jpg,bdaab37bad53646f,test,other,coffee cup,white cup with 'The Coffee Club' logo,other,Spoon
+bdaab37bad53646f_2.jpg,bdaab37bad53646f,test,other,coffee container,white container with 'H2O' logo,,Spoon
+bdaab37bad53646f_3.jpg,bdaab37bad53646f,test,other,plate with sugar cube,white plate with sugar cube,,Spoon
+bdaab37bad53646f_4.jpg,bdaab37bad53646f,test,other,napkin,white napkin with sugar cube,,Spoon
+53244186e0123daa_0.jpg,53244186e0123daa,val,P-PEN-15,pencil on table top,yellow pencil on wooden surface,,Watch
+53244186e0123daa_1.jpg,53244186e0123daa,val,other,glass on table top,clear glass on wooden surface,,Watch
+53244186e0123daa_2.jpg,53244186e0123daa,val,other,cup on table top,yellow cup on wooden surface,,Watch
+0883905cc65838df_0.jpg,0883905cc65838df,val,other,silver watch with brown leather strap,silver watch with brown leather strap,other,Watch
+78ff3ddfb4c5c36f_0.jpg,78ff3ddfb4c5c36f,val,other,Tudor dive watch with black bezel and lú,Tudor dive watch with black bezel and lú,other,Watch
+d3dedef151f2446e_0.jpg,d3dedef151f2446e,val,other,metal belt buckle and strap,metal belt buckle and strap,other,Watch
+b2e619d7fb45e897_0.jpg,b2e619d7fb45e897,val,other,smartwatch with leather strap,black smartwatch with a round screen displaying a music player app,other,Watch
+a7fabb3bd4936e1d_0.jpg,a7fabb3bd4936e1d,val,other,black and blue watch with digital face,black and blue watch with digital face,other,Watch
+60a49d5f9b412838_0.jpg,60a49d5f9b412838,val,other,black leather watch with gold accents,a luxury watch with a black leather strap and gold accents,other,Watch
+60a49d5f9b412838_1.jpg,60a49d5f9b412838,val,other,book with red cover,a book with a red cover and orange text,,Watch
+c4faa881d05168fd_0.jpg,c4faa881d05168fd,val,other,silver watch with black face and white秒针,a silver watch with a black face and white second hand,other,Watch
+1f0740e109077d22_0.jpg,1f0740e109077d22,val,other,Rolex Daytona watch with black dial and ,Rolex Daytona watch with black dial and 3 sub-dials.,other,Watch
+4f092f2a6cf4a565_0.jpg,4f092f2a6cf4a565,val,other,black and white wristwatch with leather,black and white wristwatch with leather strap,other,Watch
+8dd472da013d0cd2_0.jpg,8dd472da013d0cd2,val,other,digital watch with G-Shock branding and ,a black strap and a digital display showing the time and date.,other,Watch
+d26e01fa01d8b14a_0.jpg,d26e01fa01d8b14a,val,other,square watch with mesh strap and mother-,of pearl face,other,Watch
+03834fe53189e700_0.jpg,03834fe53189e700,test,other,white ceramic cup with text on it,white ceramic cup with text on it,other,Mug
+793bae4807fe01d2_0.jpg,793bae4807fe01d2,test,other,colorful cup with hearts and words in a,language other than English,other,Mug
+793bae4807fe01d2_1.jpg,793bae4807fe01d2,test,other,pink cup with hearts and words in a,language other than English,other,Mug
+c4e1de1efff83cd4_0.jpg,c4e1de1efff83cd4,test,other,coffee cup with colorful patterned lid,white cup with colorful patterned lid,other,Mug
+c4e1de1efff83cd4_1.jpg,c4e1de1efff83cd4,test,other,coffee maker,black coffee maker with control panel,,Mug
+21dd3a1c2da2a765_0.jpg,21dd3a1c2da2a765,test,other,green mug with blue sticker and text on它,a green mug with a blue sticker and text on it,other,Mug
+21dd3a1c2da2a765_1.jpg,21dd3a1c2da2a765,test,other,cupcake,a cupcake with pink frosting,,Mug
+21dd3a1c2da2a765_2.jpg,21dd3a1c2da2a765,test,other,donuts,a group of donuts in a yellow container,,Mug
+a4d2cf44205fe034_0.jpg,a4d2cf44205fe034,test,other,coffee cup with 'HON' logo on it,"white mug with 'HON' logo, filled with coffee",other,Mug
+a4d2cf44205fe034_1.jpg,a4d2cf44205fe034,test,other,napkin,white napkin with silverware on it,,Mug
+a4d2cf44205fe034_2.jpg,a4d2cf44205fe034,test,other,spoon,metal spoon with a red handle,,Mug
+957e46fa0bc32f73_0.jpg,957e46fa0bc32f73,test,other,World's Best Boss mug,Pink mug with black text,other,Mug
+957e46fa0bc32f73_1.jpg,957e46fa0bc32f73,test,P-PEN-15,black pen,Metallic pen with black ink,P-PEN-15,Mug
+957e46fa0bc32f73_2.jpg,957e46fa0bc32f73,test,other,bunch of bananas,Cluster of bananas,,Mug
+dd3ffb8bb2426388_0.jpg,dd3ffb8bb2426388,test,other,spoon with colorful patterned handle and,"metallic, elongated, and shiny",other,Mug
+dd3ffb8bb2426388_1.jpg,dd3ffb8bb2426388,test,other,coffee cup with colorful design,orange and green mug with camera and lens illustration,other,Mug
+2b95cdf4f530b160_0.jpg,2b95cdf4f530b160,test,other,white cup with red stripe and handle,a white cup with a red stripe and handle,other,Mug
+2b95cdf4f530b160_1.jpg,2b95cdf4f530b160,test,other,clear bottle,a clear bottle with a blue label,,Mug
+2b95cdf4f530b160_2.jpg,2b95cdf4f530b160,test,other,cigarette,a white cigarette with a lit end,,Mug
+8b94367e79f76929_0.jpg,8b94367e79f76929,test,other,white cup with handle,white cup with handle,other,Mug
+8b94367e79f76929_1.jpg,8b94367e79f76929,test,other,black remote control,black remote control with colorful buttons,,Mug
+8b94367e79f76929_2.jpg,8b94367e79f76929,test,P-MOU-12,mouse pad with colorful design,mouse pad with colorful design,,Mug
+beaaa9a495f5756f_0.jpg,beaaa9a495f5756f,test,other,colorful ceramic cup with cartoon design,white cup with colorful characters and snowflakes,other,Mug
+beaaa9a495f5756f_1.jpg,beaaa9a495f5756f,test,other,book with cartoon characters,small book with black and white illustrations,,Mug
+9f09544a192ee02f_0.jpg,9f09544a192ee02f,test,other,skull-shaped mug with black and white sp,white mug with black and white striped handle and black eyes and mouth,other,Mug
+608bb719d128fbbe_0.jpg,608bb719d128fbbe,test,other,plate with food and drink on it.,"A white plate with a waffle, tomato, lettuce, and ketchup.",,Mug
+608bb719d128fbbe_1.jpg,608bb719d128fbbe,test,other,white mug with orange logo,A white mug with an orange logo on it.,other,Mug
+ecf52820d79d06cc_0.jpg,ecf52820d79d06cc,test,other,power adapter with USB cable,white rectangular device with a USB port and a cable connected to it.,,Mobile phone
+ecf52820d79d06cc_1.jpg,ecf52820d79d06cc,test,other,cupcake,brown cupcake with a white paper liner.,,Mobile phone
+ecf52820d79d06cc_2.jpg,ecf52820d79d06cc,test,other,card reader,black device with a USB port and a cable connected to it.,,Mobile phone
+126a8964ac4b8812_0.jpg,126a8964ac4b8812,test,other,brown wallet with beige card slot and ID,brown wallet with beige card slot and ID,,Mobile phone
+126a8964ac4b8812_1.jpg,126a8964ac4b8812,test,other,smartphone with screen on,smartphone with screen on,other,Mobile phone
+e4d37e6a824c4d8a_0.jpg,e4d37e6a824c4d8a,test,other,pink phone with floral design and camera,a pink smartphone with a floral pattern and a camera lens,other,Mobile phone
+6ce294bb367476f6_0.jpg,6ce294bb367476f6,test,P-PEN-15,smartphone with camera viewfinder open,black smartphone with camera viewfinder open,other,Mobile phone
+d8b6bad3d2c47e15_0.jpg,d8b6bad3d2c47e15,test,other,smartphone with Android logo on screen,black smartphone displaying the Android logo,other,Mobile phone
+008230603abe6ff1_0.jpg,008230603abe6ff1,test,other,white cup with handle,small white cup with a handle,,Mobile phone
+008230603abe6ff1_1.jpg,008230603abe6ff1,test,other,black smartphone,black smartphone with touchscreen,other,Mobile phone
+008230603abe6ff1_2.jpg,008230603abe6ff1,test,other,black tablet,black tablet with touchscreen,other,Mobile phone
+e0186c1c62818654_0.jpg,e0186c1c62818654,test,other,"black Sony Ericsson phone with keypad, 3",a black Sony Ericsson phone with a keypad and a screen displaying a text message,other,Mobile phone
+02b3edc84a087b53_0.jpg,02b3edc84a087b53,test,other,smartphone with charging port and earbud,a smartphone with a charging port and an earbud port,other,Mobile phone
+386d033d0aad48d7_0.jpg,386d033d0aad48d7,test,other,smartphone with red screen display,LG Optimus G,other,Mobile phone
+386d033d0aad48d7_1.jpg,386d033d0aad48d7,test,other,smartphone with blue screen display,LG Optimus G,other,Mobile phone
+380eb342bc0b4d9d_0.jpg,380eb342bc0b4d9d,test,other,blue electronic device with screen and按键,blue electronic device with screen and buttons,other,Mobile phone
+01b32704f5a7cc89_0.jpg,01b32704f5a7cc89,test,other,smartphone,modern smartphone with colorful screen,other,Mobile phone
+01b32704f5a7cc89_1.jpg,01b32704f5a7cc89,test,other,smartphone,smartphone with green screen,other,Mobile phone

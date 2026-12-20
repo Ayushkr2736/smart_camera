@@ -1,0 +1,167 @@
+{
+  "$defs": {
+    "Action": {
+      "enum": [
+        "log_part",
+        "flag_part",
+        "escalate"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "ObjectResult": {
+      "properties": {
+        "box_id": {
+          "title": "Box Id",
+          "type": "integer"
+        },
+        "xyxy": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Xyxy",
+          "type": "array"
+        },
+        "det_confidence": {
+          "title": "Det Confidence",
+          "type": "number"
+        },
+        "part_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Part Id"
+        },
+        "part_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Part Name"
+        },
+        "similarity": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Similarity"
+        },
+        "rec_confidence": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rec Confidence"
+        },
+        "action": {
+          "$ref": "#/$defs/Action"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "decide_confidence": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Decide Confidence"
+        },
+        "fallback": {
+          "enum": [
+            "none",
+            "human_queue",
+            "parent"
+          ],
+          "title": "Fallback",
+          "type": "string"
+        },
+        "acted": {
+          "description": "True only if the system acted autonomously (logged/flagged)",
+          "title": "Acted",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "box_id",
+        "xyxy",
+        "det_confidence",
+        "part_id",
+        "part_name",
+        "similarity",
+        "rec_confidence",
+        "action",
+        "reason",
+        "decide_confidence",
+        "fallback",
+        "acted"
+      ],
+      "title": "ObjectResult",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "frame_id": {
+      "title": "Frame Id",
+      "type": "string"
+    },
+    "objects": {
+      "items": {
+        "$ref": "#/$defs/ObjectResult"
+      },
+      "title": "Objects",
+      "type": "array"
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "empty",
+        "degraded"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "latency_ms": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "description": "Per-stage and total wall time",
+      "title": "Latency Ms",
+      "type": "object"
+    }
+  },
+  "required": [
+    "frame_id",
+    "objects",
+    "status",
+    "latency_ms"
+  ],
+  "title": "FrameResult",
+  "type": "object"
+}

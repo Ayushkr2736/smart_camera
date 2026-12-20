@@ -1,0 +1,19 @@
+# Runtime (edge box, CPU only) - exact versions the results were produced with.
+# Torch/torchvision CPU wheels are installed from the PyTorch index first (see docker/Dockerfile).
+torch==2.16.0
+torchvision==0.29.2
+ultralytics==8.4.249
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.8.0
+faiss-cpu==1.16.1
+onnxruntime==1.32.0
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+python-multipart==0.0.37
+pillow==13.0.0
+numpy==2.5.5
+requests==2.34.2
+pandas==3.1.2

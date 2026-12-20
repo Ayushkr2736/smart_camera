@@ -1,0 +1,173 @@
+crop,image_id,split,parent_part_id,parent_name,parent_description,human_part_id,primary_class,pred,sim,margin,p
+01e9f5cbd60dddfc_0.jpg,01e9f5cbd60dddfc,val,other,wooden plank on a workbench,a piece of wood lying flat on a surface,,Chisel,P-SCR-02,0.5666965842247009,0.008014976978302002,0.11609567036830143
+01e9f5cbd60dddfc_1.jpg,01e9f5cbd60dddfc,val,other,wooden plank on a workbench,a piece of wood standing upright on a surface,,Chisel,P-CHS-06,0.5568487048149109,0.10203972458839417,0.13160435984753982
+86c3f9cf4622e756_0.jpg,86c3f9cf4622e756,val,other,wooden tool with metal tip,handy tool with wooden handle and metal tip,P-CHS-06,Chisel,P-SCR-02,0.6778895258903503,0.029118359088897705,0.3647619297694331
+02a90407e6bf3ef8_0.jpg,02a90407e6bf3ef8,val,P-SCR-02,black and red screwdriver with FRS logo,long-handled screwdriver with a black handle and red FRS logo,P-SCR-02,Screwdriver,P-SCR-02,0.688626229763031,0.0655866265296936,0.42213190970018155
+02a90407e6bf3ef8_1.jpg,02a90407e6bf3ef8,val,other,red and black playing card,A card with a red car and FRS logo,,Screwdriver,P-CAL-08,0.38902196288108826,0.000156402587890625,0.013212530834681876
+02a90407e6bf3ef8_2.jpg,02a90407e6bf3ef8,val,other,black and white keychain,keychain with a black and white design,,Screwdriver,P-TAP-10,0.528411865234375,0.03822511434555054,0.08084861178566159
+96f329e042e6adaf_0.jpg,96f329e042e6adaf,val,P-SCR-02,screwdriver with green handle and metal,tool for driving screws,P-SCR-02,Screwdriver,P-SCR-02,0.7467849254608154,1.0,0.95662012568329
+8abe387edad1ab14_0.jpg,8abe387edad1ab14,val,P-SCR-02,screwdriver,black and red screwdriver with 'Made in Germany' label,P-SCR-02,Screwdriver,P-SCR-02,0.7178232669830322,0.0592656135559082,0.5098643801444412
+ff564da8837c7a58_0.jpg,ff564da8837c7a58,val,P-STP-09,red stapler on table,red stapler on a wooden table,P-STP-09,Stapler,P-STP-09,0.855403482913971,1.0,0.9887446147942424
+ca4d7f31441ffbe7_0.jpg,ca4d7f31441ffbe7,val,P-STP-09,stapler on table top,metallic stapler on wooden surface,P-STP-09,Stapler,P-STP-09,0.7989681363105774,1.0,0.9771891894867838
+bc934f983f24a0bf_0.jpg,bc934f983f24a0bf,val,P-STP-09,blue stapler on table,stapler with ACCO 50 label,P-STP-09,Stapler,P-STP-09,0.6991469264030457,1.0,0.9232405950743348
+06f543da5a8614ca_0.jpg,06f543da5a8614ca,val,P-WRN-03,wrench,metal tool with curved jaws and adjustable head,P-WRN-03,Wrench,P-WRN-03,0.541867196559906,1.0,0.6191209012277392
+c343610f7da9e714_0.jpg,c343610f7da9e714,val,P-WRN-03,wrench,blue plastic wrench,P-WRN-03,Wrench,P-WRN-03,0.7421069145202637,1.0,0.9540815761942678
+d392d936f2bc77cb_0.jpg,d392d936f2bc77cb,val,P-WRN-03,13mm wrench,metallic tool with two ends,P-WRN-03,Wrench,P-WRN-03,0.8072020411491394,1.0,0.9794115705616335
+8d2c02f4d965bd6a_0.jpg,8d2c02f4d965bd6a,val,P-FLS-07,flashlight with battery and battery case,black flashlight with a battery and battery case,P-FLS-07,Flashlight,P-FLS-07,0.6015931367874146,0.11048176884651184,0.21528248693966423
+8d2c02f4d965bd6a_1.jpg,8d2c02f4d965bd6a,val,P-FLS-07,flashlight with battery,flashlight with a battery,,Flashlight,P-BLB-13,0.4948882460594177,0.058969587087631226,0.057419039843494495
+8d2c02f4d965bd6a_2.jpg,8d2c02f4d965bd6a,val,P-FLS-07,flashlight with battery,flashlight with a battery,P-FLS-07,Flashlight,P-FLS-07,0.5600907206535339,0.032221972942352295,0.11456940214684043
+8d2c02f4d965bd6a_3.jpg,8d2c02f4d965bd6a,val,other,battery,blue battery,,Flashlight,P-PEN-15,0.5064957141876221,0.011658668518066406,0.058107674957567
+8d2c02f4d965bd6a_4.jpg,8d2c02f4d965bd6a,val,other,cup,black cup,,Flashlight,P-PEN-15,0.4304666519165039,0.0007855892181396484,0.02222403050687683
+7b5c316017bd6031_0.jpg,7b5c316017bd6031,val,other,camera with tripod mount and battery box,black camera with a tripod mount and a red battery charger,P-FLS-07,Flashlight,P-DRL-04,0.5854206085205078,0.1557905077934265,0.2026470725703642
+7b5c316017bd6031_1.jpg,7b5c316017bd6031,val,other,battery charger,red battery charger with a digital display,,Flashlight,P-CAL-08,0.32470980286598206,0.013165652751922607,0.006092839272389142
+4b059ddbfa39c768_0.jpg,4b059ddbfa39c768,val,P-FLS-07,flashlight on camouflage fabric,flashlight with a metallic body and a lens,P-FLS-07,Flashlight,P-FLS-07,0.7576508522033691,1.0,0.9620092159963374
+3119a3f90db35572_0.jpg,3119a3f90db35572,val,P-TAP-10,yellow tape roll with red and blue text,a roll of yellow tape with red and blue text,P-TAP-10,Adhesive tape,P-TAP-10,0.5751523971557617,1.0,0.7128722591900155
+6741fb7bdca17a3f_0.jpg,6741fb7bdca17a3f,val,other,plastic cup with pink ball inside it,hand holding a plastic cup containing a pink ball,,Adhesive tape,P-FLS-07,0.2967992424964905,0.017381221055984497,0.004330813330020881
+6741fb7bdca17a3f_1.jpg,6741fb7bdca17a3f,val,other,plastic cup with water,clear plastic cup filled with water,,Adhesive tape,P-BLB-13,0.3764905631542206,0.04358023405075073,0.01275752002798726
+6741fb7bdca17a3f_2.jpg,6741fb7bdca17a3f,val,P-TAP-10,black electrical tape,roll of black electrical tape with white label,P-TAP-10,Adhesive tape,P-TAP-10,0.7139431238174438,1.0,0.9355651758173318
+26655d1ea335ba73_0.jpg,26655d1ea335ba73,val,P-TAP-10,blue tape roll on workbench (any kind: 1,blue tape roll on workbench,P-TAP-10,Adhesive tape,P-TAP-10,0.623420774936676,1.0,0.8210670270758329
+26655d1ea335ba73_1.jpg,26655d1ea335ba73,val,other,silver bell on workbench (any kind: 1,silver bell on workbench,,Adhesive tape,P-BLB-13,0.36054912209510803,0.07869976758956909,0.011527801061704115
+26655d1ea335ba73_2.jpg,26655d1ea335ba73,val,other,red bell on workbench (any kind: 1,red bell on workbench,,Adhesive tape,P-MOU-12,0.3107944428920746,0.0009676814079284668,0.0049351555903138855
+26655d1ea335ba73_3.jpg,26655d1ea335ba73,val,other,red jar on workbench (any kind: 1,red jar on workbench,,Adhesive tape,P-PEN-15,0.41293764114379883,0.01614639163017273,0.01864574535625234
+26655d1ea335ba73_4.jpg,26655d1ea335ba73,val,other,mod podge on workbench (any kind: 1,mod podge on workbench,,Adhesive tape,P-TAP-10,0.4163840711116791,1.0,0.24769143137967484
+26655d1ea335ba73_5.jpg,26655d1ea335ba73,val,other,white glue on workbench (any kind: 1,white glue on workbench,,Adhesive tape,P-PEN-15,0.5869153141975403,0.040444135665893555,0.1570851906503723
+26655d1ea335ba73_6.jpg,26655d1ea335ba73,val,other,brown twine on workbench (any kind: 1,brown twine on workbench,,Adhesive tape,P-TAP-10,0.5014998912811279,0.06736022233963013,0.06355647018445791
+118ca4644ff1d5e6_0.jpg,118ca4644ff1d5e6,val,P-HAM-01,hammer with wooden handle and metal head,hammer with wooden handle and metal head,P-HAM-01,Hammer,P-HAM-01,0.6261943578720093,1.0,0.8261936581765644
+4dda68611d5a1cd2_0.jpg,4dda68611d5a1cd2,val,P-HAM-01,hammer with wooden handle and black head,hammer with wooden handle and black head,P-HAM-01,Hammer,P-HAM-01,0.6925008893013,1.0,0.917028598387502
+41e83c9ec1778842_0.jpg,41e83c9ec1778842,val,other,rock on ground,square rock with rough texture,,Hammer,P-HAM-01,0.4563489258289337,0.1281367838382721,0.043470980928358736
+41e83c9ec1778842_1.jpg,41e83c9ec1778842,val,other,hatchet,metal tool with wooden handle,P-HAM-01,Hammer,P-HAM-01,0.7352169156074524,1.0,0.9500839161442897
+52c6cb95990757a8_0.jpg,52c6cb95990757a8,val,P-DRL-04,black and white power drill with battery,black and white cordless drill with battery attached,,Drill (Tool),P-DRL-04,0.6122797131538391,1.0,0.7992835722301069
+52c6cb95990757a8_1.jpg,52c6cb95990757a8,val,other,black battery,black battery for power drill,,Drill (Tool),P-MOU-12,0.4958314001560211,0.022470921277999878,0.052628534768892773
+cdb2b8caeb9458d1_0.jpg,cdb2b8caeb9458d1,val,other,air gun or air tool,blue and silver device with a hose,P-DRL-04,Drill (Tool),P-DRL-04,0.4119168519973755,0.038044363260269165,0.019573799808379443
+7347254e6c98ea25_0.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool),P-PEN-15,0.5560719966888428,0.04035508632659912,0.11176725722474223
+7347254e6c98ea25_1.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool),P-SCR-02,0.4622211754322052,0.0078202486038208,0.03357094710906194
+7347254e6c98ea25_2.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool),P-PEN-15,0.46661970019340515,0.03432855010032654,0.038114337767920774
+7347254e6c98ea25_3.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool),P-PEN-15,0.4361894428730011,0.02780476212501526,0.02572689036526759
+7347254e6c98ea25_4.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool),P-PEN-15,0.4503744840621948,0.026436030864715576,0.030544307405777148
+7347254e6c98ea25_5.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool),P-PEN-15,0.43408751487731934,0.0054045915603637695,0.02354890518411767
+7347254e6c98ea25_6.jpg,7347254e6c98ea25,val,P-SCR-02,screwdriver,red and black screwdriver with black handle,,Drill (Tool),P-PEN-15,0.45063477754592896,0.024671465158462524,0.030493273438588372
+e23144626feb87bc_0.jpg,e23144626feb87bc,val,P-CAL-08,black calculator with buttons and screen,a black calculator with a screen and buttons,,Calculator,P-CAL-08,0.7392450571060181,1.0,0.9524594914579185
+e23144626feb87bc_1.jpg,e23144626feb87bc,val,P-CAL-08,black calculator with buttons and screen,a black calculator with a screen and buttons,,Calculator,P-CAL-08,0.8241351842880249,1.0,0.9833359664903515
+e23144626feb87bc_2.jpg,e23144626feb87bc,val,P-CAL-08,black calculator with buttons and screen,a black calculator with a screen and buttons,P-CAL-08,Calculator,P-CAL-08,0.8066766858100891,1.0,0.9792763339618235
+9656cf0ff4214ff6_0.jpg,9656cf0ff4214ff6,val,P-CAL-08,scientific calculator with touchscreen,black and silver calculator with a touchscreen,P-CAL-08,Calculator,P-CAL-08,0.6475660800933838,1.0,0.8618622563080252
+0ee5625c25cc2a30_0.jpg,0ee5625c25cc2a30,val,P-BLB-13,light bulb on workbench,illuminating the workspace,,Light bulb,P-BLB-13,0.5623952746391296,0.090264230966568,0.13588687320044812
+4f1a40a4aa09f879_0.jpg,4f1a40a4aa09f879,val,P-BLB-13,illuminated light bulb with coiled wire,a vintage-style light bulb with a coiled filament inside a glass bulb,P-BLB-13,Light bulb,P-BLB-13,0.7087517976760864,1.0,0.9314664391307167
+56bf9c10721c1135_0.jpg,56bf9c10721c1135,val,P-BLB-13,light bulb,a white light bulb held by a hand,P-BLB-13,Light bulb,P-BLB-13,0.664485514163971,1.0,0.8855575220462468
+0a60804b4ad7e329_0.jpg,0a60804b4ad7e329,val,other,sparkly fabric piece with sequins and a ,sparkly fabric piece with sequins and a shiny texture,,Scissors,P-HAM-01,0.29849034547805786,0.02258962392807007,0.004490581172434883
+0a60804b4ad7e329_1.jpg,0a60804b4ad7e329,val,P-SCS-05,scissors,pink-handled scissors with a black thread,P-SCS-05,Scissors,P-SCS-05,0.782543957233429,1.0,0.9720352396405263
+0a60804b4ad7e329_2.jpg,0a60804b4ad7e329,val,other,knitwear,knitted garment with a light color and ribbed edges,,Scissors,P-KNF-14,0.2828751504421234,0.011060208082199097,0.00356546622996955
+03e7a11797de44ae_0.jpg,03e7a11797de44ae,val,P-KNF-14,stainless steel knife with engraved text,shiny metal blade with engraved text,P-SCS-05,Scissors,P-KNF-14,0.6411592364311218,0.04892778396606445,0.2757578519520899
+0665cd6767d4c327_0.jpg,0665cd6767d4c327,val,P-SCS-05,blue-handled scissors with metal blades,blue-handled scissors with metal blades,P-SCS-05,Scissors,P-SCS-05,0.8625358939170837,1.0,0.9897111239891793
+0665cd6767d4c327_1.jpg,0665cd6767d4c327,val,other,red stop sign,red stop sign with black text,,Scissors,P-SCS-05,0.3883880376815796,0.004094868898391724,0.013254002911558748
+1fdb9ba87ce6506d_0.jpg,1fdb9ba87ce6506d,val,P-RUL-11,metal ruler on wood surface,metal ruler with black markings and numbers,P-RUL-11,Ruler,P-RUL-11,0.7389268279075623,0.08215779066085815,0.5922693276848747
+1fdb9ba87ce6506d_1.jpg,1fdb9ba87ce6506d,val,other,green moth,small moth with greenish wings,,Ruler,P-WRN-03,0.26312413811683655,0.040431514382362366,0.0030172771269198636
+dd32cae94a4253b3_0.jpg,dd32cae94a4253b3,val,other,rock on white surface,brown rock with rough texture,,Ruler,P-RUL-11,0.5330504179000854,0.05456942319869995,0.08905809165898326
+0dd3535587794996_0.jpg,0dd3535587794996,val,P-PEN-15,metal clip holding paper and pen on desk,metal clip holding paper and pen on desk,,Ruler,P-STP-09,0.5112801194190979,0.03231111168861389,0.06502444498743148
+0dd3535587794996_1.jpg,0dd3535587794996,val,P-RUL-11,metal ruler,metal ruler on desk,P-RUL-11,Ruler,P-RUL-11,0.511397659778595,0.03028714656829834,0.06476460718499917
+0dd3535587794996_2.jpg,0dd3535587794996,val,P-PEN-15,black pen,black pen on desk,P-PEN-15,Ruler,P-PEN-15,0.5877903699874878,0.04270261526107788,0.15942729697225363
+0dd3535587794996_3.jpg,0dd3535587794996,val,other,white paper,white paper with red text on desk,,Ruler,P-WRN-03,0.48859402537345886,0.02596399188041687,0.048681139195638976
+738c8483835ef3f3_0.jpg,738c8483835ef3f3,val,other,bananas with stickers on them,a bunch of bananas with blue and yellow stickers,other,Banana,P-PEN-15,0.2728915512561798,0.009558945894241333,0.003128038873974878
+9e8e450b879429df_0.jpg,9e8e450b879429df,val,other,banana with stem attached,yellow banana with brown stem,other,Banana,P-HAM-01,0.3903347849845886,0.007657647132873535,0.013718854991448402
+927f662001948e85_0.jpg,927f662001948e85,val,other,"banana with cartoon face drawn on it, 89","a banana with a cartoon face drawn on it, 89",other,Banana,P-KNF-14,0.31108561158180237,0.029338985681533813,0.005368999797205942
+d9dbe693bbac5e9f_0.jpg,d9dbe693bbac5e9f,val,other,banana,ripened yellow banana with brown spots,other,Banana,P-CHS-06,0.3398081064224243,0.038714855909347534,0.007927407582386152
+d9dbe693bbac5e9f_1.jpg,d9dbe693bbac5e9f,val,other,banana,ripened yellow banana with brown spots,other,Banana,P-BLB-13,0.3043956756591797,0.014435231685638428,0.004728515931635379
+5e679ed04fed7db2_0.jpg,5e679ed04fed7db2,val,other,mixed fruits and vegetables in a plastic,a clear plastic bag containing a variety of fruits and vegetables,,Banana,P-KNF-14,0.43830549716949463,0.13142040371894836,0.035180536655478156
+5e679ed04fed7db2_1.jpg,5e679ed04fed7db2,val,other,preserve,a white and blue plastic tool,,Banana,P-PEN-15,0.513528048992157,0.024688392877578735,0.0654418571738028
+5e679ed04fed7db2_2.jpg,5e679ed04fed7db2,val,P-SCS-05,scissors,a pair of black scissors,,Banana,P-KNF-14,0.4599170386791229,0.031855881214141846,0.03486934740475489
+5e679ed04fed7db2_3.jpg,5e679ed04fed7db2,val,other,coffee bag,a brown burlap bag with coffee beans,,Banana,P-KNF-14,0.2969168424606323,0.07390153408050537,0.005092803343273704
+3f1f25754abd7e6b_0.jpg,3f1f25754abd7e6b,val,other,banana,single ripe banana with brown tip,other,Banana,P-HAM-01,0.4532225728034973,0.015476644039154053,0.030691450557315897
+bf04b661960d0947_0.jpg,bf04b661960d0947,val,other,jar of peanut butter with label and lid.,A jar of peanut butter with a label and a lid.,,Banana,P-SCS-05,0.40411147475242615,0.0906517505645752,0.02057382964758215
+bf04b661960d0947_1.jpg,bf04b661960d0947,val,other,jar lid,A jar lid placed on the table.,,Banana,P-KNF-14,0.4532491862773895,0.0015907883644104004,0.02954362152884229
+bf04b661960d0947_2.jpg,bf04b661960d0947,val,other,banana,A ripe banana with brown spots.,,Banana,P-KNF-14,0.3405970335006714,0.024559229612350464,0.007692100552879212
+bf04b661960d0947_3.jpg,bf04b661960d0947,val,other,banana,A ripe banana with brown spots.,other,Banana,P-RUL-11,0.38578730821609497,0.009313821792602539,0.013018118736090793
+bf04b661960d0947_4.jpg,bf04b661960d0947,val,other,peanut,A peanut on the table.,,Banana,P-MOU-12,0.4286852777004242,0.040330201387405396,0.02427127731899589
+bf04b661960d0947_5.jpg,bf04b661960d0947,val,other,peanut,A peanut on the table.,,Banana,P-MOU-12,0.42783433198928833,0.08225199580192566,0.026986798547228207
+bf04b661960d0947_6.jpg,bf04b661960d0947,val,other,peanut,A peanut on the table.,,Banana,P-MOU-12,0.44549012184143066,0.08612087368965149,0.03391695851868571
+bf04b661960d0947_7.jpg,bf04b661960d0947,val,other,peanut,A peanut on the table.,,Banana,P-MOU-12,0.5522674322128296,0.16354972124099731,0.1455972318675076
+67df5ace00052cc1_0.jpg,67df5ace00052cc1,val,other,yellow banana with writing on it,a ripe banana with a message written on it,other,Banana,P-BLB-13,0.28576764464378357,0.01364782452583313,0.003725971038246016
+67df5ace00052cc1_1.jpg,67df5ace00052cc1,val,other,black keyboard,part of a laptop keyboard,other,Banana,P-MOU-12,0.3614308536052704,0.049580663442611694,0.010736603134341431
+feb0236c0b6281a9_0.jpg,feb0236c0b6281a9,val,other,milk in glass cup,milk in a glass cup,,Banana,P-KNF-14,0.36685702204704285,0.05379036068916321,0.011632674063885054
+feb0236c0b6281a9_1.jpg,feb0236c0b6281a9,val,other,yogurt in bowl,yogurt in a bowl,,Banana,P-KNF-14,0.22896628081798553,0.06442585587501526,0.00209407776928431
+feb0236c0b6281a9_2.jpg,feb0236c0b6281a9,val,other,nuts on table,nuts scattered on a table,,Banana,P-CHS-06,0.42848753929138184,0.02357807755470276,0.023107314400275226
+feb0236c0b6281a9_3.jpg,feb0236c0b6281a9,val,other,corn on table,corn on a table,,Banana,P-KNF-14,0.3985970914363861,0.1092250645160675,0.020231039684277738
+feb0236c0b6281a9_4.jpg,feb0236c0b6281a9,val,other,carrots on table,carrots on a table,,Banana,P-KNF-14,0.5002122521400452,1.0,0.4889409389620245
+feb0236c0b6281a9_5.jpg,feb0236c0b6281a9,val,other,carrots on table,carrots on a table,,Banana,P-KNF-14,0.4138655662536621,0.10310584306716919,0.024050050444555573
+feb0236c0b6281a9_6.jpg,feb0236c0b6281a9,val,other,peas on table,peas on a table,,Banana,P-SCR-02,0.7666452527046204,0.1565847396850586,0.7188029862201141
+e651d00d4bac29f4_0.jpg,e651d00d4bac29f4,val,other,banana with fork in it,yellow banana with fork inserted,other,Banana,P-KNF-14,0.3192443549633026,0.012617915868759155,0.005676987610710976
+e651d00d4bac29f4_1.jpg,e651d00d4bac29f4,val,other,banana with fork in it,yellow banana with fork inserted,other,Banana,P-SCR-02,0.3330216705799103,0.030504673719406128,0.00710896146134595
+e651d00d4bac29f4_2.jpg,e651d00d4bac29f4,val,other,banana with fork in it,yellow banana with fork inserted,,Banana,P-KNF-14,0.3944840133190155,0.0026420950889587402,0.014249402456397447
+e651d00d4bac29f4_3.jpg,e651d00d4bac29f4,val,other,laptop,silver laptop with pirate logo,,Banana,P-MOU-12,0.37589773535728455,0.06624332070350647,0.013497720990374489
+e651d00d4bac29f4_4.jpg,e651d00d4bac29f4,val,other,cable,white cable connected to laptop,,Banana,P-RUL-11,0.4118339717388153,0.009617149829864502,0.018057031127364818
+e651d00d4bac29f4_5.jpg,e651d00d4bac29f4,val,other,cable,red cable connected to laptop,,Banana,P-PEN-15,0.41231778264045715,0.00722154974937439,0.018044943921505584
+7ca018213629ff5a_0.jpg,7ca018213629ff5a,val,other,nuts on plate,several nuts arranged in a row,,Banana,P-KNF-14,0.4145834743976593,0.030289292335510254,0.01980144921627225
+7ca018213629ff5a_1.jpg,7ca018213629ff5a,val,other,banana on plate,a peeled banana,other,Banana,P-KNF-14,0.4227282702922821,0.03763371706008911,0.022370412629482674
+7ca018213629ff5a_2.jpg,7ca018213629ff5a,val,other,cherries on plate,two cherries,,Banana,P-MOU-12,0.37293267250061035,0.04719594120979309,0.012324709650946022
+7ca018213629ff5a_3.jpg,7ca018213629ff5a,val,other,nut on plate,a single nut,,Banana,P-MOU-12,0.3334784507751465,0.02150869369506836,0.006970094346899025
+100940397939f11e_0.jpg,100940397939f11e,val,other,coffee cup with dark liquid inside it on,a woven surface,,Banana,P-KNF-14,0.2902962863445282,0.04853174090385437,0.004357506042309206
+100940397939f11e_1.jpg,100940397939f11e,val,other,glass with orange liquid inside it,on a woven surface,,Banana,P-KNF-14,0.35712358355522156,0.002977132797241211,0.00891428437203124
+100940397939f11e_2.jpg,100940397939f11e,val,other,apple with red and yellow skin,on a woven surface,other,Banana,P-KNF-14,0.28656819462776184,0.05441132187843323,0.004226503307452877
+100940397939f11e_3.jpg,100940397939f11e,val,other,banana with yellow skin,on a woven surface,other,Banana,P-KNF-14,0.3457977771759033,0.03318607807159424,0.00841712988820119
+6c4480ad2b1bc930_0.jpg,6c4480ad2b1bc930,val,P-MOU-12,wireless mouse (pink),"small, oval-shaped, wireless computer mouse",P-MOU-12,Computer mouse,P-MOU-12,0.7758988738059998,1.0,0.969642615188938
+6c4480ad2b1bc930_1.jpg,6c4480ad2b1bc930,val,P-MOU-12,wireless mouse (white),"small, oval-shaped, wireless computer mouse",P-MOU-12,Computer mouse,P-MOU-12,0.7762838006019592,1.0,0.9697864670738251
+8fe5916688c14275_0.jpg,8fe5916688c14275,val,other,battery pack,two AA batteries,,Computer mouse,P-PEN-15,0.4840995669364929,1.0,0.438001096022585
+8fe5916688c14275_1.jpg,8fe5916688c14275,val,P-MOU-12,wireless mouse,"gray, 2.4GHz cordless",P-MOU-12,Computer mouse,P-MOU-12,0.7789403200149536,1.0,0.9707613832632904
+8fe5916688c14275_2.jpg,8fe5916688c14275,val,other,battery,"black, micro USB",,Computer mouse,P-SCR-02,0.3857857882976532,0.014101743698120117,0.013194650246854896
+8fe5916688c14275_3.jpg,8fe5916688c14275,val,other,user manual,"gray, white, green",,Computer mouse,P-FLS-07,0.5246737003326416,0.03778892755508423,0.07729459628661081
+277497a1666b8800_0.jpg,277497a1666b8800,val,P-MOU-12,wireless mouse,"black and silver, Bluetooth logo",P-MOU-12,Computer mouse,P-MOU-12,0.8256932497024536,1.0,0.9836577559551875
+277497a1666b8800_1.jpg,277497a1666b8800,val,P-MOU-12,wireless mouse,"black, Logitech logo",P-MOU-12,Computer mouse,P-MOU-12,0.7404349446296692,1.0,0.9531404222834213
+1909fcdcdc54d91e_0.jpg,1909fcdcdc54d91e,val,P-KNF-14,knife handle with checkered pattern and ,metallic finish,P-KNF-14,Knife,P-KNF-14,0.7218053340911865,1.0,0.9413398572830507
+15b1f000dfae5658_0.jpg,15b1f000dfae5658,val,P-KNF-14,black and pink knife with鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘,black and pink knife with鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘鞘,P-KNF-14,Knife,P-KNF-14,0.5878167152404785,1.0,0.7446975717538623
+15b1f000dfae5658_1.jpg,15b1f000dfae5658,val,other,pink handcuffs,pink handcuffs with black handles,,Knife,P-KNF-14,0.4472753703594208,0.001240849494934082,0.027413731643636634
+3ed73e841f8aa182_0.jpg,3ed73e841f8aa182,val,P-KNF-14,sharp knife with wooden handle,knife with wooden handle and metal blade,P-KNF-14,Knife,P-KNF-14,0.6617531776428223,1.0,0.8819863125507607
+b942ec27de4aca3a_0.jpg,b942ec27de4aca3a,val,P-PEN-15,black pen with gold accents,"a sleek, elegant pen with a black body and gold accents",P-PEN-15,Pen,P-PEN-15,0.7183061838150024,1.0,0.9388322551798124
+404afafd43b273e8_0.jpg,404afafd43b273e8,val,other,coffee cup with horse logo and text 'Pav,coffee cup with horse logo and text 'Pav,,Pen,P-TAP-10,0.3872694969177246,0.01684701442718506,0.013547081899639903
+404afafd43b273e8_1.jpg,404afafd43b273e8,val,P-PEN-15,black pen,black pen with a white cap,,Pen,P-SCR-02,0.5596482753753662,0.04252868890762329,0.11700508712403962
+54ff2279789dcd93_0.jpg,54ff2279789dcd93,val,other,pink crayon with yellow tip and black Cr,pink crayon with yellow tip and black Cr,P-PEN-15,Pen,P-PEN-15,0.7083162069320679,0.06851422786712646,0.4862248945061245
+54ff2279789dcd93_1.jpg,54ff2279789dcd93,val,other,pink crayon with black Cr,pink crayon with black Cr,P-PEN-15,Pen,P-PEN-15,0.703848659992218,0.02009892463684082,0.4377816687683618
+54ff2279789dcd93_2.jpg,54ff2279789dcd93,val,other,yellow crayon with green Cr,yellow crayon with green Cr,,Pen,P-PEN-15,0.6613819599151611,0.09130007028579712,0.35725191293031944
+54ff2279789dcd93_3.jpg,54ff2279789dcd93,val,other,orange crayon with purple Cr,orange crayon with purple Cr,,Pen,P-PEN-15,0.6555777788162231,0.029450654983520508,0.30201416332413783
+54ff2279789dcd93_4.jpg,54ff2279789dcd93,val,other,blue crayon with pink Cr,blue crayon with pink Cr,,Pen,P-PEN-15,0.6895654797554016,0.08215183019638062,0.43664513419112466
+54ff2279789dcd93_5.jpg,54ff2279789dcd93,val,other,purple crayon with green Cr,purple crayon with green Cr,,Pen,P-PEN-15,0.7257367968559265,0.10101974010467529,0.5644774050237527
+54ff2279789dcd93_6.jpg,54ff2279789dcd93,val,other,green crayon with blue Cr,green crayon with blue Cr,,Pen,P-SCR-02,0.6512627601623535,0.048076629638671875,0.30164761572032617
+a00b61e302334fb0_0.jpg,a00b61e302334fb0,val,other,small dog sitting on blanket,small dog with black and brown fur sitting on a white blanket,,Teddy bear,P-PEN-15,0.18743833899497986,0.0165349543094635,0.0010778586912096972
+a00b61e302334fb0_1.jpg,a00b61e302334fb0,val,other,brown teddy bear,large brown teddy bear with purple tag,other,Teddy bear,P-KNF-14,0.19314789772033691,0.023398995399475098,0.0011818969824505064
+064f08085a6c289e_0.jpg,064f08085a6c289e,val,other,brown teddy bear with white paws and bow,soft toy with brown fur and white paws,other,Teddy bear,P-KNF-14,0.271359920501709,0.019932031631469727,0.003159757267621259
+064f08085a6c289e_1.jpg,064f08085a6c289e,val,other,pink and white toy,small plush toy with bow and label,,Teddy bear,P-TAP-10,0.37186408042907715,0.02920544147491455,0.011558581847576988
+06484b88c5555a12_0.jpg,06484b88c5555a12,val,other,teddy bear dressed as superhero with red,teddy bear wearing a red cape and bow tie,other,Teddy bear,P-PEN-15,0.25782525539398193,0.03513193130493164,0.0027788499591957453
+adf85960dccb93b6_0.jpg,adf85960dccb93b6,val,other,white teddy bear wearing red shirt with徽,white teddy bear with red shirt and emblem,other,Teddy bear,P-MOU-12,0.21550852060317993,0.01831001043319702,0.0015476969211028278
+258608ae0a6e7253_0.jpg,258608ae0a6e7253,val,other,plush toy with blue details and white p数,a plush toy with blue details and white p数,,Teddy bear,P-KNF-14,0.43071112036705017,0.028343677520751953,0.024072256608689613
+e23cb448863fdc9a_0.jpg,e23cb448863fdc9a,val,other,colorful string toy with beads and rings,toy with colorful beads and rings,,Teddy bear,P-SCS-05,0.3590872883796692,0.07414388656616211,0.01117314611214747
+e23cb448863fdc9a_1.jpg,e23cb448863fdc9a,val,other,orange and blue teether,teether with orange and blue parts,,Teddy bear,P-SCS-05,0.41750484704971313,0.029396355152130127,0.020484805650561815
+e23cb448863fdc9a_2.jpg,e23cb448863fdc9a,val,other,lion plush toy,soft lion stuffed animal,,Teddy bear,P-TAP-10,0.24444665014743805,0.01949504017829895,0.0022427304513670918
+e23cb448863fdc9a_3.jpg,e23cb448863fdc9a,val,other,brown teddy bear,large brown teddy bear,other,Teddy bear,P-TAP-10,0.2678993344306946,0.017950475215911865,0.003007038414914097
+e23cb448863fdc9a_4.jpg,e23cb448863fdc9a,val,other,brown teddy bear,small brown teddy bear,,Teddy bear,P-KNF-14,0.20152759552001953,0.03843872249126434,0.0013723087750891461
+e23cb448863fdc9a_5.jpg,e23cb448863fdc9a,val,other,brown teddy bear,large brown teddy bear,other,Teddy bear,P-TAP-10,0.27875590324401855,0.0363728404045105,0.003636649589653435
+9d046990b4f620c8_0.jpg,9d046990b4f620c8,val,other,stuffed animal in box,black and white plush toy in a box,,Teddy bear,P-TAP-10,0.32040348649024963,0.008144736289978027,0.00568818051942662
+bd9dbd04af80b408_0.jpg,bd9dbd04af80b408,val,other,red stuffed animal with black stripes on,red stuffed animal with black stripes on,,Teddy bear,P-KNF-14,0.23488542437553406,0.018253281712532043,0.001979305633535636
+bd9dbd04af80b408_1.jpg,bd9dbd04af80b408,val,other,red plush toy with black paw pads,red plush toy with black paw pads,,Teddy bear,P-TAP-10,0.2448921650648117,0.040102943778038025,0.0023917874004727737
+bd9dbd04af80b408_2.jpg,bd9dbd04af80b408,val,other,pink plush toy with black paw pads,pink plush toy with black paw pads,other,Teddy bear,P-KNF-14,0.3043159544467926,0.01647612452507019,0.004751213415532954
+bd9dbd04af80b408_3.jpg,bd9dbd04af80b408,val,other,red plush toy with black paw pads,red plush toy with black paw pads,,Teddy bear,P-KNF-14,0.29698505997657776,0.08005033433437347,0.005186992873390051
+b65a453c10500f82_0.jpg,b65a453c10500f82,val,other,base of a bottle holder,metallic base holding a bottle,,Teddy bear,P-BLB-13,0.40675613284111023,0.025988131761550903,0.017742658170198482
+b65a453c10500f82_1.jpg,b65a453c10500f82,val,other,coca-cola bottle,transparent bottle with red label,,Teddy bear,P-PEN-15,0.4351651668548584,0.0016528666019439697,0.023618069186756394
+b65a453c10500f82_2.jpg,b65a453c10500f82,val,other,coca-cola bottle,transparent bottle with red label,,Teddy bear,P-FLS-07,0.5346606969833374,0.046027183532714844,0.08874271652770507
+b65a453c10500f82_3.jpg,b65a453c10500f82,val,other,coca-cola cup,red cup with white label,,Teddy bear,P-TAP-10,0.5311302542686462,0.14598408341407776,0.11020260212680269
+b65a453c10500f82_4.jpg,b65a453c10500f82,val,other,coca-cola cup,red cup with white label,,Teddy bear,P-TAP-10,0.4658048450946808,0.18502479791641235,0.05686665933534681
+10484639fb162768_0.jpg,10484639fb162768,val,other,red and white toy with white spots and a,red and white toy with white spots and a brown bear-like figure holding it.,,Teddy bear,P-TAP-10,0.24014581739902496,0.03113563358783722,0.0021951326636127475
+34f7030f1a9eb95f_0.jpg,34f7030f1a9eb95f,val,other,bow tie with red ribbon and button,bow tie with red ribbon and button,,Teddy bear,P-KNF-14,0.38103577494621277,0.042841196060180664,0.013478805838771701
+34f7030f1a9eb95f_1.jpg,34f7030f1a9eb95f,val,other,yellow shirt with button,yellow shirt with button,,Teddy bear,P-TAP-10,0.3314818739891052,0.0026434361934661865,0.006442398484113852
+dfad2b0fa4ef371e_0.jpg,dfad2b0fa4ef371e,val,other,toy car with yellow and black design and,blue and white branding,,Teddy bear,P-DRL-04,0.37533602118492126,0.007159024477005005,0.01134628282267029
+53244186e0123daa_0.jpg,53244186e0123daa,val,P-PEN-15,pencil on table top,yellow pencil on wooden surface,,Watch,P-SCR-02,0.570772647857666,0.0068073272705078125,0.12115760219151328
+53244186e0123daa_1.jpg,53244186e0123daa,val,other,glass on table top,clear glass on wooden surface,,Watch,P-MOU-12,0.5946982502937317,0.00957632064819336,0.1585369894868412
+53244186e0123daa_2.jpg,53244186e0123daa,val,other,cup on table top,yellow cup on wooden surface,,Watch,P-SCR-02,0.4879339337348938,0.038825392723083496,0.050009293741573764
+0883905cc65838df_0.jpg,0883905cc65838df,val,other,silver watch with brown leather strap,silver watch with brown leather strap,other,Watch,P-TAP-10,0.310397207736969,0.002475917339324951,0.004931476543933828
+78ff3ddfb4c5c36f_0.jpg,78ff3ddfb4c5c36f,val,other,Tudor dive watch with black bezel and lú,Tudor dive watch with black bezel and lú,other,Watch,P-KNF-14,0.2250155806541443,0.016672179102897644,0.00173825156380285
+d3dedef151f2446e_0.jpg,d3dedef151f2446e,val,other,metal belt buckle and strap,metal belt buckle and strap,other,Watch,P-WRN-03,0.4890609085559845,1.0,0.45359764102050815
+b2e619d7fb45e897_0.jpg,b2e619d7fb45e897,val,other,smartwatch with leather strap,black smartwatch with a round screen displaying a music player app,other,Watch,P-CAL-08,0.3438456952571869,0.022280186414718628,0.007962595275629826
+a7fabb3bd4936e1d_0.jpg,a7fabb3bd4936e1d,val,other,black and blue watch with digital face,black and blue watch with digital face,other,Watch,P-TAP-10,0.31456059217453003,0.05243009328842163,0.005990361058199542
+60a49d5f9b412838_0.jpg,60a49d5f9b412838,val,other,black leather watch with gold accents,a luxury watch with a black leather strap and gold accents,other,Watch,P-FLS-07,0.4489879012107849,0.03131461143493652,0.03043440361685245
+60a49d5f9b412838_1.jpg,60a49d5f9b412838,val,other,book with red cover,a book with a red cover and orange text,,Watch,P-BLB-13,0.6102896928787231,0.11319327354431152,0.23595812666745744
+c4faa881d05168fd_0.jpg,c4faa881d05168fd,val,other,silver watch with black face and white秒针,a silver watch with a black face and white second hand,other,Watch,P-BLB-13,0.24182862043380737,0.027144208550453186,0.0022171892474359294
+1f0740e109077d22_0.jpg,1f0740e109077d22,val,other,Rolex Daytona watch with black dial and ,Rolex Daytona watch with black dial and 3 sub-dials.,other,Watch,P-KNF-14,0.23456917703151703,0.01555567979812622,0.0019562793017734374
+4f092f2a6cf4a565_0.jpg,4f092f2a6cf4a565,val,other,black and white wristwatch with leather,black and white wristwatch with leather strap,other,Watch,P-TAP-10,0.3675090968608856,0.06976920366287231,0.012269106630479533
+8dd472da013d0cd2_0.jpg,8dd472da013d0cd2,val,other,digital watch with G-Shock branding and ,a black strap and a digital display showing the time and date.,other,Watch,P-TAP-10,0.37768253684043884,0.11315518617630005,0.015750318585317842
+d26e01fa01d8b14a_0.jpg,d26e01fa01d8b14a,val,other,square watch with mesh strap and mother-,of pearl face,other,Watch,P-KNF-14,0.3151155412197113,0.061596035957336426,0.00619149191450685

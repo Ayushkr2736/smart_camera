@@ -1,0 +1,117 @@
+{
+  "$defs": {
+    "Candidate": {
+      "properties": {
+        "part_id": {
+          "title": "Part Id",
+          "type": "string"
+        },
+        "similarity": {
+          "title": "Similarity",
+          "type": "number"
+        }
+      },
+      "required": [
+        "part_id",
+        "similarity"
+      ],
+      "title": "Candidate",
+      "type": "object"
+    },
+    "ModelInfo": {
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "version": {
+          "default": "1",
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "ModelInfo",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "frame_id": {
+      "title": "Frame Id",
+      "type": "string"
+    },
+    "box_id": {
+      "title": "Box Id",
+      "type": "integer"
+    },
+    "part_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Best catalogue match, or null if unknown",
+      "title": "Part Id"
+    },
+    "similarity": {
+      "description": "Cosine similarity of best match",
+      "title": "Similarity",
+      "type": "number"
+    },
+    "margin": {
+      "description": "Similarity gap to the best *other* part",
+      "title": "Margin",
+      "type": "number"
+    },
+    "is_known": {
+      "description": "similarity >= calibrated threshold",
+      "title": "Is Known",
+      "type": "boolean"
+    },
+    "confidence": {
+      "description": "Calibrated P(match is correct)",
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "top_k": {
+      "items": {
+        "$ref": "#/$defs/Candidate"
+      },
+      "title": "Top K",
+      "type": "array"
+    },
+    "latency_ms": {
+      "title": "Latency Ms",
+      "type": "number"
+    },
+    "model": {
+      "$ref": "#/$defs/ModelInfo"
+    }
+  },
+  "required": [
+    "frame_id",
+    "box_id",
+    "similarity",
+    "margin",
+    "is_known",
+    "confidence",
+    "top_k",
+    "latency_ms",
+    "model"
+  ],
+  "title": "RecogniseResponse",
+  "type": "object"
+}

@@ -1,0 +1,24 @@
+{
+  "properties": {
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "frame_id": {
+      "title": "Frame Id",
+      "type": "string"
+    },
+    "image_b64": {
+      "description": "JPEG/PNG bytes, base64-encoded",
+      "title": "Image B64",
+      "type": "string"
+    }
+  },
+  "required": [
+    "frame_id",
+    "image_b64"
+  ],
+  "title": "SeeRequest",
+  "type": "object"
+}

@@ -1,0 +1,28 @@
+{
+  "properties": {
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "frame_id": {
+      "title": "Frame Id",
+      "type": "string"
+    },
+    "box_id": {
+      "title": "Box Id",
+      "type": "integer"
+    },
+    "crop_b64": {
+      "title": "Crop B64",
+      "type": "string"
+    }
+  },
+  "required": [
+    "frame_id",
+    "box_id",
+    "crop_b64"
+  ],
+  "title": "RecogniseRequest",
+  "type": "object"
+}

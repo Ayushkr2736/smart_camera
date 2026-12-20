@@ -1,0 +1,168 @@
+{
+  "sizes": {
+    "parent": {
+      "model": "qwen2.5vl:3b",
+      "params": 3750000000,
+      "file_GB": 3.2
+    },
+    "see": {
+      "params": 2604883,
+      "x_smaller_than_parent": 1440,
+      "file_MB": 5.5
+    },
+    "recognise": {
+      "params": 22060000,
+      "x_smaller_than_parent": 170,
+      "index_MB": 90.2
+    },
+    "decide": {
+      "params": 361820000,
+      "x_smaller_than_parent": 10,
+      "file_MB": 0.0
+    }
+  },
+  "parent_detection_vs_human": {
+    "precision_vs_human": 0.512,
+    "recall_vs_human": 0.768,
+    "note": "Human boxes only cover our class list, so parent boxes on other objects count as false positives; precision is a lower bound."
+  },
+  "see": {
+    "pytorch_fp32": {
+      "mAP50_vs_parent": 0.528,
+      "mAP50_95_vs_parent": 0.289,
+      "precision_vs_parent": 0.53,
+      "recall_vs_parent": 0.519,
+      "mAP50_vs_human": 0.455,
+      "inference_ms_per_image": 65.4,
+      "file_MB": 5.5
+    },
+    "onnx_fp32": {
+      "mAP50_vs_parent": 0.504,
+      "mAP50_95_vs_parent": 0.27,
+      "precision_vs_parent": 0.492,
+      "recall_vs_parent": 0.524,
+      "mAP50_vs_human": 0.454,
+      "inference_ms_per_image": 73.7,
+      "file_MB": 10.7
+    },
+    "onnx_int8": {
+      "mAP50_vs_parent": 0.502,
+      "mAP50_95_vs_parent": 0.266,
+      "precision_vs_parent": 0.509,
+      "recall_vs_parent": 0.516,
+      "mAP50_vs_human": 0.459,
+      "inference_ms_per_image": 88.5,
+      "file_MB": 4.4
+    }
+  },
+  "recognise": {
+    "test_crops": 252,
+    "top1_accuracy_vs_parent": 0.831,
+    "top1_accuracy_vs_human": 0.907,
+    "parent_accuracy_vs_human_same_crops": 0.893,
+    "n_crops_with_human_label": 75,
+    "known_accepted_rate": 0.517,
+    "precision_when_accepted_vs_parent": 1.0,
+    "unknown_escalated_rate_all_other_crops": 0.982,
+    "unknown_escalated_rate_heldout_unknown_classes": 0.99,
+    "n_heldout_unknown_crops": 104,
+    "per_part_top1_vs_parent": {
+      "P-BLB-13": 0.75,
+      "P-CAL-08": 1.0,
+      "P-CHS-06": 0.5,
+      "P-DRL-04": 1.0,
+      "P-FLS-07": 1.0,
+      "P-HAM-01": 0.8,
+      "P-KNF-14": 0.889,
+      "P-MOU-12": 0.833,
+      "P-PEN-15": 0.667,
+      "P-RUL-11": 1.0,
+      "P-SCR-02": 0.7,
+      "P-SCS-05": 1.0,
+      "P-STP-09": 1.0,
+      "P-TAP-10": 0.875,
+      "P-WRN-03": 0.875
+    },
+    "latency_ms_p50": 28.4,
+    "latency_ms_p95": 32.1,
+    "thresholds": {
+      "rec_min_similarity": 0.5877,
+      "rec_accept": 0.72
+    }
+  },
+  "end_to_end_perception": {
+    "test_images": 122,
+    "with_decide_child": false,
+    "objects_in_catalogue": 101,
+    "objects_not_in_catalogue": 67,
+    "outcomes": {
+      "missed_known": 36,
+      "known_escalated": 36,
+      "known_acted_correct_part": 29,
+      "missed_unknown": 30,
+      "unknown_escalated": 36,
+      "unknown_acted_WRONG": 1
+    },
+    "autonomous_correct_rate_known": 0.287,
+    "escalation_rate_known": 0.356,
+    "unknown_correctly_escalated": 0.973,
+    "precision_of_autonomous_actions": 0.967,
+    "latency_ms": {
+      "see": {
+        "p50": 36.6,
+        "p95": 52.7,
+        "mean": 39.5
+      },
+      "recognise": {
+        "p50": 55.9,
+        "p95": 148.2,
+        "mean": 61.5
+      },
+      "decide": {
+        "p50": 0.0,
+        "p95": 0.0,
+        "mean": 0.0
+      },
+      "total": {
+        "p50": 95.8,
+        "p95": 192.0,
+        "mean": 107.0
+      },
+      "perception": {
+        "p50": 93.1,
+        "p95": 186.2,
+        "mean": 100.9
+      }
+    }
+  },
+  "decide": {
+    "test_scenarios": 120,
+    "child_accuracy_vs_policy": 0.825,
+    "child_agreement_with_parent": 0.842,
+    "parent_accuracy_vs_policy": 0.683,
+    "child_accuracy_when_confident": 0.832,
+    "deferred_to_human_rate": 0.008,
+    "unsafe_errors_when_confident": 20,
+    "malformed_json_rate": 0.008,
+    "accuracy_attention_notes": 0.0,
+    "confusion_oracle_rows_child_cols": {
+      "escalate": {
+        "escalate": 25,
+        "flag_part": 1,
+        "log_part": 0
+      },
+      "flag_part": {
+        "escalate": 0,
+        "flag_part": 27,
+        "log_part": 0
+      },
+      "log_part": {
+        "escalate": 0,
+        "flag_part": 20,
+        "log_part": 47
+      }
+    },
+    "latency_ms_p50": 5128.5,
+    "latency_ms_p95": 6457.5
+  }
+}
