@@ -71,7 +71,7 @@ Runtime settings (environment variables, defaults in [`smartcam/config.py`](smar
 make setup                 # Python 3.12 venv (uv) with training deps
 make parent-pull           # ollama pull qwen2.5vl:3b   (≈3.2 GB, fits an 8 GB laptop)
 make build-models          # all steps below, in order
-make check                 # ruff + mypy + 73 unit tests (what CI runs; no models needed)
+make check                 # ruff + mypy + 74 unit tests (what CI runs; no models needed)
 ```
 
 | Step | Script | What it does |
