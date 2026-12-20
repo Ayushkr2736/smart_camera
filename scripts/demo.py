@@ -15,13 +15,11 @@ import argparse
 import base64
 import json
 import shutil
-import sys
 from pathlib import Path
 
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
 DEMO = ROOT / "demo"
 COL = {"log_part": "\033[92m", "flag_part": "\033[93m", "escalate": "\033[91m"}
 END = "\033[0m"
@@ -37,6 +35,7 @@ def iou(a, b):
 def pick() -> None:
     import pandas as pd
     from PIL import Image
+
     from smartcam.catalogue import Catalogue
     from smartcam.config import CATALOGUE_DB, IMAGES, LABELS, load_catalogue_spec
     from smartcam.orchestrator import LocalChildren, Orchestrator

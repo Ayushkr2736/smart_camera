@@ -37,3 +37,26 @@ def test_allows_private_ranges():
     assert offline_guard._allowed(("172.18.0.5", 80))
     assert offline_guard._allowed(("192.168.1.10", 80))
     assert not offline_guard._allowed(("1.1.1.1", 80))
+
+
+def test_blocks_connect_ex(guard):
+    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    with pytest.raises(offline_guard.OfflineViolation):
+        s.connect_ex(("8.8.8.8", 443))
+    s.close()
+
+
+def test_blocks_udp_sendto(guard):
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    with pytest.raises(offline_guard.OfflineViolation):
+        s.sendto(b"x", ("1.1.1.1", 53))
+    s.close()
+
+
+def test_hostnames_need_no_dns(monkeypatch):
+    def no_dns(*a, **k):
+        raise AssertionError("the guard must not resolve names")
+    monkeypatch.setattr(socket, "getaddrinfo", no_dns)
+    assert offline_guard._allowed(("localhost", 80))
+    assert offline_guard._allowed(("ollama", 11434))      # Docker service name
+    assert not offline_guard._allowed(("example.com", 443))

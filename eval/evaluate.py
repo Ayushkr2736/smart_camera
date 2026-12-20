@@ -16,7 +16,6 @@ import base64
 import json
 import os
 import statistics
-import sys
 import time
 from collections import Counter
 from pathlib import Path
@@ -25,11 +24,23 @@ import numpy as np
 import pandas as pd
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam.catalogue import Catalogue  # noqa: E402
-from smartcam.config import (CATALOGUE_DB, DATA, DECIDE_DIR, IMAGES, LABELS, PARENT_MODEL, PARENT_PARAMS,  # noqa: E402
-                             RECOGNISE_DIR, REPORTS, SEE_ONNX, SEE_ONNX_INT8, SEE_WEIGHTS, Thresholds,
-                             load_catalogue_spec)
+from smartcam.catalogue import Catalogue
+from smartcam.config import (
+    CATALOGUE_DB,
+    DATA,
+    DECIDE_DIR,
+    IMAGES,
+    LABELS,
+    PARENT_MODEL,
+    PARENT_PARAMS,
+    RECOGNISE_DIR,
+    REPORTS,
+    SEE_ONNX,
+    SEE_ONNX_INT8,
+    SEE_WEIGHTS,
+    Thresholds,
+    load_catalogue_spec,
+)
 
 os.environ.setdefault("OMP_NUM_THREADS", "4")
 
@@ -217,6 +228,7 @@ def eval_end_to_end(with_decide: bool, transform=None, children=None, images=Non
     transform: optional PIL->PIL function (robustness tests); children: reuse loaded models.
     """
     import io
+
     from smartcam.orchestrator import LocalChildren, Orchestrator
     db = Catalogue(CATALOGUE_DB)
     children = children or LocalChildren(db, load_decide=with_decide)
@@ -281,12 +293,28 @@ def eval_end_to_end(with_decide: bool, transform=None, children=None, images=Non
     }
 
 
+def safetensors_params(model_dir: Path) -> int:
+    """Count parameters from safetensors headers (no weights loaded into memory)."""
+    total = 0
+    for f in sorted(Path(model_dir).glob("*.safetensors")):
+        with open(f, "rb") as fh:
+            n = int.from_bytes(fh.read(8), "little")
+            header = json.loads(fh.read(n))
+        for name, t in header.items():
+            if name != "__metadata__":
+                total += int(np.prod(t["shape"], dtype=np.int64))
+    if total == 0:
+        raise FileNotFoundError(f"no safetensors weights in {model_dir}")
+    return total
+
+
 def sizes() -> dict:
     def params_pt():
         from ultralytics import YOLO
         return sum(p.numel() for p in YOLO(str(SEE_WEIGHTS)).model.parameters())
     see_p = params_pt()
-    rec_p, dec_p = 22_060_000, 361_820_000
+    rec_p = safetensors_params(RECOGNISE_DIR / "dinov2-small")
+    dec_p = safetensors_params(DECIDE_DIR)
     return {
         "parent": {"model": PARENT_MODEL, "params": PARENT_PARAMS, "file_GB": 3.2},
         "see": {"params": see_p, "x_smaller_than_parent": round(PARENT_PARAMS / see_p), "file_MB": file_mb(SEE_WEIGHTS)},

@@ -71,6 +71,7 @@ def test_tool_call_format_matches_constrained_decoding():
 
 def test_tool_call_parser_repairs_only_missing_closing_braces():
     import pytest
+
     from smartcam.children.decide import parse_tool_call
     ok = parse_tool_call('{"tool": "flag_part", "arguments": { "part_id": "P-1", "reason": "x" }')
     assert ok["arguments"]["part_id"] == "P-1"

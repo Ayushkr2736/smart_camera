@@ -13,3 +13,6 @@ reports/_val/
 *.pt
 !data/labels/
 .DS_Store
+*.egg-info/
+.mypy_cache/
+.ruff_cache/

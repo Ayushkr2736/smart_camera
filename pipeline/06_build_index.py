@@ -16,16 +16,13 @@ Calibration uses the VALIDATION split only:
 from __future__ import annotations
 
 import json
-import sys
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
 from PIL import Image, ImageOps
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam.children.recognise import Embedder, FlatIPIndex, sigmoid  # noqa: E402
-from smartcam.config import DATA, LABELS, RECOGNISE_DIR, REPORTS, Thresholds  # noqa: E402
+from smartcam.children.recognise import Embedder, FlatIPIndex, sigmoid
+from smartcam.config import DATA, LABELS, RECOGNISE_DIR, REPORTS, Thresholds
 
 MAX_UNKNOWN_ACCEPT = 0.10
 TARGET_PRECISION = 0.95
@@ -35,9 +32,9 @@ K = 10
 def knn_scores(index, labels, emb):
     sims, idx = index.search(emb, K)
     out = []
-    for srow, irow in zip(sims, idx):
+    for srow, irow in zip(sims, idx, strict=True):
         best = {}
-        for s, i in zip(srow, irow):
+        for s, i in zip(srow, irow, strict=True):
             if i >= 0:
                 best[labels[i]] = max(best.get(labels[i], -1.0), float(s))
         r = sorted(best.items(), key=lambda kv: -kv[1])
@@ -72,7 +69,7 @@ def main() -> None:
     va = crops[crops.split == "val"].reset_index(drop=True)
     Ev = emb([Image.open(DATA / "crops" / c).convert("RGB") for c in va.crop])
     sc = knn_scores(index, np.array(labels), Ev)
-    va["pred"], va["sim"], va["margin"] = zip(*sc)
+    va["pred"], va["sim"], va["margin"] = zip(*sc, strict=True)
     is_unknown = (va.parent_part_id == "other").values
     neg_sims = np.sort(va.sim[is_unknown].values)
     tau = float(np.quantile(neg_sims, 1 - MAX_UNKNOWN_ACCEPT)) if len(neg_sims) else 0.5
@@ -80,7 +77,7 @@ def main() -> None:
     y = ((va.pred == va.parent_part_id) & ~is_unknown).astype(float).values
     w = fit_logistic(va[["sim", "margin"]].values * np.array([10, 10]), y)
     platt = [w[0] * 10, w[1] * 10, w[2]]
-    va["p"] = [sigmoid(platt[0] * s + platt[1] * m + platt[2]) for s, m in zip(va.sim, va.margin)]
+    va["p"] = [sigmoid(platt[0] * s + platt[1] * m + platt[2]) for s, m in zip(va.sim, va.margin, strict=True)]
     accepted = va[va.sim >= tau]
     rec_accept = 0.7
     for p in np.arange(0.30, 0.96, 0.01):

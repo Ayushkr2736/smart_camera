@@ -80,7 +80,7 @@
       "type": "boolean"
     },
     "confidence": {
-      "description": "Calibrated P(match is correct)",
+      "description": "Calibrated P(match is correct); for unknown objects min(p, 1-p) <= 0.5",
       "maximum": 1,
       "minimum": 0,
       "title": "Confidence",

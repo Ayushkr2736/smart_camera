@@ -17,18 +17,28 @@ Decision rule
 from __future__ import annotations
 
 import json
-import time
-from pathlib import Path
-
+import logging
 import os
 import sys
+import time
+from pathlib import Path
 
 import numpy as np
 import torch
 from PIL import Image
 
-from smartcam.config import RECOGNISE_BASE, RECOGNISE_DIR, Thresholds
+from smartcam.config import (
+    DEFAULT_REC_PLATT,
+    RECOGNISE_BASE,
+    RECOGNISE_DIR,
+    RECOGNISE_K,
+    Thresholds,
+    UncalibratedError,
+    allow_uncalibrated,
+)
 from smartcam.schemas import Candidate, ModelInfo, RecogniseResponse
+
+log = logging.getLogger("smartcam.recognise")
 
 MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32)
 STD = np.array([0.229, 0.224, 0.225], dtype=np.float32)
@@ -41,7 +51,7 @@ def preprocess(img: Image.Image) -> np.ndarray:
     s = max(w, h)
     canvas = Image.new("RGB", (s, s), (124, 116, 104))
     canvas.paste(img, ((s - w) // 2, (s - h) // 2))
-    arr = np.asarray(canvas.resize((SIZE, SIZE), Image.BICUBIC), dtype=np.float32) / 255.0
+    arr = np.asarray(canvas.resize((SIZE, SIZE), Image.Resampling.BICUBIC), dtype=np.float32) / 255.0
     return ((arr - MEAN) / STD).transpose(2, 0, 1)
 
 
@@ -101,7 +111,7 @@ class FlatIPIndex:
         np.save(path, self.vectors)
 
     @classmethod
-    def load(cls, path: Path) -> "FlatIPIndex":
+    def load(cls, path: Path) -> FlatIPIndex:
         return cls(np.load(path))
 
 
@@ -110,20 +120,26 @@ def sigmoid(z: float) -> float:
 
 
 class RecogniseChild:
-    def __init__(self, index_dir: Path = RECOGNISE_DIR, k: int = 10):
-        torch.set_num_threads(max(1, torch.get_num_threads()))
+    def __init__(self, index_dir: Path = RECOGNISE_DIR, k: int = RECOGNISE_K) -> None:
         self.embed = Embedder("cpu")
         self.index = FlatIPIndex.load(index_dir / "gallery.npy")
         self.labels = np.array(json.loads((index_dir / "gallery_labels.json").read_text()))
         self.k = k
-        self.th = Thresholds.load()
+        self.th = Thresholds.load(require_calibrated=True)
+        self.platt: list[float] | None = self.th.extra.get("rec_platt")
+        if self.platt is None:
+            msg = "rec_platt missing from thresholds.json: match confidence would be uncalibrated"
+            if not allow_uncalibrated():
+                raise UncalibratedError(msg + " (run `make index` or set SMARTCAM_ALLOW_UNCALIBRATED=1)")
+            log.warning("%s; using defaults %s", msg, DEFAULT_REC_PLATT)
+            self.platt = DEFAULT_REC_PLATT
         self.info = ModelInfo(name=f"dinov2-small+{self.index.backend}", version=f"{self.index.ntotal}-items")
         self.embed([Image.new("RGB", (64, 64))])  # warm-up
 
     def score(self, emb: np.ndarray) -> dict:
         sims, idx = self.index.search(emb[None], self.k)
         best: dict[str, float] = {}
-        for s, i in zip(sims[0], idx[0]):
+        for s, i in zip(sims[0], idx[0], strict=True):
             if i < 0:
                 continue
             lab = str(self.labels[i])
@@ -132,9 +148,14 @@ class RecogniseChild:
         top_id, top_sim = ranked[0]
         second = ranked[1][1] if len(ranked) > 1 else top_sim - 1.0
         margin = top_sim - second
-        p = self.th.extra.get("rec_platt", [12.0, 6.0, -8.0])
+        p = self.platt or DEFAULT_REC_PLATT  # always set in __init__; `or` only narrows the type
         conf = sigmoid(p[0] * top_sim + p[1] * margin + p[2])
         known = top_sim >= self.th.rec_min_similarity
+        # Known: confidence = calibrated P(the matched part is correct).
+        # Unknown: there is no match to be confident in, so we report
+        # min(p, 1-p), which is always <= 0.5 and therefore always below
+        # rec_accept. A second, independent guarantee (besides is_known=False)
+        # that nothing downstream can act on a rejected match.
         return {"part_id": top_id if known else None, "best_id": top_id, "similarity": top_sim,
                 "margin": margin, "is_known": known, "confidence": conf if known else min(conf, 1 - conf),
                 "top_k": ranked[:3]}

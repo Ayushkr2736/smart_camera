@@ -14,9 +14,9 @@ from __future__ import annotations
 import json
 from enum import Enum
 from pathlib import Path
-from typing import Literal, Optional
+from typing import Annotated, Literal, Optional
 
-from pydantic import BaseModel, Field, conlist
+from pydantic import BaseModel, Field
 
 SCHEMA_VERSION = "1.0"
 
@@ -37,7 +37,7 @@ class SeeRequest(BaseModel):
 
 class Box(BaseModel):
     box_id: int
-    xyxy: conlist(float, min_length=4, max_length=4) = Field(..., description="Pixel coords x1,y1,x2,y2")
+    xyxy: Annotated[list[float], Field(min_length=4, max_length=4, description="Pixel coords x1,y1,x2,y2")]
     confidence: float = Field(..., ge=0, le=1)
     crop_b64: str = Field(..., description="JPEG crop of the box, base64")
 
@@ -45,7 +45,7 @@ class Box(BaseModel):
 class SeeResponse(BaseModel):
     schema_version: str = SCHEMA_VERSION
     frame_id: str
-    image_size: conlist(int, min_length=2, max_length=2) = Field(..., description="width,height")
+    image_size: Annotated[list[int], Field(min_length=2, max_length=2, description="width,height")]
     boxes: list[Box]
     confidence: float = Field(..., ge=0, le=1, description="Max box confidence; 0 if no boxes")
     latency_ms: float
@@ -75,7 +75,7 @@ class RecogniseResponse(BaseModel):
     similarity: float = Field(..., description="Cosine similarity of best match")
     margin: float = Field(..., description="Similarity gap to the best *other* part")
     is_known: bool = Field(..., description="similarity >= calibrated threshold")
-    confidence: float = Field(..., ge=0, le=1, description="Calibrated P(match is correct)")
+    confidence: float = Field(..., ge=0, le=1, description="Calibrated P(match is correct); for unknown objects min(p, 1-p) <= 0.5")
     top_k: list[Candidate]
     latency_ms: float
     model: ModelInfo

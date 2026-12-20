@@ -11,14 +11,12 @@ from __future__ import annotations
 
 import random
 import shutil
-import sys
 from pathlib import Path
 
 import numpy as np
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam.config import DATA, SEE_ONNX, SEE_ONNX_INT8, SEE_WEIGHTS  # noqa: E402
+from smartcam.config import DATA, SEE_ONNX, SEE_ONNX_INT8, SEE_WEIGHTS
 
 IMGSZ = 640
 
@@ -33,7 +31,7 @@ def letterbox(path: Path) -> np.ndarray:
 
 
 def main() -> None:
-    from onnxruntime.quantization import (CalibrationDataReader, QuantFormat, QuantType, quantize_static)
+    from onnxruntime.quantization import CalibrationDataReader, QuantFormat, QuantType, quantize_static
     from onnxruntime.quantization.shape_inference import quant_pre_process
     from ultralytics import YOLO
 

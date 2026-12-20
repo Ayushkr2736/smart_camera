@@ -42,11 +42,28 @@ open http://localhost:8000            # dashboard: drop a photo, watch the decis
 python scripts/demo.py                # normal, low-confidence and failure cases via the API
 ```
 
+`scripts/demo.py` runs on the host and needs `requests` (`pip install requests`, or use the
+`make setup` venv). The services refuse to start without calibrated thresholds
+(`artifacts/thresholds.json`), so a missing or half-copied artifacts folder fails loudly instead of
+running with untested defaults.
+
 Optional: `PARENT_FALLBACK=1 docker compose --profile parent up` also starts the parent (local
 Ollama) as an escalation target for low-confidence crops.
 
 API: `POST /v1/frame {"image_b64": ...}` → `FrameResult`. The schemas are in
 [`docs/schemas/`](docs/schemas/) and [`smartcam/schemas.py`](smartcam/schemas.py).
+
+Runtime settings (environment variables, defaults in [`smartcam/config.py`](smartcam/config.py)):
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `SMARTCAM_MAX_OBJECTS` | 6 | Objects analysed per frame; extra ones are **queued for a human**, never dropped |
+| `SMARTCAM_MAX_FRAME_BYTES` | 10 MB | Larger uploads get HTTP 413 |
+| `SMARTCAM_MAX_IMAGE_PIXELS` | 40 M | Larger images (or decompression bombs) are rejected before decoding |
+| `SMARTCAM_DEBOUNCE_TTL_S` / `_CELL_PX` | 10 s / 64 px | "Same part, same place" window when `DEBOUNCE=1` |
+| `SMARTCAM_PARENT_MIN_CONF` | 0.8 | Parent fallback answer is used only above this |
+| `SMARTCAM_ALLOW_UNCALIBRATED` | 0 | Set to 1 only for tests: allows start-up without `thresholds.json` |
+| `LOG_LEVEL` | INFO | Every service logs one line per frame (`frame=<id>`), every escalation and every child error |
 
 ## Reproduce everything from scratch
 
@@ -54,7 +71,7 @@ API: `POST /v1/frame {"image_b64": ...}` → `FrameResult`. The schemas are in
 make setup                 # Python 3.12 venv (uv) with training deps
 make parent-pull           # ollama pull qwen2.5vl:3b   (≈3.2 GB, fits an 8 GB laptop)
 make build-models          # all steps below, in order
-make test                  # unit tests (safety gates, contracts, offline guard)
+make check                 # ruff + mypy + 73 unit tests (what CI runs; no models needed)
 ```
 
 | Step | Script | What it does |
@@ -68,7 +85,7 @@ make test                  # unit tests (safety gates, contracts, offline guard)
 | 7 | `07_make_decide_data.py` | Parent writes catalogue text, handling notes and **decision traces** |
 | 8 | `08_train_decide.py` | **LoRA fine-tune** of SmolLM2-360M on policy-checked parent traces |
 | 9 | `09_export_onnx_int8.py` | ONNX + static INT8 for child 1 (stretch) |
-| eval | `eval/evaluate.py`, `eval/robustness.py` | Held-out metrics, latency, sizes; 9 perturbations + 6 edge cases |
+| eval | `eval/evaluate.py`, `eval/robustness.py` | Held-out metrics, latency, sizes; 9 perturbations + 6 edge cases (`make robustness` = the perception-only run in the report; `make robustness-full` adds Decide) |
 
 `make children` rebuilds steps 4–9 from the committed `data/labels/parent_labels.jsonl` **without
 running the parent**.
@@ -97,11 +114,12 @@ smartcam/            runtime package
   offline_guard.py   blocks outbound network at run time
 pipeline/            00–09 build steps (data → parent → children)
 eval/                evaluate.py, robustness.py
-tests/               pytest: gates, contracts, offline guard
+tests/               pytest: gates, contracts, offline guard, API, parent parsing, scoring, KV cache
 docs/                architecture, licences, demo script, next steps, AI usage
 reports/             REPORT.md + generated metrics and plots
 data/labels/         parent labels and splits (small, committed)
-docker/, docker-compose.yml, Makefile
+docker/, docker-compose.yml, Makefile, pyproject.toml (package + ruff/mypy/pytest config)
+.github/workflows/   CI: lint, type-check, unit tests
 ```
 
 ## Documents

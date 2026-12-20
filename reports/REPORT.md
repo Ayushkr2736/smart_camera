@@ -10,7 +10,7 @@ were built from that output:
   SQLite.
 
 A plain-Python orchestrator chains them through JSON schemas and enforces five safety gates. All
-numbers come from `reports/metrics.json` and `reports/robustness.json` (`make eval robustness`) on
+numbers come from `reports/metrics.json` and `reports/robustness.json` (`make eval robustness`; the robustness run is perception-only, `make robustness-full` adds Decide) on
 the **held-out test split**: 122 images, never used for training or calibration. They were measured
 on CPU on an 8 GB Apple A18 Pro laptop. Detail is in [`APPENDIX.md`](APPENDIX.md).
 

@@ -1,19 +1,53 @@
-"""Render the demo video from REAL system outputs (results.json) + narration via macOS `say`."""
-import json, subprocess, sys
+"""Render the demo video from REAL system outputs (results.json).
+
+    python scripts/capture_demo_outputs.py WORK/results.json
+    python scripts/make_demo_video.py --work WORK --out docs/demo_video.mp4 [--narrate]
+
+Silent by default (the shipped video is silent); scene length then follows the
+amount of on-screen text. --narrate adds a synthetic voice via macOS `say`.
+Needs ffmpeg. Fonts: Arial/Menlo on macOS, DejaVu on Linux, else Pillow's default.
+"""
+import argparse
+import json
+import shutil
+import subprocess
 from pathlib import Path
+
 from PIL import Image, ImageDraw, ImageFont
 
-PROJ = Path(sys.argv[1]); WORK = Path(sys.argv[2]); OUT = Path(sys.argv[3])
+ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+ap.add_argument("--project", type=Path, default=Path(__file__).resolve().parent.parent)
+ap.add_argument("--work", type=Path, required=True, help="folder with results.json; scratch files go here")
+ap.add_argument("--out", type=Path, required=True)
+ap.add_argument("--narrate", action="store_true", help="add a voice-over with macOS `say`")
+args = ap.parse_args()
+PROJ, WORK, OUT = args.project, args.work, args.out
 R = json.loads((WORK / "results.json").read_text())
 W, H = 1920, 1080
 BG, FG, MUTED, ACC = (17, 20, 28), (236, 239, 244), (150, 158, 172), (94, 177, 255)
 GREEN, AMBER, RED = (72, 199, 116), (245, 176, 65), (239, 83, 80)
-F = "/System/Library/Fonts/Supplemental/Arial.ttf"; FB = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
-MONO = "/System/Library/Fonts/Menlo.ttc"
-def font(p, s): return ImageFont.truetype(p, s)
 
-voices = subprocess.run(["say", "-v", "?"], capture_output=True, text=True).stdout
-VOICE = next((v for v in ("Samantha", "Daniel", "Aman") if v in voices), None)
+
+def first_font(*paths):
+    return next((p for p in paths if Path(p).exists()), None)
+
+
+F = first_font("/System/Library/Fonts/Supplemental/Arial.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf")
+FB = first_font("/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+                "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
+MONO = first_font("/System/Library/Fonts/Menlo.ttc", "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf")
+
+
+def font(p, s):
+    return ImageFont.truetype(p, s) if p else ImageFont.load_default(s)
+
+
+VOICE = None
+if args.narrate:
+    if not shutil.which("say"):
+        raise SystemExit("--narrate needs macOS `say`")
+    voices = subprocess.run(["say", "-v", "?"], capture_output=True, text=True).stdout
+    VOICE = next((v for v in ("Samantha", "Daniel", "Aman") if v in voices), None)
 
 
 def canvas(title=None, kicker=None):
@@ -210,14 +244,21 @@ parts = []
 for i, (img, text) in enumerate(scenes):
     png, aiff, mp4 = WORK / f"s{i}.png", WORK / f"s{i}.aiff", WORK / f"s{i}.mp4"
     img.save(png)
-    subprocess.run(["say"] + (["-v", VOICE] if VOICE else []) + ["-r", "175", "-o", str(aiff), text], check=True)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "25", "-i", str(png), "-i", str(aiff),
-                    "-af", "apad=pad_dur=0.8", "-c:v", "libx264", "-tune", "stillimage", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", str(mp4)], check=True)
+    if args.narrate:
+        subprocess.run(["say"] + (["-v", VOICE] if VOICE else []) + ["-r", "175", "-o", str(aiff), text], check=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "25", "-i", str(png),
+                        "-i", str(aiff), "-af", "apad=pad_dur=0.8", "-c:v", "libx264", "-tune", "stillimage",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", str(mp4)],
+                       check=True)
+    else:  # silent: hold each slide about as long as the narration would take (~175 words/min)
+        secs = max(5.0, len(text.split()) / 175 * 60 + 0.8)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "25", "-i", str(png),
+                        "-t", f"{secs:.2f}", "-c:v", "libx264", "-tune", "stillimage", "-pix_fmt", "yuv420p",
+                        str(mp4)], check=True)
     parts.append(mp4)
 lst = WORK / "list.txt"; lst.write_text("".join(f"file '{p}'\n" for p in parts))
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy",
                 "-movflags", "+faststart", str(OUT)], check=True)
 dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(OUT)],
                      capture_output=True, text=True).stdout.strip()
-print("voice:", VOICE, "duration_s:", dur, "->", OUT)
+print("narration:", VOICE if args.narrate else "none", "duration_s:", dur, "->", OUT)

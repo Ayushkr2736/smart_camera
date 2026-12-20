@@ -11,21 +11,25 @@ never talks to anything except the orchestrator.
 """
 from __future__ import annotations
 
+import logging
 import os
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+from typing import Any, Optional
 
 import requests
 from fastapi import FastAPI, HTTPException
 
-from smartcam.schemas import (DecideRequest, DecideResponse, RecogniseRequest, RecogniseResponse,
-                              SeeRequest, SeeResponse)
+from smartcam.logging_setup import setup_logging
+from smartcam.schemas import DecideRequest, DecideResponse, RecogniseRequest, RecogniseResponse, SeeRequest, SeeResponse
 
+setup_logging()
+log = logging.getLogger("smartcam.child")
 CHILD = os.environ.get("CHILD", "see")
 ORCH = os.environ.get("ORCHESTRATOR_URL", "http://orchestrator:8000")
-app = FastAPI(title=f"smartcam child: {CHILD}")
-_model = None
+_model: Any = None
 
 
-@app.on_event("startup")
 def load() -> None:
     global _model
     if CHILD == "see":
@@ -39,6 +43,16 @@ def load() -> None:
         _model = DecideChild()
     else:
         raise RuntimeError(f"unknown CHILD={CHILD}")
+    log.info("child %s ready (%s)", CHILD, getattr(_model, "info", None))
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+    load()  # models load once, before the first request is accepted
+    yield
+
+
+app = FastAPI(title=f"smartcam child: {CHILD}", lifespan=lifespan)
 
 
 @app.get("/health")
@@ -49,25 +63,29 @@ def health() -> dict:
 if CHILD == "see":
     @app.post("/v1/see", response_model=SeeResponse)
     def see(req: SeeRequest) -> SeeResponse:
-        from smartcam.children.see import b64_to_image
+        from smartcam.children.see import ImageTooLarge, b64_to_image
         try:
             img = b64_to_image(req.image_b64)
-        except Exception:
-            raise HTTPException(422, "image_b64 is not a decodable image")
+        except ImageTooLarge as e:
+            raise HTTPException(413, str(e)) from e
+        except Exception as e:
+            raise HTTPException(422, "image_b64 is not a decodable image") from e
         return _model(req.frame_id, img)
 
 elif CHILD == "recognise":
     @app.post("/v1/recognise", response_model=RecogniseResponse)
     def recognise(req: RecogniseRequest) -> RecogniseResponse:
-        from smartcam.children.see import b64_to_image
+        from smartcam.children.see import ImageTooLarge, b64_to_image
         try:
             img = b64_to_image(req.crop_b64)
-        except Exception:
-            raise HTTPException(422, "crop_b64 is not a decodable image")
+        except ImageTooLarge as e:
+            raise HTTPException(413, str(e)) from e
+        except Exception as e:
+            raise HTTPException(422, "crop_b64 is not a decodable image") from e
         return _model(req.frame_id, req.box_id, img)
 
 elif CHILD == "decide":
-    def _lookup(part_id):
+    def _lookup(part_id: Optional[str]) -> dict:
         r = requests.post(f"{ORCH}/v1/tools/lookup_part", json={"part_id": part_id}, timeout=5)
         r.raise_for_status()
         return r.json()

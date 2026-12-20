@@ -61,6 +61,16 @@ flowchart LR
 Unknown objects never reach the Decide child (G2), so a language model can never "decide" what an
 unrecognised object is.
 
+Other fail-closed rules around the gates:
+
+- **Too many objects.** At most `SMARTCAM_MAX_OBJECTS` (6) boxes per frame go through the models,
+  highest detection confidence first. Every extra box is queued for a human as "too many objects in
+  frame", never silently dropped.
+- **Missing calibration.** Every service refuses to start if `artifacts/thresholds.json` (or the
+  Platt parameters inside it) is missing, instead of running on untested defaults.
+- **Oversized input.** Frames above 10 MB or 40 M pixels are rejected (HTTP 413) before decoding.
+- **Contract violation.** A Recognise answer that says "known" but carries no part ID is escalated.
+
 ## JSON contracts
 
 `smartcam/schemas.py` (Pydantic) → exported to `docs/schemas/*.json`. Every response carries

@@ -15,18 +15,15 @@ import base64
 import io
 import json
 import random
-import sys
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from eval.evaluate import eval_end_to_end  # noqa: E402
-from smartcam.catalogue import Catalogue  # noqa: E402
-from smartcam.config import CATALOGUE_DB, DATA, IMAGES, LABELS, REPORTS  # noqa: E402
-from smartcam.orchestrator import LocalChildren, Orchestrator  # noqa: E402
+from eval.evaluate import eval_end_to_end
+from smartcam.catalogue import Catalogue
+from smartcam.config import CATALOGUE_DB, DATA, LABELS, REPORTS
+from smartcam.orchestrator import LocalChildren, Orchestrator
 
 rng = random.Random(0)
 

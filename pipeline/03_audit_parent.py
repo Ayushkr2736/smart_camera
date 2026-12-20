@@ -18,7 +18,6 @@ import base64
 import io
 import json
 import random
-import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -26,8 +25,7 @@ import numpy as np
 import pandas as pd
 from PIL import Image, ImageDraw
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam.config import IMAGES, LABELS, REPORTS, ROOT, load_catalogue_spec  # noqa: E402
+from smartcam.config import IMAGES, LABELS, REPORTS, ROOT, load_catalogue_spec
 
 N_REVIEW = 60
 

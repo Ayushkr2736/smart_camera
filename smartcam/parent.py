@@ -57,7 +57,7 @@ def _to_parent_image(img: Image.Image) -> tuple[Image.Image, float, float]:
     nw = max(PATCH, int(round(w * s / PATCH)) * PATCH)
     nh = max(PATCH, int(round(h * s / PATCH)) * PATCH)
     seen_w, seen_h = smart_resize(nw, nh)
-    return img.resize((nw, nh), Image.BICUBIC), w / seen_w, h / seen_h
+    return img.resize((nw, nh), Image.Resampling.BICUBIC), w / seen_w, h / seen_h
 
 
 def _b64(img: Image.Image) -> str:
@@ -169,7 +169,7 @@ def label_image(img: Image.Image, part_names: list[str]) -> dict[str, Any]:
         fmt=LABEL_SCHEMA, num_predict=700)
     objs, truncated = _parse_objects(content)
     W, H = img.size
-    out = []
+    out: list[dict] = []
     for o in objs:
         b = o.get("bbox_2d", [])
         if len(b) != 4:
@@ -254,7 +254,7 @@ def label_image_open(img: Image.Image) -> dict[str, Any]:
                          "images": [_b64(pimg)]}], fmt=LABEL_SCHEMA, num_predict=700)
     objs, truncated = _parse_objects(content)
     W, H = img.size
-    out = []
+    out: list[dict] = []
     for o in objs:
         b = o.get("bbox_2d", [])
         if len(b) != 4:

@@ -14,15 +14,12 @@ import argparse
 import json
 import math
 import random
-import sys
 import time
-from pathlib import Path
 
 import torch
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam.config import ARTIFACTS, DATA, DECIDE_BASE, DECIDE_DIR, REPORTS  # noqa: E402
-from smartcam.notes import example_is_clean  # noqa: E402
+from smartcam.config import DATA, DECIDE_BASE, DECIDE_DIR, REPORTS
+from smartcam.notes import example_is_clean
 
 
 def encode(tok, messages: list[dict], max_len: int = 640) -> dict:
@@ -38,7 +35,7 @@ def encode(tok, messages: list[dict], max_len: int = 640) -> dict:
         spans.append((len(prefix), len(upto.rstrip("\n"))))
     enc = tok(full, return_offsets_mapping=True, add_special_tokens=False, truncation=True, max_length=max_len)
     labels = [tid if any(s <= a and b <= e for s, e in spans) and b > a else -100
-              for tid, (a, b) in zip(enc["input_ids"], enc["offset_mapping"])]
+              for tid, (a, b) in zip(enc["input_ids"], enc["offset_mapping"], strict=True)]
     return {"input_ids": enc["input_ids"], "labels": labels}
 
 
@@ -103,7 +100,8 @@ def main() -> None:
             if step % 10 == 0:
                 print(f"epoch {ep} step {step}/{steps} loss {out.loss.item():.4f} {time.time() - t0:.0f}s", flush=True)
 
-    # merged weights stored as bf16 (724 MB instead of 1.45 GB); DecideChild upcasts to fp32 on load
+    # merged weights stored as bf16: 362M params x 2 bytes = ~724 MB (fp32 would be ~1.45 GB);
+    # DecideChild upcasts to fp32 on load
     model = model.merge_and_unload().to("cpu").to(torch.bfloat16)
     DECIDE_DIR.mkdir(parents=True, exist_ok=True)
     model.save_pretrained(DECIDE_DIR, safe_serialization=True)

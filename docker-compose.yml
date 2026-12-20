@@ -56,7 +56,7 @@ services:
 
   parent:   # optional escalation target, same parent model used for labelling
     profiles: ["parent"]
-    image: ollama/ollama:latest
+    image: ollama/ollama:0.40.24   # same version the parent labels were produced with
     volumes: ["${OLLAMA_MODELS:-~/.ollama}:/root/.ollama"]
     networks: [swarm]
 

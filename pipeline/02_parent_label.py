@@ -23,14 +23,12 @@ import argparse
 import json
 import sys
 import time
-from pathlib import Path
 
 import pandas as pd
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam import parent  # noqa: E402
-from smartcam.config import IMAGES, LABELS, PARENT_MODEL, load_catalogue_spec  # noqa: E402
+from smartcam import parent
+from smartcam.config import IMAGES, LABELS, PARENT_MODEL, load_catalogue_spec
 
 OUT = LABELS / "parent_labels.jsonl"
 

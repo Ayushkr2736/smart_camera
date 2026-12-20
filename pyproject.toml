@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smartcam"
+version = "1.0.0"
+description = "Offline smart workbench camera: a parent VLM distilled into three small child models behind a fail-closed orchestrator"
+requires-python = ">=3.12"
+license = { text = "Code: MIT. YOLO11n weights: AGPL-3.0 (see README)" }
+# Exact pins live in requirements/runtime.txt and requirements/train.txt
+# (installed by `make setup`); this file only makes the code importable.
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["smartcam*", "eval*"]
+
+[tool.setuptools.package-data]
+smartcam = ["services/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["data", "artifacts", "review"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# E741: `l`/`I` are fine in maths-heavy eval code. UP007/UP045: Optional[...] kept for readability.
+# UP042: Action(str, Enum) is part of the JSON contract; StrEnum would change nothing but the base class.
+ignore = ["E741", "UP007", "UP045", "UP042"]
+
+[tool.ruff.lint.per-file-ignores]
+"pipeline/*" = ["E402"]
+"smartcam/services/*" = ["B008"]   # File(...)/Query(...) defaults are the FastAPI idiom
+# One-off slide renderer: dense layout code, kept compact on purpose
+"scripts/make_demo_video.py" = ["E501", "E701", "E702"]
+"scripts/draw_architecture.py" = ["E501", "E701", "E702"]
+
+[tool.mypy]
+python_version = "3.12"
+files = ["smartcam"]
+ignore_missing_imports = true
+check_untyped_defs = true
+warn_unused_ignores = true
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 140   # formatter target stays 120; long f-strings in eval reports are allowed to 140

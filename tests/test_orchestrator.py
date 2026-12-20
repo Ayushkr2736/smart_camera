@@ -10,8 +10,7 @@ import pytest
 from smartcam.catalogue import Catalogue
 from smartcam.config import Thresholds
 from smartcam.orchestrator import Orchestrator
-from smartcam.schemas import (Action, Box, Candidate, DecideResponse, ModelInfo, RecogniseResponse,
-                              SeeResponse, ToolCall)
+from smartcam.schemas import Action, Box, Candidate, DecideResponse, ModelInfo, RecogniseResponse, SeeResponse, ToolCall
 
 INFO = ModelInfo(name="fake")
 
@@ -119,3 +118,43 @@ def test_debounce_prevents_double_logging(db):
     o.process("aGVsbG8=", "f1")
     fr2 = o.process("aGVsbG8=", "f2")
     assert not fr2.objects[0].acted and len(db.recent("events")) == 1
+
+
+def test_objects_beyond_limit_are_queued_not_dropped(db):
+    c = FakeChildren(n_boxes=5)
+    fr = Orchestrator(c, db, TH, parent_fallback=False, max_objects=3).process("aGVsbG8=", "f")
+    assert len(fr.objects) == 5 and [o.box_id for o in fr.objects] == [0, 1, 2, 3, 4]
+    overflow = [o for o in fr.objects if "too many objects" in o.reason]
+    assert len(overflow) == 2 and all(not o.acted and o.fallback == "human_queue" for o in overflow)
+    assert c.decide_calls == 3
+    assert len(db.recent("review_queue")) == 2
+
+
+def test_known_without_part_id_fails_closed(db):
+    fr, c, _ = run(db, known=True, part=None)
+    assert not fr.objects[0].acted and c.decide_calls == 0
+
+
+def test_parent_errors_are_logged_and_swallowed(db, monkeypatch, caplog):
+    import smartcam.parent as parent
+    monkeypatch.setattr(parent, "is_available", lambda: (_ for _ in ()).throw(OSError("down")))
+    o = Orchestrator(FakeChildren(rec_conf=0.5), db, TH, parent_fallback=True)
+    with caplog.at_level("WARNING"):
+        fr = o.process("aGVsbG8=", "f")
+    assert not fr.objects[0].acted and "parent fallback failed" in caplog.text
+
+
+def test_recent_rejects_unknown_table(db):
+    with pytest.raises(ValueError):
+        db.recent("parts")
+
+
+def test_runtime_refuses_uncalibrated_thresholds(tmp_path, monkeypatch):
+    import smartcam.config as config
+    monkeypatch.setattr(config, "THRESHOLDS_FILE", tmp_path / "missing.json")
+    monkeypatch.delenv("SMARTCAM_ALLOW_UNCALIBRATED", raising=False)
+    with pytest.raises(config.UncalibratedError):
+        config.Thresholds.load(require_calibrated=True)
+    assert config.Thresholds.load().det_accept == 0.5  # build steps may still load defaults
+    monkeypatch.setenv("SMARTCAM_ALLOW_UNCALIBRATED", "1")
+    assert config.Thresholds.load(require_calibrated=True).decide_accept == 0.8

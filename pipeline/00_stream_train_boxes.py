@@ -9,14 +9,11 @@ from __future__ import annotations
 
 import argparse
 import csv
-import sys
 from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
 
 import requests
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam.config import RAW, load_catalogue_spec  # noqa: E402
+from smartcam.config import RAW, load_catalogue_spec
 
 CLASSES_URL = "https://storage.googleapis.com/openimages/v7/oidv7-class-descriptions-boxable.csv"
 TRAIN_URL = "https://storage.googleapis.com/openimages/v6/oidv6-train-annotations-bbox.csv"

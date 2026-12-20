@@ -24,17 +24,14 @@ from __future__ import annotations
 import argparse
 import json
 import random
-import sys
-from pathlib import Path
 
 import pandas as pd
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam import parent  # noqa: E402
-from smartcam.catalogue import Catalogue  # noqa: E402
-from smartcam.children.decide import SYSTEM_PROMPT, tool_call_text, user_message  # noqa: E402
-from smartcam.config import CATALOGUE_DB, DATA, LABELS, load_catalogue_spec  # noqa: E402
-from smartcam.notes import clean_pool  # noqa: E402
+from smartcam import parent
+from smartcam.catalogue import Catalogue
+from smartcam.children.decide import SYSTEM_PROMPT, tool_call_text, user_message
+from smartcam.config import CATALOGUE_DB, DATA, LABELS, load_catalogue_spec
+from smartcam.notes import clean_pool
 
 OUT = DATA / "decide"
 ACTIONS = ["log_part", "flag_part", "escalate"]

@@ -8,10 +8,11 @@ PARENT ?= qwen2.5vl:3b
 export PYTHONPATH := $(CURDIR)
 
 .PHONY: setup data train-boxes label audit splits train-see index decide-data train-decide export \
-        eval robustness test schemas up down demo build-models children parent-pull
+        eval robustness robustness-full test lint typecheck check schemas up down demo build-models children parent-pull
 
 setup:
-	uv venv --python 3.12 .venv && uv pip install --python $(PY) -r requirements/train.txt
+	uv venv --python 3.12 .venv && uv pip install --python $(PY) -r requirements/train.txt \
+		&& uv pip install --python $(PY) -e .
 
 parent-pull:
 	ollama pull $(PARENT)
@@ -49,11 +50,22 @@ export:                ## 9. ONNX + INT8 for child 1
 eval:                  ## evaluation on the held-out test split (offline guard on)
 	SMARTCAM_OFFLINE=1 $(PY) eval/evaluate.py
 
-robustness:
+robustness:            ## perception-only robustness (See + Recognise + gates): the run reported in REPORT.md
+	SMARTCAM_OFFLINE=1 $(PY) eval/robustness.py
+
+robustness-full:       ## same, with the Decide child in the loop (~3 s per object on CPU; much slower)
 	SMARTCAM_OFFLINE=1 $(PY) eval/robustness.py --with-decide
 
 test:
-	$(PY) -m pytest -q tests
+	SMARTCAM_ALLOW_UNCALIBRATED=1 $(PY) -m pytest -q tests
+
+lint:
+	$(PY) -m ruff check .
+
+typecheck:
+	$(PY) -m mypy
+
+check: lint typecheck test   ## what CI runs
 
 schemas:
 	$(PY) -m smartcam.schemas

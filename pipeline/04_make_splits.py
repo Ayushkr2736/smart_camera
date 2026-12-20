@@ -19,15 +19,12 @@ from __future__ import annotations
 import json
 import os
 import random
-import sys
-from pathlib import Path
 
 import pandas as pd
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam.children.see import pad_crop  # noqa: E402
-from smartcam.config import DATA, IMAGES, LABELS, load_catalogue_spec  # noqa: E402
+from smartcam.children.see import pad_crop
+from smartcam.config import DATA, IMAGES, LABELS, load_catalogue_spec
 
 SEED = 42
 

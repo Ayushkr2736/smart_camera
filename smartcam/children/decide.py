@@ -25,8 +25,9 @@ from __future__ import annotations
 import copy
 import json
 import time
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable, Optional
+from typing import Optional
 
 import torch
 
@@ -81,13 +82,18 @@ def build_messages(user: str, turns: list[tuple[str, Optional[str]]]) -> list[di
 
 
 class DecideChild:
-    def __init__(self, model_dir: Path = DECIDE_DIR, device: str = "cpu", max_new_tokens: int = 64):
+    def __init__(self, model_dir: Path = DECIDE_DIR, device: str = "cpu", max_new_tokens: int = 64,
+                 warmup: bool = True) -> None:
         from transformers import AutoModelForCausalLM, AutoTokenizer
         self.tok = AutoTokenizer.from_pretrained(model_dir)
         self.model = AutoModelForCausalLM.from_pretrained(model_dir, dtype=torch.float32).to(device).eval()
         self.device, self.max_new = device, max_new_tokens
         self.eos = {self.tok.convert_tokens_to_ids("<|im_end|>"), self.tok.eos_token_id}
         self.info = ModelInfo(name="smollm2-360m-decide-lora", version=Path(model_dir).name)
+        if warmup:  # first call on a cold CPU process is several times slower; pay it at start-up,
+            # not on the first real frame (in Docker it exceeded the 20 s child timeout)
+            self.run(DecideRequest(frame_id="warmup", box_id=0, part_id="P-WARMUP", match_confidence=0.9),
+                     lambda _pid: {"error": "not_found"})
 
     # ---- low-level helpers -------------------------------------------------
     def _ids(self, text: str) -> list[int]:
@@ -97,8 +103,9 @@ class DecideChild:
     def _extend(self, state: dict, ids: list[int]) -> torch.Tensor:
         """Feed ids on top of the cached state; returns logits of the last position."""
         x = torch.tensor([ids], device=self.device)
-        out = self.model(input_ids=x, past_key_values=state["cache"], use_cache=True)
-        state["cache"] = out.past_key_values
+        # transformers>=5.27 names the KV cache `cache` (`past_key_values` is deprecated, removed in 5.40)
+        out = self.model(input_ids=x, cache=state["cache"], use_cache=True)
+        state["cache"] = out.cache
         state["ids"] = state["ids"] + ids
         return out.logits[0]
 
@@ -154,32 +161,32 @@ class DecideChild:
                 break
             out.append(nxt)
             last = self._extend(state, [nxt])[-1]
-        return self.tok.decode(out)
+        return str(self.tok.decode(out))
 
     # ---- public API ----------------------------------------------------------
     def run(self, req: DecideRequest, lookup: Callable[[Optional[str]], dict]) -> DecideResponse:
         t0 = time.perf_counter()
         user = user_message(req)
-        state = {"cache": None, "ids": []}
         from transformers import DynamicCache
-        state["cache"] = DynamicCache()
+        state = {"cache": DynamicCache(), "ids": []}
         turns: list[tuple[str, Optional[str]]] = []
         trace: list[ToolCall] = []
         probs: dict[str, float] = {}
         final_tool, args = "escalate", {"reason": "decide: no decision"}
 
         for turn_tools in TURN_TOOLS:
-            prompt = self.tok.apply_chat_template(build_messages(user, turns), tokenize=False,
-                                                  add_generation_prompt=True)
+            prompt = str(self.tok.apply_chat_template(build_messages(user, turns), tokenize=False,
+                                                      add_generation_prompt=True))
             probs, fulls = self._score_tools(state, prompt, turn_tools)
-            tool = max(probs, key=probs.get)
+            tool = max(probs, key=lambda t: probs[t])
             rest = self._generate_args(state, fulls[tool])
             text = TOOL_PREFIX + tool + TOOL_SUFFIX + rest
             try:
                 call = parse_tool_call(text)
                 args = call["arguments"]
-                assert isinstance(args, dict)
-            except Exception:
+                if not isinstance(args, dict):
+                    raise TypeError("arguments is not an object")
+            except Exception:  # any malformed output fails closed to escalate
                 tool, args = "escalate", {"reason": f"malformed tool call: {text[:80]}"}
                 trace.append(ToolCall(tool=tool, arguments=args))
                 final_tool = tool

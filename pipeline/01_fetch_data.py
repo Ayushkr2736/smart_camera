@@ -21,16 +21,13 @@ import argparse
 import io
 import json
 import random
-import sys
 from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
 
 import pandas as pd
 import requests
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from smartcam.config import RAW, IMAGES, LABELS, load_catalogue_spec  # noqa: E402
+from smartcam.config import IMAGES, LABELS, RAW, load_catalogue_spec
 
 CSV_URLS = {
     "classes": "https://storage.googleapis.com/openimages/v7/oidv7-class-descriptions-boxable.csv",
@@ -46,7 +43,7 @@ SEED = 13
 
 def ensure_csvs() -> None:
     RAW.mkdir(parents=True, exist_ok=True)
-    for key, url in CSV_URLS.items():
+    for url in CSV_URLS.values():
         dst = RAW / url.rsplit("/", 1)[1]
         if not dst.exists() or dst.stat().st_size == 0:
             print(f"downloading {url}")
@@ -85,7 +82,7 @@ def load_boxes() -> pd.DataFrame:
 def select_images(per_class: int) -> pd.DataFrame:
     spec = load_catalogue_spec()
     classes = pd.read_csv(RAW / "oidv7-class-descriptions-boxable.csv", header=None, names=["mid", "name"])
-    name2mid = dict(zip(classes.name, classes.mid))
+    name2mid = dict(zip(classes.name, classes.mid, strict=True))
     wanted = {**{p["oi_class"]: p["part_id"] for p in spec["parts"]},
               **{u["oi_class"]: u["role"] for u in spec["unknown_classes"]}}
     mid2key = {name2mid[n]: n for n in wanted}

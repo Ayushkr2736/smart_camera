@@ -6,3 +6,6 @@ onnx==1.24.0
 onnxslim==0.1.101
 matplotlib==3.11.2
 pytest==9.2.0
+httpx2==2.18.1          # FastAPI TestClient (tests/test_api.py)
+ruff==0.15.1
+mypy==2.5.0

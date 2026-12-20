@@ -1,0 +1,31 @@
+# Lint, type-check and unit tests on every push / PR.
+# The unit tests use fake children, so no model weights or Ollama are needed here.
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install (CPU torch + pinned deps)
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0 torchvision==0.29.2
+          pip install -r requirements/train.txt
+          pip install -e .
+      - name: Lint
+        run: ruff check .
+      - name: Type-check
+        run: mypy
+      - name: Unit tests
+        env:
+          SMARTCAM_ALLOW_UNCALIBRATED: "1"
+        run: pytest -q tests
